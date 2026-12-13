@@ -1,12 +1,12 @@
 {
-  "version": "1.0",
-  "code": 11,
+  "version": "1.1",
+  "code": 12,
   "notes": [
-    "Foto en cada receta: la del reel, una tuya o una buscada en Wikipedia",
-    "«La he hecho»: sube la foto de cómo te quedó, puntúala y apunta ajustes. Se comparte con la casa",
-    "Valor nutricional estimado por ración",
-    "Productos de temporada del mes y aviso de cuándo es mal momento para comprar algo"
+    "Ofertas de la semana de tus supermercados (Lidl, Mercadona, Lupa, Aldi…), con lo que tú compras primero",
+    "Comparador de precios de tu cesta entre supermercados, y botón para poner cada cosa en el más barato",
+    "Tu zona: por ubicación o escribiendo la ciudad; sirve en cualquier sitio de España e Italia",
+    "En la cesta te avisa de qué cosas están de oferta"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.0.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.1.apk",
   "date": "2026-12-13"
 }
