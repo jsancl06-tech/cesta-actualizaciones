@@ -1,0 +1,12 @@
+{
+  "version": "0.7",
+  "code": 8,
+  "notes": [
+    "Cesta avisa sola cuando hay una versión nueva y se actualiza con un toque",
+    "Botón «atrás» de Android que cierra hojas y vuelve a la Cesta",
+    "Recordatorio semanal para planificar el menú",
+    "Accesos directos al mantener pulsado el icono"
+  ],
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.7.apk",
+  "date": "2026-12-13"
+}
