@@ -1,12 +1,11 @@
 {
-  "version": "0.8",
-  "code": 9,
+  "version": "0.9",
+  "code": 10,
   "notes": [
-    "Recetas desde reels mucho más fiables: Shorts de YouTube, enlaces cortos de TikTok y vídeos que no escriben los ingredientes",
-    "Gemini responde bastante más rápido",
-    "Botón para compartir una receta por WhatsApp u otras apps",
-    "Si un enlace falla, puedes ver qué ha leído la app"
+    "Arreglado el error «Base64 decoding failed» al importar reels de Instagram",
+    "Si la miniatura de un vídeo da problemas, la receta se crea igualmente con el texto",
+    "Mensajes de error de Gemini más cortos y legibles"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.8.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.9.apk",
   "date": "2026-12-13"
 }
