@@ -1,12 +1,12 @@
 {
-  "version": "0.7",
-  "code": 8,
+  "version": "0.8",
+  "code": 9,
   "notes": [
-    "Cesta avisa sola cuando hay una versión nueva y se actualiza con un toque",
-    "Botón «atrás» de Android que cierra hojas y vuelve a la Cesta",
-    "Recordatorio semanal para planificar el menú",
-    "Accesos directos al mantener pulsado el icono"
+    "Recetas desde reels mucho más fiables: Shorts de YouTube, enlaces cortos de TikTok y vídeos que no escriben los ingredientes",
+    "Gemini responde bastante más rápido",
+    "Botón para compartir una receta por WhatsApp u otras apps",
+    "Si un enlace falla, puedes ver qué ha leído la app"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.7.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.8.apk",
   "date": "2026-12-13"
 }
