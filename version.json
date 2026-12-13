@@ -1,11 +1,12 @@
 {
-  "version": "0.9",
-  "code": 10,
+  "version": "1.0",
+  "code": 11,
   "notes": [
-    "Arreglado el error «Base64 decoding failed» al importar reels de Instagram",
-    "Si la miniatura de un vídeo da problemas, la receta se crea igualmente con el texto",
-    "Mensajes de error de Gemini más cortos y legibles"
+    "Foto en cada receta: la del reel, una tuya o una buscada en Wikipedia",
+    "«La he hecho»: sube la foto de cómo te quedó, puntúala y apunta ajustes. Se comparte con la casa",
+    "Valor nutricional estimado por ración",
+    "Productos de temporada del mes y aviso de cuándo es mal momento para comprar algo"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-0.9.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.0.apk",
   "date": "2026-12-13"
 }
