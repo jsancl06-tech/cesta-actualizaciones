@@ -1,12 +1,13 @@
 {
-  "version": "1.1",
-  "code": 12,
+  "version": "1.2",
+  "code": 13,
   "notes": [
-    "Ofertas de la semana de tus supermercados (Lidl, Mercadona, Lupa, Aldi…), con lo que tú compras primero",
-    "Comparador de precios de tu cesta entre supermercados, y botón para poner cada cosa en el más barato",
-    "Tu zona: por ubicación o escribiendo la ciudad; sirve en cualquier sitio de España e Italia",
-    "En la cesta te avisa de qué cosas están de oferta"
+    "Cesta en italiano y en inglés (Más → Ajustes → Idioma)",
+    "Menú semanal con IA: con tus recetas, nuevas o mezcla, según tu cocina y la dificultad que quieras",
+    "Ideas sencillas: recetas fáciles y buenas para guardar con un toque",
+    "Tu cocina (horno, airfryer, microondas, olla lenta…) y dificultad en cada receta",
+    "Recetas desde vídeo mucho más rápidas con el nuevo Gemini"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.1.apk",
-  "date": "2026-12-13"
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.2.apk",
+  "date": "2026-12-15"
 }
