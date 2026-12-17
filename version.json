@@ -1,9 +1,11 @@
 {
-  "version": "1.3",
-  "code": 14,
+  "version": "1.4",
+  "code": 15,
   "notes": [
-    "Si Gemini está saturado, la app reintenta sola y prueba otros modelos antes de darte error"
+    "Sube los tickets de la compra con una foto: se guardan con sus precios",
+    "Estadísticas: en qué se va el dinero, por tienda, lo que más consumes y cómo cambian los precios",
+    "En casa: idea aproximada de lo que te queda y aviso de lo que se te está acabando"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.3.apk",
-  "date": "2026-12-15"
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.4.apk",
+  "date": "2026-12-17"
 }
