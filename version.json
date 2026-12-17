@@ -1,14 +1,10 @@
 {
-  "version": "1.5",
-  "code": 16,
+  "version": "1.6",
+  "code": 17,
   "notes": [
-    "Widget para la pantalla de inicio: la cesta y lo que comes hoy",
-    "Dicta la lista con el micrófono",
-    "Caducidades con aviso el día antes y cocina de aprovechamiento",
-    "Presupuesto mensual en la cesta",
-    "En casa comemos: vegetariano, sin gluten, alergias… y la IA lo respeta",
-    "Batch cooking: un plan para dejar hecha la semana"
+    "En el menú ya puedes poner que comes fuera, pides comida, sobras, algo preparado (se añade a la cesta) o lo que quieras",
+    "Crea una receta nueva directamente desde el menú"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.5.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.6.apk",
   "date": "2026-12-17"
 }
