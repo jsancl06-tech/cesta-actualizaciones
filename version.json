@@ -1,11 +1,14 @@
 {
-  "version": "1.4",
-  "code": 15,
+  "version": "1.5",
+  "code": 16,
   "notes": [
-    "Sube los tickets de la compra con una foto: se guardan con sus precios",
-    "Estadísticas: en qué se va el dinero, por tienda, lo que más consumes y cómo cambian los precios",
-    "En casa: idea aproximada de lo que te queda y aviso de lo que se te está acabando"
+    "Widget para la pantalla de inicio: la cesta y lo que comes hoy",
+    "Dicta la lista con el micrófono",
+    "Caducidades con aviso el día antes y cocina de aprovechamiento",
+    "Presupuesto mensual en la cesta",
+    "En casa comemos: vegetariano, sin gluten, alergias… y la IA lo respeta",
+    "Batch cooking: un plan para dejar hecha la semana"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.4.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.5.apk",
   "date": "2026-12-17"
 }
