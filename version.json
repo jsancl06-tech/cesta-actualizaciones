@@ -1,10 +1,14 @@
 {
-  "version": "1.6",
-  "code": 17,
+  "version": "1.7",
+  "code": 18,
   "notes": [
-    "En el menú ya puedes poner que comes fuera, pides comida, sobras, algo preparado (se añade a la cesta) o lo que quieras",
-    "Crea una receta nueva directamente desde el menú"
+    "Modo cocinar: paso a paso a pantalla completa, con temporizadores y la pantalla siempre encendida",
+    "Fotos automáticas para las recetas que no tienen y portadas nuevas",
+    "Ajustes en su propia pantalla, cesta más limpia y menos rojo",
+    "Vibración, confeti al terminar la compra y animaciones",
+    "Bienvenida para quien instala la app por primera vez",
+    "Modo oscuro repasado"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.6.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.7.apk",
   "date": "2026-12-17"
 }
