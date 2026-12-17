@@ -1,14 +1,11 @@
 {
-  "version": "1.7",
-  "code": 18,
+  "version": "1.8",
+  "code": 19,
   "notes": [
-    "Modo cocinar: paso a paso a pantalla completa, con temporizadores y la pantalla siempre encendida",
-    "Fotos automáticas para las recetas que no tienen y portadas nuevas",
-    "Ajustes en su propia pantalla, cesta más limpia y menos rojo",
-    "Vibración, confeti al terminar la compra y animaciones",
-    "Bienvenida para quien instala la app por primera vez",
-    "Modo oscuro repasado"
+    "La IA usa los modelos nuevos y gratis de Gemini (los 2.5 ya no funcionan con claves nuevas)",
+    "Poner la clave es mucho más fácil: un botón te lleva a sacarla y al volver la app la pega sola",
+    "«Inteligencia artificial» tiene su propia entrada en Más"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.7.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.8.apk",
   "date": "2026-12-17"
 }
