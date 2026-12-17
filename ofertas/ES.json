@@ -1,0 +1,340 @@
+{
+ "updated": "2026-12-17T19:50:06Z",
+ "zone": "España",
+ "chains": {
+  "lidl": {
+   "validez": "del 14 al 20 de diciembre",
+   "ofertas": [
+    {
+     "nombre": "Naranja nacional malla 3 kg",
+     "marca": "",
+     "precio": 0.95,
+     "antes": 4.69,
+     "formato": "3 kg",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Mandarina malla 1 kg",
+     "marca": "",
+     "precio": 1.39,
+     "antes": 1.75,
+     "formato": "1 kg",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Pepino granel",
+     "marca": "",
+     "precio": 0.69,
+     "antes": 1.59,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Aguacate granel",
+     "marca": "",
+     "precio": 3.79,
+     "antes": 8.65,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Granada",
+     "marca": "",
+     "precio": 1.99,
+     "antes": 2.89,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Cerezas Deluxe 300 g",
+     "marca": "Deluxe",
+     "precio": 2.69,
+     "antes": 3.59,
+     "formato": "300 g",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Fruta de la pasión 3 uds",
+     "marca": "",
+     "precio": 1.39,
+     "antes": 1.89,
+     "formato": "3 uds",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Caqui bandeja 1 kg",
+     "marca": "",
+     "precio": 1.89,
+     "antes": null,
+     "formato": "1 kg",
+     "promo": "Superprecio",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Piña a granel",
+     "marca": "",
+     "precio": 0.99,
+     "antes": null,
+     "formato": "unidad",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Berenjena",
+     "marca": "",
+     "precio": 1.79,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Costillas carnosas troceadas",
+     "marca": "",
+     "precio": 3.29,
+     "antes": 7.45,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Milanesa de pollo rellena de pavo y queso",
+     "marca": "",
+     "precio": 3.29,
+     "antes": 9.4,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Pechuga de pollo al ajillo",
+     "marca": "",
+     "precio": 4.69,
+     "antes": 7.95,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Longaniza fresca 500 g",
+     "marca": "",
+     "precio": 2.45,
+     "antes": null,
+     "formato": "500 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Redondo de vacuno Angus",
+     "marca": "",
+     "precio": 12.49,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Langostino cocido grande 600 g",
+     "marca": "",
+     "precio": 5.09,
+     "antes": null,
+     "formato": "600 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Salmón ahumado 400 g",
+     "marca": "",
+     "precio": 9.99,
+     "antes": null,
+     "formato": "400 g",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Leche semidesnatada 1 L",
+     "marca": "Pinta",
+     "precio": 0.81,
+     "antes": null,
+     "formato": "1 L",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Queso gran reserva",
+     "marca": "",
+     "precio": 2.29,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Aceite de oliva virgen extra",
+     "marca": "",
+     "precio": 4.89,
+     "antes": 7.25,
+     "formato": "1 L",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Caldo casero de pollo",
+     "marca": "",
+     "precio": 1.15,
+     "antes": 2.29,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Caldo de pollo en pastillas",
+     "marca": "",
+     "precio": 1.48,
+     "antes": 2.95,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Guacamole 200 g",
+     "marca": "Chef Select",
+     "precio": 1.29,
+     "antes": null,
+     "formato": "200 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Anacardo natural 200 g",
+     "marca": "Alesto",
+     "precio": 2.19,
+     "antes": null,
+     "formato": "200 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Barritas de pan",
+     "marca": "",
+     "precio": 1.19,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Turrón de cacahuete",
+     "marca": "",
+     "precio": 0.99,
+     "antes": 1.45,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Papá Noel de chocolate",
+     "marca": "",
+     "precio": 1.39,
+     "antes": 1.99,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Snickers / Mars",
+     "marca": "",
+     "precio": 0.44,
+     "antes": 1.45,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Vino tinto Castilla y León",
+     "marca": "",
+     "precio": 2.0,
+     "antes": 3.99,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-20",
+     "categoria": "bebidas"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "Lidl · Ofertas semanales",
+     "uri": "https://www.lidl.es/c/store/ofertas-semanales/a10089449"
+    },
+    {
+     "title": "QuéFalta · Folleto Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/folleto/"
+    },
+    {
+     "title": "Radar Super · Folleto Lidl",
+     "uri": "https://radarsuper.com/folletos/lidl"
+    }
+   ]
+  },
+  "aldi": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": []
+  },
+  "carrefour": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": []
+  },
+  "dia": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": []
+  },
+  "alcampo": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": []
+  },
+  "eroski": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": []
+  }
+ }
+}
