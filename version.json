@@ -1,15 +1,15 @@
 {
-  "version": "2.3",
-  "code": 24,
+  "version": "2.4",
+  "code": 25,
   "notes": [
-    "Comparar precios sin Gemini: Mercadona, Aldi, Carrefour, Dia, Alcampo y Eroski con precios de esta semana, más tus tickets",
-    "Estimación de lo que vas a gastar en la cesta y en el modo compra",
-    "Deslizar a la derecha para meter en el carro, ahora sí",
-    "Código de barras: dice qué es (patatas fritas, galletas, leche…) aunque la etiqueta esté en italiano",
-    "Más de 30 productos nuevos dibujados y colores de verdad: pimiento verde, uvas blancas, cebolla morada, vino blanco…",
-    "Batch cooking: guarda el plan para cocinarlo otro día y ve tachando pasos",
-    "Fotos de recetas: primero la del vídeo o la web de donde vino, y más fuentes además de Wikipedia"
+    "Estante nuevo en En casa: especias, salsas y básicos en botes de cristal que muestran cuánto queda (y libera sitio en la despensa)",
+    "Recetas: ya no se corta la categoría elegida ni la tarjeta de fotos con letra grande",
+    "Aviso «Más barato donde ya vas»: si algo de tu lista cuesta menos en otro súper al que vas, te lo dice y lo cambias con un toque",
+    "Hoy: batch cooking del día, recetas para aprovechar lo que caduca, presupuesto del mes y «Añadir todo» de lo que se acaba",
+    "Aviso al llegar al 80 % del presupuesto y si te pasas",
+    "Compra compartida: ves en directo a quien está comprando en otra tienda",
+    "Ofertas: Claude lee también los folletos en PDF de Lidl, Lupa y otros"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.3.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.4.apk",
   "date": "2026-12-17"
 }
