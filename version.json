@@ -1,9 +1,18 @@
 {
-  "version": "1.9",
-  "code": 20,
+  "version": "2.0",
+  "code": 21,
   "notes": [
-    "Ideas: escribe uno o varios ingredientes (p. ej. carne picada) y te dice si combinan, cómo aprovecharlos y qué recetas hacer"
+    "Despensa, nevera y congelador en 3D (Productos → En casa): toca algo para decir cuánto queda o moverlo",
+    "Si una receta pide una cucharada de mostaza y la tienes, no va a la cesta; si no, va un bote",
+    "Botón «Buscar fotos» para tus recetas",
+    "Ofertas leyendo la web de cada súper (Aldi y otros) sin pagar",
+    "Avisos la noche antes: remojo, descongelar, marinar",
+    "Cesta por pasillos y quién va a cada súper",
+    "Personas por comida en el menú",
+    "Recetas desde cualquier web de recetas",
+    "Compartir receta como imagen",
+    "Widget rediseñado (con modo oscuro)"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.9.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.0.apk",
   "date": "2026-12-17"
 }
