@@ -25,3 +25,20 @@ Un archivo por zona: `ES-leon.json`, `ES-madrid.json`, `IT-san-benedetto-del-tro
 Ids de cadena: lidl, mercadona, lupa, aldi, carrefour, dia, alcampo, eroski, gadis, alimerka, froiz, coviran, bm, elarbol, ahorramas (ES);
 lidl, conad, coop, eurospin, aldi, tigre, despar, md, esselunga, carrefour, penny, siconte, pam, famila, todis, crai (IT).
 Categorías: fruta, carne, pescado, lacteos, panaderia, despensa, bebidas, congelados, limpieza, higiene, otros.
+
+## Precios normales («cesta básica»)
+
+Para el comparador, cada cadena lleva también `precios`: el precio normal (sin oferta) de unos 40 productos básicos,
+marca propia y formato habitual. Se rellena poco a poco; si un precio no se encuentra en una fuente actual, se deja fuera.
+
+```json
+"precios": [
+  { "item": "Leche entera", "producto": "Leche entera Hacendado", "precio": 0.97, "formato": "1 L", "por_unidad": 0.97, "unidad": "l" }
+]
+```
+
+Lista de básicos: leche entera, leche semidesnatada, huevos (docena), pan de molde, barra de pan, aceite de oliva virgen extra 1 L,
+aceite de girasol 1 L, arroz 1 kg, macarrones 500 g, espaguetis 500 g, harina 1 kg, azúcar 1 kg, sal, tomate frito, atún en lata,
+garbanzos cocidos, lentejas, yogur natural (pack 4), queso en lonchas, mantequilla, jamón cocido, pechuga de pollo, carne picada,
+plátanos, manzanas, naranjas, tomates, cebollas, patatas, zanahorias, pimiento rojo, pimiento verde, lechuga, ajos,
+café molido, agua 1,5 L, cerveza lata, papel higiénico, detergente, lavavajillas.

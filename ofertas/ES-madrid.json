@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:50:06Z",
+ "updated": "2026-12-17T21:56:01Z",
  "zone": "Madrid",
  "chains": {
   "lidl": {
@@ -314,32 +314,1087 @@
   "mercadona": {
    "validez": "Mercadona no hace ofertas semanales",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Hacendado",
+     "precio": 0.96,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Hacendado",
+     "precio": 0.83,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Huevos medianos M",
+     "precio": 2.85,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Hacendado",
+     "precio": 4.0,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Hacendado, en garrafa de 5 l",
+     "precio": 1.72,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Hacendado",
+     "precio": 1.15,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Hacendado",
+     "precio": 1.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Hacendado",
+     "precio": 0.85,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Hacendado",
+     "precio": 1.35,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Hacendado",
+     "precio": 1.15,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Hacendado",
+     "precio": 6.5,
+     "formato": "lata grande 650 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Hacendado",
+     "precio": 1.33,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pechuga de pollo",
+     "producto": "Hacendado (congelada)",
+     "precio": 6.1,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Plátanos",
+     "producto": "Plátano de Canarias IGP",
+     "precio": 2.75,
+     "formato": "1 kg (de Canarias)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "malla 5 kg",
+     "precio": 0.86,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate pera",
+     "precio": 2.0,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "Cebollas",
+     "precio": 1.5,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 1.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Hacendado",
+     "precio": 4.4,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Hacendado",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Bosque Verde",
+     "precio": 2.45,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Hacendado",
+     "precio": 3.5,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Hacendado",
+     "precio": 2.05,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   "aldi": {
    "validez": "Pendiente: lo rellena la tarea semanal de Claude",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Aldi",
+     "precio": 0.96,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Aldi",
+     "precio": 0.83,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Aldi, en garrafa de 3 l",
+     "precio": 3.66,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Aldi, en garrafa de 5 l",
+     "precio": 1.71,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Aldi",
+     "precio": 1.09,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Aldi",
+     "precio": 1.15,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Aldi",
+     "precio": 1.29,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Aldi",
+     "precio": 1.09,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Aldi",
+     "precio": 6.49,
+     "formato": "lata grande 650 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate pera",
+     "precio": 1.59,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Aldi",
+     "precio": 2.09,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Aldi",
+     "precio": 3.29,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   "carrefour": {
    "validez": "Pendiente: lo rellena la tarea semanal de Claude",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Carrefour Classic",
+     "precio": 0.94,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Carrefour",
+     "precio": 0.81,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "El Mercado, en pack de 24",
+     "precio": 2.62,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Carrefour",
+     "precio": 4.0,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Sos, en paquete de 2 kg",
+     "precio": 1.85,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Carrefour",
+     "precio": 1.7,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Carrefour Classic",
+     "precio": 0.9,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Carrefour Classic",
+     "precio": 1.26,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Carrefour Classic",
+     "precio": 1.15,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Carrefour",
+     "precio": 1.29,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pechuga de pollo",
+     "producto": "El Mercado",
+     "precio": 6.19,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "bolsa 6 kg",
+     "precio": 0.96,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate pera",
+     "precio": 1.95,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "Carrefour",
+     "precio": 1.45,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 1.19,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Carrefour Classic",
+     "precio": 4.39,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Carrefour",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Carrefour, en pack de 32",
+     "precio": 2.32,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "El Mercado",
+     "precio": 3.65,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Carrefour Classic",
+     "precio": 2.05,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   "dia": {
    "validez": "Pendiente: lo rellena la tarea semanal de Claude",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Dia Láctea",
+     "precio": 0.96,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Dia Láctea",
+     "precio": 0.83,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Dia, en pack de 24",
+     "precio": 2.63,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Dia",
+     "precio": 4.0,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Diasol, en garrafa de 5 l",
+     "precio": 1.73,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "J. Sendra",
+     "precio": 1.6,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Al Diante",
+     "precio": 1.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Dia",
+     "precio": 0.9,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Vegecampo",
+     "precio": 1.32,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "El Molino de Dia",
+     "precio": 1.15,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Mari Marinera",
+     "precio": 6.5,
+     "formato": "lata grande 650 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Dia Láctea",
+     "precio": 1.33,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "bolsa 4 kg",
+     "precio": 1.12,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate pera",
+     "precio": 2.22,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "malla 1 kg",
+     "precio": 1.0,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 0.95,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Cafetería de Dia",
+     "precio": 4.49,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Vegecampo",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "La Llama",
+     "precio": 2.4,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Nuestra Alacena",
+     "precio": 3.79,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Dia Láctea",
+     "precio": 2.05,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   "alcampo": {
    "validez": "Pendiente: lo rellena la tarea semanal de Claude",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Alcampo",
+     "precio": 0.95,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Alcampo",
+     "precio": 0.82,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Auchan, en pack de 30",
+     "precio": 2.75,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Alcampo",
+     "precio": 4.0,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Alcampo, en garrafa de 5 l",
+     "precio": 1.72,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Alcampo",
+     "precio": 1.05,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Alcampo",
+     "precio": 1.58,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Azucarera",
+     "precio": 0.9,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Alcampo",
+     "precio": 1.47,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Alcampo",
+     "precio": 1.21,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Alcampo",
+     "precio": 6.49,
+     "formato": "lata grande 650 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Auchan",
+     "precio": 1.38,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "malla 5 kg",
+     "precio": 1.06,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "malla 2 kg",
+     "precio": 1.0,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 1.08,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Alcampo, 2 × 250 g",
+     "precio": 4.98,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Alcampo",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Renova",
+     "precio": 1.96,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Auchan",
+     "precio": 4.5,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Asturiana",
+     "precio": 2.99,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   "ahorramas": {
    "validez": "Pendiente: lo rellena la tarea semanal de Claude",
    "ofertas": [],
-   "fuentes": []
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Alipende",
+     "precio": 0.96,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Alipende",
+     "precio": 0.83,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Alipende, en pack de 24",
+     "precio": 2.63,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Hojiblanca, en garrafa de 5 l",
+     "precio": 3.59,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Alipende, en garrafa de 5 l",
+     "precio": 1.72,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Alipende",
+     "precio": 1.15,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Azucarera",
+     "precio": 0.85,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Alipende",
+     "precio": 1.15,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Alipende",
+     "precio": 6.5,
+     "formato": "lata grande 650 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Alipende",
+     "precio": 1.33,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pechuga de pollo",
+     "producto": "Alipende",
+     "precio": 6.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Plátanos",
+     "producto": "Plátano canario",
+     "precio": 2.25,
+     "formato": "1 kg (de Canarias)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "malla 5 kg",
+     "precio": 0.86,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate",
+     "precio": 2.39,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "Buti",
+     "precio": 1.49,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 1.19,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Alipende, 2 × 250 g",
+     "precio": 5.0,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Alipende",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Lanta",
+     "precio": 2.45,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Alipende",
+     "precio": 3.59,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Alipende",
+     "precio": 2.05,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
+  },
+  "eroski": {
+   "validez": "Pendiente: lo rellena la tarea semanal de Claude",
+   "ofertas": [],
+   "fuentes": [
+    {
+     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
+     "uri": "https://finditapp.es/precios"
+    },
+    {
+     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
+     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+    }
+   ],
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Bomilk",
+     "precio": 0.96,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Bomilk",
+     "precio": 0.83,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Eroski, en pack de 18",
+     "precio": 2.99,
+     "formato": "docena (M)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Eroski, en garrafa de 3 l",
+     "precio": 3.67,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Eroski, en garrafa de 5 l",
+     "precio": 1.72,
+     "formato": "1 l",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Eroski",
+     "precio": 1.69,
+     "formato": "1 kg (redondo)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Eroski Basic",
+     "precio": 1.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Eroski",
+     "precio": 0.85,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Eroski Basic",
+     "precio": 1.35,
+     "formato": "pack 3 briks (~1,2 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Eroski",
+     "precio": 1.15,
+     "formato": "820 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Eroski Basic",
+     "precio": 1.33,
+     "formato": "pack 8 (1 kg)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Pechuga de pollo",
+     "producto": "Eroski",
+     "precio": 6.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Plátanos",
+     "producto": "Plátano de Canarias IGP",
+     "precio": 2.95,
+     "formato": "1 kg (de Canarias)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Patatas",
+     "producto": "malla 5 kg",
+     "precio": 1.0,
+     "formato": "1 kg (en malla)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Tomate bola",
+     "precio": 2.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "malla 2 kg",
+     "precio": 1.4,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "bolsa",
+     "precio": 1.2,
+     "formato": "1 kg",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Eroski Basic",
+     "precio": 4.4,
+     "formato": "500 g",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Eroski",
+     "precio": 1.9,
+     "formato": "1 kg (secos)",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Eroski Basic, en pack de 24",
+     "precio": 2.5,
+     "formato": "12 rollos",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Eroski Basic",
+     "precio": 3.51,
+     "formato": "450 g en lonchas",
+     "fecha": "2026-12-17"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Eroski",
+     "precio": 2.05,
+     "formato": "250 g",
+     "fecha": "2026-12-17"
+    }
+   ]
   }
  }
 }
