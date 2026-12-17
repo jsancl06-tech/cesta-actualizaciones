@@ -1,11 +1,9 @@
 {
-  "version": "1.8",
-  "code": 19,
+  "version": "1.9",
+  "code": 20,
   "notes": [
-    "La IA usa los modelos nuevos y gratis de Gemini (los 2.5 ya no funcionan con claves nuevas)",
-    "Poner la clave es mucho más fácil: un botón te lleva a sacarla y al volver la app la pega sola",
-    "«Inteligencia artificial» tiene su propia entrada en Más"
+    "Ideas: escribe uno o varios ingredientes (p. ej. carne picada) y te dice si combinan, cómo aprovecharlos y qué recetas hacer"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.8.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.9.apk",
   "date": "2026-12-17"
 }
