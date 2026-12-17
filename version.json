@@ -1,16 +1,17 @@
 {
-  "version": "2.1",
-  "code": 22,
+  "version": "2.2",
+  "code": 23,
   "notes": [
-    "Despensa con productos dibujados (leche, aceite, huevos, pan, fruta…), cantidades y tamaño",
-    "Foto de la nevera, despensa o congelador → inventario",
-    "Recetas por categorías: cuchara, postres, meriendas, sanas…",
-    "Ofertas de la semana recogidas por Claude (Lidl incluido) y avisos de buenas ofertas",
-    "Fotos automáticas solo si son del plato, y botón para quitar las malas",
-    "Widget más simple; el + y el micro van directos",
-    "Dictado instantáneo para cosas cortas",
-    "Compartir receta como imagen: ahora sale entera"
+    "Nueva pantalla «Hoy»: lo que comes, lo que caduca, lo que se acaba, buenas ofertas y la próxima compra",
+    "Ofertas de la semana sin clave de Gemini (Lidl ya está; el resto lo añade Claude cada lunes y jueves)",
+    "Escanear código de barras para añadir a la cesta o a casa",
+    "Historial de lo que pagas por cada producto, con gráfico",
+    "Modo compra: desliza para meter en el carro, total gastado en vivo y quién ha cogido cada cosa",
+    "Menú con IA que aprovecha lo que tienes y lo que caduca",
+    "Receta para la tele o el ordenador (pantalla grande)",
+    "Despensa con luz, avisos de caducidad y lo recién comprado destacado",
+    "Dibujos de productos en toda la app y fotos de recetas elegidas por la IA"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.1.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.2.apk",
   "date": "2026-12-17"
 }
