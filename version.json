@@ -1,13 +1,9 @@
 {
-  "version": "1.2",
-  "code": 13,
+  "version": "1.3",
+  "code": 14,
   "notes": [
-    "Cesta en italiano y en inglés (Más → Ajustes → Idioma)",
-    "Menú semanal con IA: con tus recetas, nuevas o mezcla, según tu cocina y la dificultad que quieras",
-    "Ideas sencillas: recetas fáciles y buenas para guardar con un toque",
-    "Tu cocina (horno, airfryer, microondas, olla lenta…) y dificultad en cada receta",
-    "Recetas desde vídeo mucho más rápidas con el nuevo Gemini"
+    "Si Gemini está saturado, la app reintenta sola y prueba otros modelos antes de darte error"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.2.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-1.3.apk",
   "date": "2026-12-15"
 }
