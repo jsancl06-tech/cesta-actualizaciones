@@ -1,18 +1,16 @@
 {
-  "version": "2.0",
-  "code": 21,
+  "version": "2.1",
+  "code": 22,
   "notes": [
-    "Despensa, nevera y congelador en 3D (Productos → En casa): toca algo para decir cuánto queda o moverlo",
-    "Si una receta pide una cucharada de mostaza y la tienes, no va a la cesta; si no, va un bote",
-    "Botón «Buscar fotos» para tus recetas",
-    "Ofertas leyendo la web de cada súper (Aldi y otros) sin pagar",
-    "Avisos la noche antes: remojo, descongelar, marinar",
-    "Cesta por pasillos y quién va a cada súper",
-    "Personas por comida en el menú",
-    "Recetas desde cualquier web de recetas",
-    "Compartir receta como imagen",
-    "Widget rediseñado (con modo oscuro)"
+    "Despensa con productos dibujados (leche, aceite, huevos, pan, fruta…), cantidades y tamaño",
+    "Foto de la nevera, despensa o congelador → inventario",
+    "Recetas por categorías: cuchara, postres, meriendas, sanas…",
+    "Ofertas de la semana recogidas por Claude (Lidl incluido) y avisos de buenas ofertas",
+    "Fotos automáticas solo si son del plato, y botón para quitar las malas",
+    "Widget más simple; el + y el micro van directos",
+    "Dictado instantáneo para cosas cortas",
+    "Compartir receta como imagen: ahora sale entera"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.0.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.1.apk",
   "date": "2026-12-17"
 }
