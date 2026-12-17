@@ -1,17 +1,15 @@
 {
-  "version": "2.2",
-  "code": 23,
+  "version": "2.3",
+  "code": 24,
   "notes": [
-    "Nueva pantalla «Hoy»: lo que comes, lo que caduca, lo que se acaba, buenas ofertas y la próxima compra",
-    "Ofertas de la semana sin clave de Gemini (Lidl ya está; el resto lo añade Claude cada lunes y jueves)",
-    "Escanear código de barras para añadir a la cesta o a casa",
-    "Historial de lo que pagas por cada producto, con gráfico",
-    "Modo compra: desliza para meter en el carro, total gastado en vivo y quién ha cogido cada cosa",
-    "Menú con IA que aprovecha lo que tienes y lo que caduca",
-    "Receta para la tele o el ordenador (pantalla grande)",
-    "Despensa con luz, avisos de caducidad y lo recién comprado destacado",
-    "Dibujos de productos en toda la app y fotos de recetas elegidas por la IA"
+    "Comparar precios sin Gemini: Mercadona, Aldi, Carrefour, Dia, Alcampo y Eroski con precios de esta semana, más tus tickets",
+    "Estimación de lo que vas a gastar en la cesta y en el modo compra",
+    "Deslizar a la derecha para meter en el carro, ahora sí",
+    "Código de barras: dice qué es (patatas fritas, galletas, leche…) aunque la etiqueta esté en italiano",
+    "Más de 30 productos nuevos dibujados y colores de verdad: pimiento verde, uvas blancas, cebolla morada, vino blanco…",
+    "Batch cooking: guarda el plan para cocinarlo otro día y ve tachando pasos",
+    "Fotos de recetas: primero la del vídeo o la web de donde vino, y más fuentes además de Wikipedia"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.2.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.3.apk",
   "date": "2026-12-17"
 }
