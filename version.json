@@ -1,15 +1,11 @@
 {
-  "version": "2.4",
-  "code": 25,
+  "version": "2.6",
+  "code": 27,
   "notes": [
-    "Estante nuevo en En casa: especias, salsas y básicos en botes de cristal que muestran cuánto queda (y libera sitio en la despensa)",
-    "Recetas: ya no se corta la categoría elegida ni la tarjeta de fotos con letra grande",
-    "Aviso «Más barato donde ya vas»: si algo de tu lista cuesta menos en otro súper al que vas, te lo dice y lo cambias con un toque",
-    "Hoy: batch cooking del día, recetas para aprovechar lo que caduca, presupuesto del mes y «Añadir todo» de lo que se acaba",
-    "Aviso al llegar al 80 % del presupuesto y si te pasas",
-    "Compra compartida: ves en directo a quien está comprando en otra tienda",
-    "Ofertas: Claude lee también los folletos en PDF de Lidl, Lupa y otros"
+    "Ahora se llama «La cesta» (en italiano «La spesa», en inglés «Basket»): el nombre y el idioma siguen al del móvil",
+    "Importar receta: desde una foto (libro o papel), un archivo tuyo (PDF, Word, texto) o un enlace, y se pasa al formato de tus recetas",
+    "Dientes de ajo, claras, zumo de limón, hojas de laurel…: en la compra y en casa salen como Ajo, Huevos, Limón y Laurel; la receta guarda «2 dientes»"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.4.apk",
-  "date": "2026-12-17"
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.6.apk",
+  "date": "2026-12-18"
 }
