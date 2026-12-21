@@ -1,242 +1,416 @@
 {
- "updated": "2026-12-21T09:55:05Z",
+ "updated": "2026-12-21T10:03:52Z",
  "zone": "Madrid",
  "chains": {
   "lidl": {
-   "validez": "Rebajas vistas el 21 de diciembre; folleto del 21 al 27 de diciembre (no todas están confirmadas en el folleto)",
+   "validez": "del 21 al 27 de diciembre",
    "ofertas": [
     {
-     "nombre": "Plátano de Canarias",
+     "nombre": "Mango a granel",
      "marca": "",
-     "precio": 1.89,
-     "antes": 2.79,
-     "formato": "",
-     "promo": "-32 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Aguacate",
-     "marca": "",
-     "precio": 3.79,
-     "antes": 5.49,
+     "precio": 1.99,
+     "antes": 2.89,
      "formato": "kg",
-     "promo": "-31 %",
-     "hasta": "",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
      "categoria": "fruta"
     },
     {
-     "nombre": "Melón piel de sapo",
+     "nombre": "Kiwi verde a granel",
      "marca": "",
-     "precio": 1.69,
-     "antes": 1.89,
-     "formato": "",
-     "promo": "-11 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Pepino Almería",
-     "marca": "",
-     "precio": 0.65,
-     "antes": 1.49,
-     "formato": "",
-     "promo": "-56 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Brotes tiernos maxi 175 g",
-     "marca": "Chef Select",
-     "precio": 1.35,
-     "antes": 1.59,
-     "formato": "175 g",
-     "promo": "-15 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Gamba cocida 25/35 piezas 250 g",
-     "marca": "",
-     "precio": 3.79,
-     "antes": 5.49,
-     "formato": "250 g",
-     "promo": "-31 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Lomitos de salmón ahumado 240 g",
-     "marca": "Deluxe",
-     "precio": 11.99,
-     "antes": 12.99,
-     "formato": "240 g",
-     "promo": "-8 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Varitas de merluza 450 g",
-     "marca": "Ocean Sea",
-     "precio": 2.79,
-     "antes": 3.35,
-     "formato": "450 g",
-     "promo": "-17 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Rabas empanadas 500 g",
-     "marca": "Ocean Sea",
-     "precio": 3.25,
+     "precio": 2.29,
      "antes": 3.89,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Boniato a granel",
+     "marca": "",
+     "precio": 1.59,
+     "antes": 2.39,
+     "formato": "kg",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Fresas 500 g",
+     "marca": "",
+     "precio": 3.99,
+     "antes": 5.75,
      "formato": "500 g",
-     "promo": "-17 %",
-     "hasta": "",
-     "categoria": "congelados"
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Lasaña prémium de pato, foie y boletus 350 g",
-     "marca": "Deluxe",
-     "precio": 2.69,
-     "antes": 3.99,
-     "formato": "350 g",
-     "promo": "-33 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Tomate cherry rama 300 g",
+     "marca": "",
+     "precio": 1.99,
+     "antes": 2.79,
+     "formato": "300 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Mousse de pato 125 g",
-     "marca": "Deluxe",
-     "precio": 1.69,
-     "antes": 2.69,
-     "formato": "125 g",
-     "promo": "-37 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Tomate Marmande a granel",
+     "marca": "",
+     "precio": 3.25,
+     "antes": null,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Paté de campaña 190 g",
-     "marca": "Deluxe",
-     "precio": 1.49,
-     "antes": 2.29,
-     "formato": "190 g",
-     "promo": "-35 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Arándanos 250 g",
+     "marca": "",
+     "precio": 3.49,
+     "antes": null,
+     "formato": "250 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Paté de jamón serrano 125 g",
-     "marca": "Deluxe",
-     "precio": 1.19,
-     "antes": 1.79,
-     "formato": "125 g",
-     "promo": "-34 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Bombón de mousse de pato con manzana 180 g",
-     "marca": "Deluxe",
-     "precio": 2.59,
+     "nombre": "Castañas 500 g",
+     "marca": "",
+     "precio": 2.75,
      "antes": 3.49,
-     "formato": "180 g",
-     "promo": "-26 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "formato": "500 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Conos 200 g",
-     "marca": "Snack Day",
-     "precio": 1.09,
-     "antes": 1.35,
-     "formato": "200 g",
-     "promo": "-19 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Mandarina, caja 2,3 kg",
+     "marca": "",
+     "precio": 3.55,
+     "antes": 4.59,
+     "formato": "2,3 kg",
+     "promo": "Con Lidl Plus · Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Panettone 850 g",
-     "marca": "Favorina",
-     "precio": 2.45,
-     "antes": 4.99,
-     "formato": "850 g",
-     "promo": "-51 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Dátiles Medjool 1 kg",
+     "marca": "",
+     "precio": 7.89,
+     "antes": 11.99,
+     "formato": "1 kg",
+     "promo": "Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Papá Noel de chocolate 110 g",
-     "marca": "Favorina",
-     "precio": 1.39,
-     "antes": 1.99,
-     "formato": "110 g",
-     "promo": "-30 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Bolitas de chocolate con leche 200 g",
-     "marca": "Favorina",
-     "precio": 1.79,
-     "antes": 2.49,
-     "formato": "200 g",
-     "promo": "-28 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Turrón de almendras con leche 230 g",
-     "marca": "Suchard",
-     "precio": 3.75,
-     "antes": 4.99,
-     "formato": "230 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Turrón Oreo blanco 230 g",
-     "marca": "Suchard",
-     "precio": 3.75,
-     "antes": 4.99,
-     "formato": "230 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Turrón 587 g",
-     "marca": "Suchard",
-     "precio": 7.99,
-     "antes": 9.98,
-     "formato": "587 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Suchard Mini Sabores 130 g",
-     "marca": "Suchard",
+     "nombre": "Secreto de cerdo 600 g aprox.",
+     "marca": "",
      "precio": 2.99,
      "antes": 3.59,
-     "formato": "130 g",
-     "promo": "-17 %",
-     "hasta": "",
+     "formato": "600 g aprox.",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Chuleta de lomo de cerdo",
+     "marca": "",
+     "precio": 4.99,
+     "antes": 6.19,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Milanesa de cerdo rellena 300 g aprox.",
+     "marca": "",
+     "precio": 2.65,
+     "antes": 3.25,
+     "formato": "300 g aprox.",
+     "promo": "Con Lidl Plus · Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Solomillo crujiente de pollo 500 g aprox.",
+     "marca": "",
+     "precio": 3.65,
+     "antes": 4.35,
+     "formato": "500 g aprox.",
+     "promo": "Con Lidl Plus · Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Muslos de pollo con patatas y cebolla 650 g aprox.",
+     "marca": "",
+     "precio": 3.19,
+     "antes": null,
+     "formato": "650 g aprox.",
+     "promo": "Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Redondo de cerdo y vacuno con pasas 900 g",
+     "marca": "",
+     "precio": 6.99,
+     "antes": 8.99,
+     "formato": "900 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Redondo de cerdo con cebolla y bacon 800 g",
+     "marca": "",
+     "precio": 6.49,
+     "antes": 7.99,
+     "formato": "800 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Cuarto de cochinillo lechal",
+     "marca": "Deluxe",
+     "precio": 19.99,
+     "antes": 24.99,
+     "formato": "kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Filete de salmón 600 g aprox.",
+     "marca": "",
+     "precio": 10.29,
+     "antes": 13.79,
+     "formato": "600 g aprox.",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Langostinos 1 kg",
+     "marca": "",
+     "precio": 7.49,
+     "antes": 9.98,
+     "formato": "1 kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Gambas cocidas 500 g",
+     "marca": "",
+     "precio": 7.99,
+     "antes": 10.98,
+     "formato": "500 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Langostino cocido 400 g",
+     "marca": "",
+     "precio": 2.99,
+     "antes": 3.75,
+     "formato": "400 g",
+     "promo": "Con Lidl Plus · Solo el 23 de diciembre",
+     "hasta": "2026-12-23",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Pulpo entero cocido 400 g",
+     "marca": "",
+     "precio": 10.39,
+     "antes": 12.99,
+     "formato": "400 g",
+     "promo": "Con Lidl Plus · Solo el 23 de diciembre",
+     "hasta": "2026-12-23",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Patas de pulpo cocidas 250 g",
+     "marca": "",
+     "precio": 7.19,
+     "antes": 9.99,
+     "formato": "250 g",
+     "promo": "Con Lidl Plus · Solo el 23 de diciembre",
+     "hasta": "2026-12-23",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Bogavante crudo 400 g",
+     "marca": "Deluxe",
+     "precio": 10.39,
+     "antes": 12.99,
+     "formato": "400 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Mantequilla 250 g",
+     "marca": "Milbona",
+     "precio": 1.75,
+     "antes": 1.99,
+     "formato": "250 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Queso para untar light 300 g",
+     "marca": "Milbona",
+     "precio": 1.15,
+     "antes": 1.35,
+     "formato": "300 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Yogur bebible 1,5 kg",
+     "marca": "Milbona",
+     "precio": 1.55,
+     "antes": 1.99,
+     "formato": "1,5 kg",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Café natural molido 250 g",
+     "marca": "Bellarom",
+     "precio": 2.39,
+     "antes": null,
+     "formato": "250 g",
+     "promo": "2ª unidad a 1,20 € con Lidl Plus",
+     "hasta": "2026-12-27",
      "categoria": "despensa"
     },
     {
-     "nombre": "Mascarilla capilar lisos 400 ml",
-     "marca": "Cien",
+     "nombre": "Salsa de tomate con cebolla 560 g",
+     "marca": "Baresa",
      "precio": 1.39,
-     "antes": 1.99,
-     "formato": "400 ml",
-     "promo": "-30 %",
-     "hasta": "",
+     "antes": 1.79,
+     "formato": "560 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Masa de hojaldre 275 g",
+     "marca": "Chef Select",
+     "precio": 0.75,
+     "antes": 0.98,
+     "formato": "275 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Lasaña boloñesa 1 kg",
+     "marca": "Chef Select",
+     "precio": 3.99,
+     "antes": 5.49,
+     "formato": "1 kg",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Tortilla de patata trufada 400 g",
+     "marca": "Deluxe",
+     "precio": 2.79,
+     "antes": 3.49,
+     "formato": "400 g",
+     "promo": "Con Lidl Plus",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Confitura de frutos rojos 450 g",
+     "marca": "Maribel",
+     "precio": 1.69,
+     "antes": 2.29,
+     "formato": "450 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Calamares en salsa americana 3 × 78 g",
+     "marca": "Nixe",
+     "precio": 1.85,
+     "antes": 2.25,
+     "formato": "3 × 78 g",
+     "promo": "Con Lidl Plus · Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Pan brioche 450 g",
+     "marca": "La Cestera",
+     "precio": 1.49,
+     "antes": 1.89,
+     "formato": "450 g",
+     "promo": "",
+     "hasta": "2026-12-27",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Panecillo con semillas 90 g",
+     "marca": "",
+     "precio": 0.19,
+     "antes": 0.29,
+     "formato": "90 g",
+     "promo": "Con Lidl Plus · Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Lavavajillas concentrado aloe vera 1 L",
+     "marca": "W5",
+     "precio": 1.39,
+     "antes": 1.69,
+     "formato": "1 L",
+     "promo": "Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "limpieza"
+    },
+    {
+     "nombre": "Pastillas de lavavajillas, 80 uds",
+     "marca": "W5",
+     "precio": 4.49,
+     "antes": 5.49,
+     "formato": "80 uds",
+     "promo": "Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
+     "categoria": "limpieza"
+    },
+    {
+     "nombre": "Papel higiénico 16 rollos",
+     "marca": "Scottex",
+     "precio": 3.99,
+     "antes": 5.25,
+     "formato": "16 rollos",
+     "promo": "Del 24 al 27 de diciembre",
+     "hasta": "2026-12-27",
      "categoria": "higiene"
     }
    ],
    "fuentes": [
+    {
+     "title": "Lidl · Folleto de alimentación 21–27 dic (PDF)",
+     "uri": "https://assets.leaflets.schwarz/leaflets/pdfs/01a25a46-29c6-7b81-81cd-6ce3af8533cb/FOLLETO-ALIMENTACION-21-12-21-12-26-27-12-26-00.pdf"
+    },
     {
      "title": "RadarSuper · Ofertas Lidl",
      "uri": "https://radarsuper.com/folletos/lidl"
@@ -255,6 +429,27 @@
      "producto": "Tomate canario",
      "precio": 1.49,
      "formato": "1 kg",
+     "fecha": "2026-12-21"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Milbona",
+     "precio": 1.99,
+     "formato": "250 g",
+     "fecha": "2026-12-21"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Bellarom natural, 2 × 250 g",
+     "precio": 4.78,
+     "formato": "500 g",
+     "fecha": "2026-12-21"
+    },
+    {
+     "item": "Lavavajillas a mano",
+     "producto": "Concentrado aloe vera W5",
+     "precio": 1.69,
+     "formato": "1 l (concentrado)",
      "fecha": "2026-12-21"
     }
    ]
