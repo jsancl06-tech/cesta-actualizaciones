@@ -1,12 +1,13 @@
 {
-  "version": "2.7",
-  "code": 28,
+  "version": "2.8",
+  "code": 29,
   "notes": [
-    "Menús ya hechos cada semana (de temporada, en 30 minutos y vegetariano) y recetas nuevas en Recetas → Descubrir. Sin clave y respetando tu dieta",
-    "Más de 80 dibujos de productos nuevos o rehechos, y las recetas sin foto enseñan sus ingredientes",
-    "Casa compartida: deshacer ya no borra lo que ha hecho otra persona, y lo que quitas del menú no vuelve a salir",
-    "El dictado entiende «kilo y medio», «cuarto y mitad» y «due etti»; el widget cambia de día solo y el gasto cuenta lo que no tenía precio"
+    "Aprende dónde compras cada cosa y cuánto sueles llevar: lo nuevo va solo a su tienda. Lo ves en Más → Lo que he aprendido",
+    "Equilibrio de la semana: te dice si falta legumbre, pescado o verdura y qué plato cambiar",
+    "Menú de fiesta con la compra y el plan (Nochevieja y Reyes ya están), y repetir una semana que os gustó",
+    "Pega una lista de WhatsApp y cada cosa va a su tienda. Tu recetario en PDF para imprimir",
+    "Guarda tus datos en tu cuenta de Google con un toque, y hay una copia diaria en el móvil. Si algo falla, avisa en vez de quedarse en blanco"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.7.apk",
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.8.apk",
   "date": "2026-12-24"
 }
