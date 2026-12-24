@@ -1,11 +1,12 @@
 {
-  "version": "2.6",
-  "code": 27,
+  "version": "2.7",
+  "code": 28,
   "notes": [
-    "Ahora se llama «La cesta» (en italiano «La spesa», en inglés «Basket»): el nombre y el idioma siguen al del móvil",
-    "Importar receta: desde una foto (libro o papel), un archivo tuyo (PDF, Word, texto) o un enlace, y se pasa al formato de tus recetas",
-    "Dientes de ajo, claras, zumo de limón, hojas de laurel…: en la compra y en casa salen como Ajo, Huevos, Limón y Laurel; la receta guarda «2 dientes»"
+    "Menús ya hechos cada semana (de temporada, en 30 minutos y vegetariano) y recetas nuevas en Recetas → Descubrir. Sin clave y respetando tu dieta",
+    "Más de 80 dibujos de productos nuevos o rehechos, y las recetas sin foto enseñan sus ingredientes",
+    "Casa compartida: deshacer ya no borra lo que ha hecho otra persona, y lo que quitas del menú no vuelve a salir",
+    "El dictado entiende «kilo y medio», «cuarto y mitad» y «due etti»; el widget cambia de día solo y el gasto cuenta lo que no tenía precio"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.6.apk",
-  "date": "2026-12-18"
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.7.apk",
+  "date": "2026-12-24"
 }
