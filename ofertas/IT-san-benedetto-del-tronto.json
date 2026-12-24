@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T09:55:05Z",
+ "updated": "2026-12-24T09:52:42Z",
  "zone": "San Benedetto del Tronto",
  "chains": {
   "conad": {
-   "validez": "Prezzi in evidenza su PromoQui per San Benedetto, visti il 21 dicembre; la scadenza non è indicata. Volantini locali solo in immagini",
+   "validez": "volantino «Buone Feste» 14–24 dicembre (scade oggi); il nuovo «Buon 2027» 23–31 dic per San Benedetto non ha prodotti leggibili (solo immagini)",
    "ofertas": [
     {
      "nombre": "Clementine con foglia",
@@ -12,48 +12,68 @@
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
      "categoria": "fruta"
     },
     {
-     "nombre": "Finocchi",
+     "nombre": "Broccoletti",
      "marca": "",
-     "precio": 1.39,
+     "precio": 1.29,
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
      "categoria": "fruta"
     },
     {
-     "nombre": "Banane Cavendish Percorso Qualità",
+     "nombre": "Ananas Gold Percorso Qualità",
      "marca": "Conad",
-     "precio": 1.39,
+     "precio": 0.99,
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
      "categoria": "fruta"
     },
     {
-     "nombre": "Lonza di suino a trancio per arrosto",
-     "marca": "",
-     "precio": 4.99,
+     "nombre": "Mortadella Suprema",
+     "marca": "Fiorucci",
+     "precio": 0.95,
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
      "categoria": "carne"
     },
     {
-     "nombre": "Pasta di semola",
-     "marca": "De Cecco",
-     "precio": 0.82,
+     "nombre": "Pisellini Primavera",
+     "marca": "Findus",
+     "precio": 2.99,
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Nutella",
+     "marca": "Ferrero",
+     "precio": 5.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-24",
      "categoria": "despensa"
+    },
+    {
+     "nombre": "Pandoro / Panettone Classico",
+     "marca": "Bauli",
+     "precio": 3.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-24",
+     "categoria": "panaderia"
     },
     {
      "nombre": "Coca-Cola Regular",
@@ -62,17 +82,225 @@
      "antes": null,
      "formato": "",
      "promo": "",
-     "hasta": "",
+     "hasta": "2026-12-24",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Bibita gassata",
+     "marca": "San Pellegrino",
+     "precio": 1.09,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-24",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Acqua minerale effervescente naturale Maxima (fardello)",
+     "marca": "Ferrarelle",
+     "precio": 1.86,
+     "antes": null,
+     "formato": "fardello",
+     "promo": "",
+     "hasta": "2026-12-24",
      "categoria": "bebidas"
     }
    ],
    "fuentes": [
     {
+     "title": "PromoQui – Conad San Benedetto del Tronto",
+     "uri": "https://www.promoqui.it/san-benedetto-del-tronto/conad"
+    },
+    {
+     "title": "DoveConviene – Conad San Benedetto del Tronto (Buon 2027 fino al 31/12)",
+     "uri": "https://www.doveconviene.it/san-benedetto-del-tronto/volantino/conad"
+    },
+    {
      "title": "PromoQui · San Benedetto del Tronto",
      "uri": "https://www.promoqui.it/san-benedetto-del-tronto/offerte/iper-supermercati"
+    },
+    {
+     "title": "Conad Spesa Online - Latte",
+     "uri": "https://spesaonline.conad.it/c/latte--0404"
+    },
+    {
+     "title": "Conad Spesa Online - Uova",
+     "uri": "https://spesaonline.conad.it/c/uova-di-gallina--0406"
+    },
+    {
+     "title": "Conad Spesa Online - Pasta di semola",
+     "uri": "https://spesaonline.conad.it/c/pasta-di-semola--1004"
+    },
+    {
+     "title": "Conad Spesa Online - Riso",
+     "uri": "https://spesaonline.conad.it/c/riso--1005"
+    },
+    {
+     "title": "Conad Spesa Online - Olio, aceto e condimenti",
+     "uri": "https://spesaonline.conad.it/c/olio-aceto-condimenti--0801"
+    },
+    {
+     "title": "Conad Spesa Online - Farina",
+     "uri": "https://spesaonline.conad.it/c/farina--0505"
+    },
+    {
+     "title": "Conad Spesa Online - Zucchero",
+     "uri": "https://spesaonline.conad.it/c/zucchero-e-dolcificanti--0504"
+    },
+    {
+     "title": "Conad Spesa Online - Passate di pomodoro",
+     "uri": "https://spesaonline.conad.it/c/sughi-pronti-passate-pomodoro--0804"
+    },
+    {
+     "title": "Conad Spesa Online - Tonno",
+     "uri": "https://spesaonline.conad.it/c/tonno-e-altro-pesce-conservato--0809"
+    },
+    {
+     "title": "Conad Spesa Online - Formaggi",
+     "uri": "https://spesaonline.conad.it/c/formaggi--0401"
+    },
+    {
+     "title": "Conad Spesa Online - Salumi",
+     "uri": "https://spesaonline.conad.it/c/salumi--0208"
+    },
+    {
+     "title": "Conad Spesa Online - Caffè macinato",
+     "uri": "https://spesaonline.conad.it/c/caffe-macinato--0701"
+    },
+    {
+     "title": "Conad Spesa Online - Acqua",
+     "uri": "https://spesaonline.conad.it/c/acqua--1801"
+    },
+    {
+     "title": "Conad Spesa Online - Detersivi piatti",
+     "uri": "https://spesaonline.conad.it/c/sapone-per-piatti--1302"
+    },
+    {
+     "title": "Conad Spesa Online - Carta igienica",
+     "uri": "https://spesaonline.conad.it/c/cotone-fazzoletti-e-carta-igienica--1402"
     }
    ],
-   "precios": []
+   "precios": [
+    {
+     "item": "Leche entera",
+     "producto": "Latte Intero Microfiltrato Più Tempo Conad",
+     "precio": 1.39,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Latte UHT Parzialmente Scremato Conad",
+     "precio": 0.89,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Huevos",
+     "producto": "6 Uova fresche medie da galline allevate a terra Percorso Qualità Conad",
+     "precio": 1.79,
+     "formato": "6 uds",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Olio di semi di girasole Conad",
+     "precio": 1.89,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Riso Originario Conad",
+     "precio": 2.49,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Penne Lisce n.71 Conad",
+     "precio": 0.59,
+     "formato": "500 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Espaguetis",
+     "producto": "Spaghettini n.3 Conad",
+     "precio": 0.59,
+     "formato": "500 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Harina",
+     "producto": "Farina di grano tenero tipo 00 Conad",
+     "precio": 0.65,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Zucchero 100% italiano Conad",
+     "precio": 0.99,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Passata di pomodoro classica Conad",
+     "precio": 0.85,
+     "formato": "700 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Tonno all'olio di oliva Conad 4x70 g",
+     "precio": 3.15,
+     "formato": "280 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Queso en lonchas",
+     "producto": "Emmental a fette Freschi e Convenienti Conad",
+     "precio": 1.79,
+     "formato": "150 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Prosciutto cotto di alta qualità Freschi & Convenienti Conad",
+     "precio": 1.69,
+     "formato": "120 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Caffè macinato Qualità Classica Conad",
+     "precio": 3.39,
+     "formato": "250 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Agua mineral",
+     "producto": "Acqua minerale naturale Conad",
+     "precio": 0.3,
+     "formato": "1,5 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Lavavajillas a mano",
+     "producto": "Detersivo piatti Limone Conad",
+     "precio": 1.19,
+     "formato": "1 L",
+     "fecha": "2026-10-18"
+    },
+    {
+     "item": "Papel higiénico",
+     "producto": "Carta igienica Maxi rotoli 2 veli Conad",
+     "precio": 2.65,
+     "formato": "4 rotoli",
+     "fecha": "2026-10-22"
+    }
+   ]
   },
   "coop": {
    "validez": "Superstore Coop, dal 17 al 31 dicembre; la zona non è indicata, da verificare in negozio",
@@ -819,413 +1047,421 @@
    ]
   },
   "eurospin": {
-   "validez": "dal 10 al 24 dicembre",
+   "validez": "dal 28 dicembre 2026 al 3 gennaio 2027 (Speciale Capodanno; il volantino 10–24 dic scade oggi e non c'è volantino dal 25 al 27)",
    "ofertas": [
     {
-     "nombre": "Clementine con foglia",
-     "marca": "",
-     "precio": 1.49,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Ananas",
+     "nombre": "Clementine con foglia (rete 2 kg)",
      "marca": "",
      "precio": 0.99,
      "antes": null,
      "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Mele Red Delicious",
+     "marca": "",
+     "precio": 1.49,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Arance Tarocco",
+     "marca": "",
+     "precio": 1.79,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
      "nombre": "Pere Conference",
      "marca": "",
-     "precio": 1.99,
+     "precio": 1.79,
      "antes": null,
      "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Patate gialle, rete 4 kg",
+     "nombre": "Cavolfiore",
      "marca": "",
-     "precio": 0.69,
+     "precio": 1.29,
      "antes": null,
-     "formato": "kg (rete 4 kg)",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Pomodoro piccadilly 500 g",
+     "nombre": "Finocchi",
      "marca": "",
-     "precio": 1.99,
+     "precio": 1.49,
      "antes": null,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Insalata mista 500 g",
+     "nombre": "Carote",
      "marca": "",
      "precio": 0.99,
      "antes": null,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "1 kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Spinaci a cubetti",
+     "nombre": "Limoni in rete",
      "marca": "",
-     "precio": 0.95,
+     "precio": 1.49,
      "antes": null,
-     "formato": "",
-     "promo": "-20 %",
-     "hasta": "2026-12-24",
-     "categoria": "congelados"
+     "formato": "1 kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Cosciotto di pollo",
+     "nombre": "Litchi",
+     "marca": "",
+     "precio": 4.99,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Macinato misto bovino e suino",
+     "marca": "",
+     "precio": 7.99,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Luganega di suino",
+     "marca": "",
+     "precio": 7.49,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Filetti di pollo",
+     "marca": "",
+     "precio": 9.99,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Hamburger di tacchino",
+     "marca": "",
+     "precio": 1.39,
+     "antes": null,
+     "formato": "204 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Cotolette di pollo",
      "marca": "",
      "precio": 2.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Fettine di coppa di suino",
-     "marca": "",
-     "precio": 6.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Macinato sceltissimo di bovino adulto",
-     "marca": "",
-     "precio": 12.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Arrosto scelto di vitello",
-     "marca": "",
-     "precio": 13.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Fettine scelte di coscia di bovino",
-     "marca": "",
-     "precio": 15.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Tagliata di bovino adulto",
-     "marca": "",
-     "precio": 18.49,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Merluzzetti atlantici 500 g",
-     "marca": "Ondina",
-     "precio": 2.25,
-     "antes": null,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Seppioline 450 g",
-     "marca": "Ondina",
-     "precio": 4.49,
-     "antes": null,
-     "formato": "450 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Filetti di branzino 380 g",
-     "marca": "Ondina",
-     "precio": 6.39,
-     "antes": null,
-     "formato": "380 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Gamberi argentini 800 g",
-     "marca": "Ondina",
-     "precio": 7.89,
      "antes": null,
      "formato": "800 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
     },
     {
-     "nombre": "Gamberi indopacifici sgusciati 350 g",
+     "nombre": "Cotechino Modena IGP",
      "marca": "",
      "precio": 2.99,
+     "antes": 3.89,
+     "formato": "500 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Vongole",
+     "marca": "",
+     "precio": 3.99,
      "antes": null,
-     "formato": "350 g",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "500 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "pescado"
     },
     {
-     "nombre": "Filetto di salmone 250 g",
+     "nombre": "Filetto di salmone",
      "marca": "",
      "precio": 4.99,
      "antes": null,
      "formato": "250 g",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "pescado"
     },
     {
-     "nombre": "Salmone norvegese affumicato 150 g",
+     "nombre": "Salmone scozzese affumicato",
+     "marca": "",
+     "precio": 3.19,
+     "antes": null,
+     "formato": "100 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Fantasia di mare surgelata",
      "marca": "",
      "precio": 2.99,
      "antes": null,
-     "formato": "150 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
+     "formato": "500 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
     },
     {
-     "nombre": "Trancio di pesce spada",
-     "marca": "",
-     "precio": 13.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Polpo eviscerato",
-     "marca": "",
-     "precio": 13.99,
-     "antes": null,
-     "formato": "kg",
-     "promo": "Sconto 20 % alla cassa",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Vongole del Pacifico 400 g",
-     "marca": "",
-     "precio": 1.59,
-     "antes": null,
-     "formato": "400 g",
-     "promo": "Con app Eurospin Family",
-     "hasta": "2026-12-24",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Latte parzialmente scremato UHT 6 × 1 L",
+     "nombre": "Fritto misto di pesce",
      "marca": "",
      "precio": 4.69,
      "antes": null,
-     "formato": "6 × 1 L",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Mascarpone cremoso 500 g",
-     "marca": "",
-     "precio": 2.39,
-     "antes": null,
      "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "lacteos"
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
     },
     {
-     "nombre": "Mozzarella di Bufala Campana DOP 250 g",
+     "nombre": "Filetti di merluzzo",
      "marca": "",
-     "precio": 2.89,
-     "antes": null,
-     "formato": "250 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Grana Padano DOP Riserva",
-     "marca": "",
-     "precio": 11.89,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Parmigiano Reggiano DOP",
-     "marca": "",
-     "precio": 18.49,
-     "antes": null,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Olio extravergine di oliva 1 L",
-     "marca": "",
-     "precio": 4.49,
-     "antes": null,
-     "formato": "1 L",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Pasta di Gragnano IGP 500 g",
-     "marca": "Amo Essere",
-     "precio": 0.75,
-     "antes": null,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Riso Carnaroli 1 kg",
-     "marca": "",
-     "precio": 2.19,
-     "antes": null,
-     "formato": "1 kg",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Passata di pomodoro 700 g",
-     "marca": "",
-     "precio": 0.69,
-     "antes": null,
-     "formato": "700 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Lenticchie 400 g",
-     "marca": "",
-     "precio": 0.35,
+     "precio": 3.19,
      "antes": null,
      "formato": "400 g",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "despensa"
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
     },
     {
-     "nombre": "Filetti di tonno pinna gialla all'olio 260 g",
-     "marca": "Ondina",
-     "precio": 2.99,
+     "nombre": "Latte intero UHT",
+     "marca": "",
+     "precio": 0.79,
      "antes": null,
-     "formato": "260 g",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "1 L",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Grana Padano DOP 20 mesi",
+     "marca": "",
+     "precio": 11.99,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Mozzarella di bufala campana DOP (Family)",
+     "marca": "",
+     "precio": 2.15,
+     "antes": null,
+     "formato": "250 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Provolone Valpadana DOP piccante",
+     "marca": "",
+     "precio": 9.99,
+     "antes": null,
+     "formato": "kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Asiago fresco DOP a cubetti",
+     "marca": "",
+     "precio": 2.49,
+     "antes": null,
+     "formato": "",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Spaghetti o penne rigate",
+     "marca": "",
+     "precio": 1.19,
+     "antes": null,
+     "formato": "1 kg",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "despensa"
     },
     {
-     "nombre": "Capsule caffè 16 pz",
+     "nombre": "Lenticchie verdi Delizie dal Sole (Family)",
+     "marca": "",
+     "precio": 0.85,
+     "antes": 1.39,
+     "formato": "500 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Tortelli ricotta e spinaci / tortellini al crudo (Family)",
+     "marca": "",
+     "precio": 1.35,
+     "antes": 1.89,
+     "formato": "500 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Olio extravergine di oliva biologico",
+     "marca": "Amo Essere Eccellente",
+     "precio": 6.49,
+     "antes": null,
+     "formato": "750 ml",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Caffè Cuor d'Aroma Jerez",
      "marca": "Don Jerez",
-     "precio": 2.59,
+     "precio": 2.49,
      "antes": null,
-     "formato": "16 pz",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "formato": "250 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "despensa"
+    },
+    {
+     "nombre": "Frollini con gocce di cioccolato",
+     "marca": "Dolciando",
+     "precio": 1.65,
+     "antes": null,
+     "formato": "700 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Noci sgusciate",
+     "marca": "",
+     "precio": 3.19,
+     "antes": null,
+     "formato": "300 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Mandorle sgusciate (Family)",
+     "marca": "Sibamba",
+     "precio": 3.99,
+     "antes": null,
+     "formato": "400 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Pizzette margherita surgelate",
+     "marca": "Tre Mulini",
+     "precio": 1.59,
+     "antes": null,
+     "formato": "360 g",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Prosecco DOC Rosé Extra Dry",
+     "marca": "",
+     "precio": 3.09,
+     "antes": null,
+     "formato": "750 ml",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Aranciata",
+     "marca": "",
+     "precio": 0.59,
+     "antes": null,
+     "formato": "1,5 L",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Detersivo lavatrice liquido",
+     "marca": "Dexal",
+     "precio": 4.49,
+     "antes": null,
+     "formato": "4 L",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "limpieza"
+    },
+    {
+     "nombre": "Detersivo piatti",
+     "marca": "",
+     "precio": 1.79,
+     "antes": null,
+     "formato": "3 L",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
+     "categoria": "limpieza"
     },
     {
      "nombre": "Carta igienica 12 rotoli",
-     "marca": "La Setosa",
-     "precio": 2.79,
+     "marca": "Soft Dream",
+     "precio": 2.49,
      "antes": null,
      "formato": "12 rotoli",
-     "promo": "",
-     "hasta": "2026-12-24",
+     "promo": "dal 28 dicembre",
+     "hasta": "2027-01-03",
      "categoria": "higiene"
-    },
-    {
-     "nombre": "Asciugatutto Forte 3 rotoli",
-     "marca": "",
-     "precio": 1.89,
-     "antes": null,
-     "formato": "3 rotoli",
-     "promo": "-24 %",
-     "hasta": "2026-12-24",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Detersivo lavatrice con bicarbonato 45 lavaggi",
-     "marca": "Dexal",
-     "precio": 2.69,
-     "antes": null,
-     "formato": "45 lavaggi",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Gel piatti concentrato 1 L",
-     "marca": "Dexal",
-     "precio": 1.39,
-     "antes": null,
-     "formato": "1 L",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Ammorbidente concentrato 60 lavaggi",
-     "marca": "Dexal",
-     "precio": 1.29,
-     "antes": null,
-     "formato": "60 lavaggi",
-     "promo": "",
-     "hasta": "2026-12-24",
-     "categoria": "limpieza"
     }
    ],
    "fuentes": [
     {
-     "title": "Scontrino Felice · Volantino Eurospin 10–24 dicembre 2026",
+     "title": "Scontrino Felice – Anteprima volantino Eurospin 28 dic–3 gen",
      "uri": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/"
+    },
+    {
+     "title": "AnteprimaVolantino – Eurospin dal 28 dicembre 2026",
+     "uri": "https://www.anteprimavolantino.it/155647/volantino-eurospin-dal-28-dicembre-2026-in-anteprima/"
+    },
+    {
+     "title": "TrovaVolantini – Eurospin 28 dic–3 gen",
+     "uri": "https://trovavolantini.it/sfogliabile/eurospin/35050"
     },
     {
      "title": "PromoQui · Eurospin Grottammare",
@@ -1542,6 +1778,34 @@
     {
      "title": "Anteprima Volantino · Aldi dal 21 dicembre 2026",
      "uri": "https://www.anteprimavolantino.it/154771/volantino-aldi-con-i-prezzi-bassi-dal-21-dicembre-2026/"
+    },
+    {
+     "title": "ALDI – Latte e panna",
+     "uri": "https://www.aldi.it/prodotti/prodotti-refrigerati/latte-e-panna/k/158816141856710001001"
+    },
+    {
+     "title": "ALDI – Prodotti refrigerati",
+     "uri": "https://www.aldi.it/prodotti/prodotti-refrigerati/k/158816141856710001"
+    },
+    {
+     "title": "ALDI – Uova",
+     "uri": "https://www.aldi.it/prodotti/dispensa/uova/k/158816141856710006052"
+    },
+    {
+     "title": "ALDI – Dispensa",
+     "uri": "https://www.aldi.it/prodotti/dispensa/k/158816141856710006"
+    },
+    {
+     "title": "ALDI – Pasta",
+     "uri": "https://www.aldi.it/prodotti/dispensa/pasta/k/158816141856710006056"
+    },
+    {
+     "title": "ALDI – Sughi e conserve",
+     "uri": "https://www.aldi.it/prodotti/dispensa/sughi-e-conserve/k/158816141856710006041"
+    },
+    {
+     "title": "ALDI – Caffè",
+     "uri": "https://www.aldi.it/prodotti/dispensa/caffe/k/158816141856710006057"
     }
    ],
    "precios": [
@@ -1551,6 +1815,97 @@
      "precio": 5.69,
      "formato": "750 ml",
      "fecha": "2026-12-20"
+    },
+    {
+     "item": "Leche entera",
+     "producto": "Latte intero UHT Milsani",
+     "precio": 0.89,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Latte UHT parzialmente scremato Milsani",
+     "precio": 0.79,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Huevos",
+     "producto": "Uova da allevamento a terra I Colori del Sapore",
+     "precio": 1.89,
+     "formato": "6 uova",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Burro Bonlà",
+     "precio": 1.89,
+     "formato": "250 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Queso en lonchas",
+     "producto": "Formaggi misti a fette Milsani",
+     "precio": 2.19,
+     "formato": "250 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Riso Arborio I Colori del Sapore",
+     "precio": 2.49,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Espaguetis",
+     "producto": "Spaghetti trafilati al bronzo I Colori del Sapore",
+     "precio": 0.75,
+     "formato": "500 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Penne rigate Cucina",
+     "precio": 0.85,
+     "formato": "confezione (peso n.d.)",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Zucchero Happy Harvest",
+     "precio": 0.95,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Olio di semi di girasole Sagra",
+     "precio": 3.49,
+     "formato": "2 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Passata rustica classica Cucina",
+     "precio": 0.99,
+     "formato": "690 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Atún en aceite",
+     "producto": "Tonno in olio di oliva Mareblu",
+     "precio": 2.79,
+     "formato": "180 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Caffè classico Barissimo",
+     "precio": 2.19,
+     "formato": "250 g",
+     "fecha": "2026-12-24"
     }
    ]
   },
@@ -2722,9 +3077,228 @@
     {
      "title": "Promozioni24 · Carrefour Express",
      "uri": "https://www.promozioni24.it/iper-supermercati/carrefourexpress/oh-occasioni-natale-17-27-12-2026"
+    },
+    {
+     "title": "Carrefour Spesa Online - Latte",
+     "uri": "https://www.carrefour.it/spesa-online/uova-latte-e-latticini/latte/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Olio",
+     "uri": "https://www.carrefour.it/spesa-online/condimenti-e-conserve/olio/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Riso",
+     "uri": "https://www.carrefour.it/spesa-online/pasta-riso-e-farina/riso/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Farina",
+     "uri": "https://www.carrefour.it/spesa-online/pasta-riso-e-farina/farina/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Zucchero",
+     "uri": "https://www.carrefour.it/spesa-online/dolci-e-prima-colazione/ingredienti-e-preparati-per-dolci/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Sale",
+     "uri": "https://www.carrefour.it/spesa-online/condimenti-e-conserve/sale-spezie-e-aromi/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Legumi in scatola",
+     "uri": "https://www.carrefour.it/spesa-online/condimenti-e-conserve/sottaceti-sottoli-legumi-e-verdure-in-scatola/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Yogurt",
+     "uri": "https://www.carrefour.it/spesa-online/uova-latte-e-latticini/yogurt/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Burro",
+     "uri": "https://www.carrefour.it/spesa-online/uova-latte-e-latticini/burro-e-margarina/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Prosciutto cotto",
+     "uri": "https://www.carrefour.it/spesa-online/salumi-e-formaggi/salumi/prosciutto-cotto/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Frutta",
+     "uri": "https://www.carrefour.it/spesa-online/frutta-e-verdura/frutta/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Verdura",
+     "uri": "https://www.carrefour.it/spesa-online/frutta-e-verdura/verdura/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Aglio e cipolle",
+     "uri": "https://www.carrefour.it/spesa-online/frutta-e-verdura/aglio-cipolle-e-aromi/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Patate",
+     "uri": "https://www.carrefour.it/spesa-online/frutta-e-verdura/patate-e-funghi/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Caffè macinato",
+     "uri": "https://www.carrefour.it/spesa-online/dolci-e-prima-colazione/caffe/caffe-macinato/"
+    },
+    {
+     "title": "Carrefour Spesa Online - Acqua e analcolici",
+     "uri": "https://www.carrefour.it/spesa-online/acqua-e-analcolici/"
     }
    ],
-   "precios": []
+   "precios": [
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Carrefour Classic Latte UHT Parzialmente Scremato",
+     "precio": 1.39,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Carrefour Extra Olio Extra Vergine di Oliva",
+     "precio": 6.49,
+     "formato": "1 L",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Carrefour Classic Riso Roma",
+     "precio": 2.59,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Harina",
+     "producto": "Carrefour Classic Farina di grano tenero tipo 00",
+     "precio": 0.75,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Carrefour Classic Zucchero semolato bianco",
+     "precio": 0.99,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Sal",
+     "producto": "Carrefour Classic Sale marino fino",
+     "precio": 0.37,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Carrefour Bio Ceci (sgocciolato 240 g)",
+     "precio": 1.09,
+     "formato": "400 g",
+     "fecha": "2026-10-25"
+    },
+    {
+     "item": "Lentejas",
+     "producto": "Carrefour Bio Lenticchie (sgocciolato 240 g)",
+     "precio": 1.09,
+     "formato": "400 g",
+     "fecha": "2026-10-25"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Carrefour Extra Yogurt greco intero bianco",
+     "precio": 1.35,
+     "formato": "170 g",
+     "fecha": "2026-10-27"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Carrefour Classic Burro salato",
+     "precio": 1.89,
+     "formato": "125 g",
+     "fecha": "2026-10-20"
+    },
+    {
+     "item": "Jamón cocido",
+     "producto": "Carrefour Classic Prosciutto cotto alta qualità",
+     "precio": 2.29,
+     "formato": "120 g",
+     "fecha": "2026-10-08"
+    },
+    {
+     "item": "Plátanos",
+     "producto": "Banane",
+     "precio": 1.2,
+     "formato": "600 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Manzanas",
+     "producto": "Mele Golden Filiera Qualità Carrefour",
+     "precio": 2.78,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Naranjas",
+     "producto": "Arance Navelinas",
+     "precio": 2.78,
+     "formato": "1,5 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Tomates",
+     "producto": "Pomodoro tondo a grappolo I cat. Italia Carrefour",
+     "precio": 3.38,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Cebollas",
+     "producto": "Simpl Cipolle dorate",
+     "precio": 1.38,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Patatas",
+     "producto": "Carrefour Patate da bollire",
+     "precio": 3.38,
+     "formato": "1,5 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Zanahorias",
+     "producto": "Carrefour Carote sacchetto",
+     "precio": 1.38,
+     "formato": "1 kg",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Lechuga",
+     "producto": "Lattuga Iceberg sfusa (1 cespo ~0,45 kg)",
+     "precio": 1.21,
+     "formato": "1 ud",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Ajos",
+     "producto": "Aglio secco",
+     "precio": 1.0,
+     "formato": "100 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Café molido",
+     "producto": "Carrefour Classic Caffè Gusto e Aroma Gusto Rotondo",
+     "precio": 3.25,
+     "formato": "250 g",
+     "fecha": "2026-12-24"
+    },
+    {
+     "item": "Agua mineral",
+     "producto": "Carrefour Classic Acqua minerale naturale Monviso 6x1,5 L",
+     "precio": 2.16,
+     "formato": "9 L",
+     "fecha": "2026-12-24"
+    }
+   ]
   },
   "penny": {
    "validez": "dal 17 al 28 dicembre",
@@ -3139,9 +3713,114 @@
    "precios": []
   },
   "siconte": {
-   "validez": "Volantino «Buon Natale» dal 10 al 26 dicembre: disponibile solo in immagini, prezzi non leggibili",
-   "ofertas": [],
+   "validez": "dal 10 al 26 dicembre (volantino «Buon Natale», Sì con Te Market; solo i 10 prodotti in evidenza su PromoQui: il resto del volantino è solo in immagini)",
+   "ofertas": [
+    {
+     "nombre": "Latte parzialmente scremato",
+     "marca": "Tre Valli",
+     "precio": 0.79,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Petto di pollo a fette",
+     "marca": "",
+     "precio": 9.89,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Fettine di bovino adulto, scelta",
+     "marca": "",
+     "precio": 17.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Parmigiano Reggiano DOP",
+     "marca": "",
+     "precio": 1.79,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Pasta di semola",
+     "marca": "Pasta di Camerino",
+     "precio": 0.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Pasta all'uovo",
+     "marca": "Di Camerino",
+     "precio": 1.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Granfetta Classica",
+     "marca": "Delverde",
+     "precio": 1.69,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Nutella",
+     "marca": "Ferrero",
+     "precio": 5.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Pandoro Classico",
+     "marca": "Bauli",
+     "precio": 3.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Spumante Asti DOCG",
+     "marca": "Fontanafredda",
+     "precio": 3.99,
+     "antes": null,
+     "formato": "",
+     "promo": "",
+     "hasta": "2026-12-26",
+     "categoria": "bebidas"
+    }
+   ],
    "fuentes": [
+    {
+     "title": "PromoQui – Sì con Te Market, volantino Buon Natale",
+     "uri": "https://www.promoqui.it/apiro/si-con-te-market"
+    },
     {
      "title": "Sì con Te · Tutte le offerte",
      "uri": "https://www.siconte.it/tutte-le-offerte/"
