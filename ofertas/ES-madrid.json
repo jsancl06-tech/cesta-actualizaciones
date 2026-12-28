@@ -1,108 +1,68 @@
 {
- "updated": "2026-12-24T09:52:42Z",
+ "updated": "2026-12-28T09:55:10Z",
  "zone": "Madrid",
  "chains": {
   "lidl": {
-   "validez": "del 21 al 27 de diciembre (algunas desde el jueves 24) y, ya publicado, folleto del 28 dic al 3 ene",
+   "validez": "del 28 de diciembre al 3 de enero",
    "ofertas": [
     {
-     "nombre": "Mango a granel",
+     "nombre": "Naranja",
      "marca": "",
-     "precio": 1.99,
-     "antes": 2.89,
-     "formato": "kg",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Kiwi verde a granel",
-     "marca": "",
-     "precio": 2.29,
-     "antes": 3.89,
-     "formato": "kg",
+     "precio": 0.99,
+     "antes": 1.89,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Boniato a granel",
+     "nombre": "Mandarina",
      "marca": "",
-     "precio": 1.59,
-     "antes": 2.39,
-     "formato": "kg",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Fresas 500 g",
-     "marca": "",
-     "precio": 3.99,
-     "antes": 5.75,
-     "formato": "500 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate cherry rama 300 g",
-     "marca": "",
-     "precio": 1.99,
-     "antes": 2.79,
-     "formato": "300 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate Marmande a granel",
-     "marca": "",
-     "precio": 3.25,
-     "antes": null,
-     "formato": "kg",
+     "precio": 1.25,
+     "antes": 1.75,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Arándanos 250 g",
+     "nombre": "Uva blanca",
      "marca": "",
-     "precio": 3.49,
-     "antes": null,
-     "formato": "250 g",
+     "precio": 1.95,
+     "antes": 2.69,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Castañas 500 g",
+     "nombre": "Kiwi amarillo",
      "marca": "",
-     "precio": 2.75,
-     "antes": 3.49,
-     "formato": "500 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
+     "precio": 2.99,
+     "antes": 3.99,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Mandarina, caja 2,3 kg",
+     "nombre": "Limón",
      "marca": "",
-     "precio": 3.55,
-     "antes": 4.59,
-     "formato": "2,3 kg",
-     "promo": "con Lidl Plus; desde el jueves 24",
-     "hasta": "2026-12-27",
+     "precio": 1.39,
+     "antes": 2.05,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Dátiles Medjool 1 kg",
+     "nombre": "Lima",
      "marca": "",
-     "precio": 7.89,
-     "antes": 11.99,
-     "formato": "1 kg",
-     "promo": "desde el jueves 24",
-     "hasta": "2026-12-27",
+     "precio": 0.95,
+     "antes": 1.35,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
@@ -111,88 +71,28 @@
      "precio": 1.35,
      "antes": 1.95,
      "formato": "500 g",
-     "promo": "desde el 28 dic (folleto 28 dic–3 ene)",
+     "promo": "",
      "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Secreto de cerdo 600 g aprox.",
+     "nombre": "Brócoli",
      "marca": "",
-     "precio": 2.99,
-     "antes": 3.59,
-     "formato": "600 g aprox.",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Chuleta de lomo de cerdo",
-     "marca": "",
-     "precio": 4.99,
-     "antes": 6.19,
-     "formato": "kg (bandeja 1,1 kg aprox.)",
-     "promo": "desde el jueves 24",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Milanesa de cerdo rellena de queso y bacon 300 g aprox.",
-     "marca": "",
-     "precio": 2.65,
-     "antes": 3.25,
-     "formato": "300 g aprox.",
-     "promo": "con Lidl Plus; desde el jueves 24",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Solomillo crujiente de pollo 500 g aprox.",
-     "marca": "",
-     "precio": 3.65,
-     "antes": 4.35,
-     "formato": "500 g aprox.",
-     "promo": "con Lidl Plus; desde el jueves 24",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Muslos de pollo con patatas y cebolla 650 g aprox.",
-     "marca": "",
-     "precio": 3.19,
+     "precio": 1.09,
      "antes": null,
-     "formato": "650 g aprox.",
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
     },
     {
-     "nombre": "Redondo de cerdo y vacuno relleno 900 g",
+     "nombre": "Cabeza de lomo de cerdo, trozo",
      "marca": "",
-     "precio": 6.99,
-     "antes": 8.99,
-     "formato": "900 g",
+     "precio": 3.99,
+     "antes": 4.79,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Redondo de cerdo con cebolla y bacon 800 g",
-     "marca": "",
-     "precio": 6.49,
-     "antes": 7.99,
-     "formato": "800 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Cuarto de cochinillo lechal",
-     "marca": "Deluxe",
-     "precio": 19.99,
-     "antes": 24.99,
-     "formato": "kg (1,55 kg aprox.)",
-     "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
@@ -201,58 +101,48 @@
      "precio": 8.49,
      "antes": null,
      "formato": "450 g aprox.",
-     "promo": "desde el 28 dic (folleto 28 dic–3 ene)",
+     "promo": "",
      "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
-     "nombre": "Filete de salmón 600 g aprox.",
-     "marca": "",
-     "precio": 10.29,
-     "antes": 13.79,
-     "formato": "600 g aprox.",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Langostinos 1 kg",
-     "marca": "",
-     "precio": 7.49,
-     "antes": 9.98,
-     "formato": "1 kg",
+     "nombre": "Bacon cocido ahumado",
+     "marca": "Realvalle",
+     "precio": 1.39,
+     "antes": 1.75,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "pescado"
+     "hasta": "2027-01-03",
+     "categoria": "carne"
     },
     {
-     "nombre": "Gambas cocidas 500 g",
+     "nombre": "Langostinos rayados, bandeja 18 piezas",
      "marca": "",
      "precio": 7.99,
-     "antes": 10.98,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-27",
+     "antes": 9.99,
+     "formato": "18 piezas",
+     "promo": "con Lidl Plus (9,99 € sin Lidl Plus)",
+     "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Bogavante crudo 400 g",
-     "marca": "Deluxe",
-     "precio": 10.39,
-     "antes": 12.99,
+     "nombre": "Lomos de bonito del Norte 400 g",
+     "marca": "Realmar",
+     "precio": 5.45,
+     "antes": 7.29,
      "formato": "400 g",
      "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "pescado"
     },
     {
-     "nombre": "Pulpo troceado 200 g",
-     "marca": "",
-     "precio": 6.79,
-     "antes": 7.99,
-     "formato": "200 g",
-     "promo": "con Lidl Plus; desde el jueves 24",
-     "hasta": "2026-12-27",
+     "nombre": "Salmón ahumado",
+     "marca": "Ocean Sea",
+     "precio": 4.79,
+     "antes": 6.79,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "pescado"
     },
     {
@@ -266,162 +156,74 @@
      "categoria": "pescado"
     },
     {
-     "nombre": "Lomos de bonito del Norte 400 g",
-     "marca": "Realmar",
-     "precio": 5.45,
-     "antes": 7.29,
-     "formato": "400 g",
-     "promo": "con Lidl Plus; desde el 28 dic (folleto 28 dic–3 ene)",
-     "hasta": "2027-01-03",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Atún en aceite de oliva 6 × 52 g",
-     "marca": "Nixe",
+     "nombre": "Queso de oveja con trufa",
+     "marca": "",
      "precio": 3.59,
      "antes": 4.49,
-     "formato": "6 × 52 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Mantequilla 250 g",
-     "marca": "Milbona",
-     "precio": 1.75,
-     "antes": 1.99,
-     "formato": "250 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Queso para untar light 300 g",
-     "marca": "Milbona",
-     "precio": 1.15,
-     "antes": 1.35,
-     "formato": "300 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Yogur bebible 1,5 kg",
-     "marca": "Milbona",
-     "precio": 1.55,
-     "antes": 1.99,
-     "formato": "1,5 kg",
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Café natural molido 250 g",
-     "marca": "Bellarom",
-     "precio": 2.39,
-     "antes": null,
-     "formato": "250 g",
-     "promo": "2ª unidad -50% (1,20 €)",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Salsa de tomate con cebolla 560 g",
-     "marca": "Baresa",
-     "precio": 1.39,
-     "antes": 1.79,
-     "formato": "560 g",
+     "nombre": "Sopas",
+     "marca": "Kania",
+     "precio": 0.45,
+     "antes": 0.55,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "despensa"
     },
     {
-     "nombre": "Masa de hojaldre 275 g",
-     "marca": "Chef Select",
-     "precio": 0.75,
-     "antes": 0.98,
-     "formato": "275 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Lasaña boloñesa 1 kg",
-     "marca": "Chef Select",
-     "precio": 3.99,
-     "antes": 5.49,
-     "formato": "1 kg",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
+     "nombre": "Churros",
+     "marca": "Confiserie Firenze",
+     "precio": 1.79,
+     "antes": 2.16,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "congelados"
     },
     {
-     "nombre": "Cerveza clásica 12 × 33 cl",
-     "marca": "Argus",
-     "precio": 2.99,
-     "antes": 3.6,
-     "formato": "12 × 33 cl",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
+     "nombre": "Bombones Caja Roja",
+     "marca": "Nestlé",
+     "precio": 8.15,
+     "antes": 12.95,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "otros"
+    },
+    {
+     "nombre": "Cava Brut",
+     "marca": "Arestel",
+     "precio": 2.49,
+     "antes": 2.99,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "bebidas"
     },
     {
-     "nombre": "Pan brioche 450 g",
-     "marca": "La Cestera",
-     "precio": 1.49,
-     "antes": 1.89,
-     "formato": "450 g",
+     "nombre": "Vino albariño D.O. Rías Baixas",
+     "marca": "Tabagonia",
+     "precio": 6.59,
+     "antes": null,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "panaderia"
+     "hasta": "",
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Panecillo con semillas 90 g",
-     "marca": "",
-     "precio": 0.19,
-     "antes": 0.29,
-     "formato": "90 g",
-     "promo": "con Lidl Plus",
-     "hasta": "2026-12-27",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Lavavajillas concentrado aloe vera 1 L",
-     "marca": "W5",
-     "precio": 1.39,
-     "antes": 1.69,
-     "formato": "1 L",
+     "nombre": "Papel de cocina Mega rollo resistente",
+     "marca": "Floralys",
+     "precio": 2.79,
+     "antes": 3.65,
+     "formato": "",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "limpieza"
-    },
-    {
-     "nombre": "Papel higiénico 16 rollos",
-     "marca": "Scottex",
-     "precio": 3.99,
-     "antes": 5.25,
-     "formato": "16 rollos",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "higiene"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "Lidl · Folleto de alimentación 21–27 dic (PDF)",
-     "uri": "https://assets.leaflets.schwarz/leaflets/pdfs/01a25a46-29c6-7b81-81cd-6ce3af8533cb/FOLLETO-ALIMENTACION-21-12-21-12-26-27-12-26-00.pdf"
-    },
-    {
-     "title": "Lidl · Folleto de alimentación 28 dic–3 ene (PDF)",
-     "uri": "https://assets.leaflets.schwarz/leaflets/pdfs/01a28332-f36b-7fa7-aab4-17447e7cf721/FOLLETO-ALIMENTACION-28-12-28-12-26-3-1-27-00.pdf"
-    },
-    {
-     "title": "Lidl · Ofertas semanales",
-     "uri": "https://www.lidl.es/c/store/ofertas-semanales/a10089449"
-    },
-    {
-     "title": "RadarSuper · Ofertas Lidl",
-     "uri": "https://radarsuper.com/folletos/lidl"
     }
    ],
    "precios": [
@@ -494,82 +296,192 @@
      "precio": 0.85,
      "formato": "580 ml (cocidas)",
      "fecha": "2026-12-24"
+    },
+    {
+     "item": "Leche entera",
+     "producto": "Leche fresca entera Milbona",
+     "precio": 1.15,
+     "formato": "1 l",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Leche semidesnatada",
+     "producto": "Leche fresca semidesnatada (Lidl)",
+     "precio": 1.09,
+     "formato": "1 l",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Pan de molde",
+     "producto": "Pan de molde blanco La Cestera",
+     "precio": 1.09,
+     "formato": "820 g",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Arroz",
+     "producto": "Arroz redondo Campo Largo",
+     "precio": 1.09,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Macarrones",
+     "producto": "Macarrones (Lidl)",
+     "precio": 1.15,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Espaguetis",
+     "producto": "Spaghetti nº 3 (Lidl)",
+     "precio": 1.15,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Aceite de oliva virgen extra",
+     "producto": "Aceite de oliva virgen extra (Lidl, el más barato)",
+     "precio": 4.0,
+     "formato": "1 l",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Aceite de girasol (Lidl)",
+     "precio": 1.84,
+     "formato": "1 l",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Azúcar",
+     "producto": "Azúcar blanco Belbake",
+     "precio": 0.83,
+     "formato": "1 kg",
+     "fecha": "2026-12-23"
+    },
+    {
+     "item": "Tomate frito",
+     "producto": "Tomate frito Baresa",
+     "precio": 1.19,
+     "formato": "1,11 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Garbanzos",
+     "producto": "Garbanzos Campo Largo, paquete 1 kg (la fuente no indica si secos o cocidos)",
+     "precio": 2.09,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Yogur natural Milbona, tarrina 750 g",
+     "precio": 0.97,
+     "formato": "750 g",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Plátanos",
+     "producto": "Plátano de Canarias",
+     "precio": 1.89,
+     "formato": "1 kg",
+     "fecha": "2026-12-23"
+    },
+    {
+     "item": "Patatas",
+     "producto": "Patata, malla 5 kg (0,98 €/kg)",
+     "precio": 4.89,
+     "formato": "5 kg",
+     "fecha": "2026-12-27"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "Tiendeo · Lidl Madrid, catálogo «№ 1 PRECIO» 28/12–03/01 (productos con más clics)",
+     "uri": "https://www.tiendeo.com/madrid/lidl"
+    },
+    {
+     "title": "Tiendeo · Lidl A Coruña, catálogo «№ 1 PRECIO» 28/12–03/01",
+     "uri": "https://www.tiendeo.com/a-coruna/lidl"
+    },
+    {
+     "title": "Milloo · Lidl Barcelona, folleto 28 dic–3 ene",
+     "uri": "https://milloo.me/es/tienda/lidl/LCNHb136p1-lidl-barcelona-c-vila-i-vila"
+    },
+    {
+     "title": "Que.es · Langostinos de Lidl para Nochevieja desde el 28 de diciembre",
+     "uri": "https://www.que.es/2026/12/24/langostinos-lidl-nochevieja-oferta"
+    },
+    {
+     "title": "Compradicción · Marisco para Nochevieja en Lidl (28 dic)",
+     "uri": "https://www.compradiccion.com/supermercado/marisco-para-nochevieja-llega-hoy-a-lidl-vieiras-necoras-bogavante-4-99-euros"
+    },
+    {
+     "title": "Lidl · Ofertas semanales (Gambón austral, bajada permanente)",
+     "uri": "https://www.lidl.es/c/store/ofertas-semanales/a10089449"
+    },
+    {
+     "title": "Lidl · Folletos (folleto de alimentación 28/12–3/1)",
+     "uri": "https://www.lidl.es/c/descubre-nuevas-ofertas-cada-semana-folletos-lidl/s10087402"
+    },
+    {
+     "title": "QuéFalta · Leche fresca entera Milbona en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/leche-fresca-entera-1-l/"
+    },
+    {
+     "title": "QuéFalta · Pan de molde blanco La Cestera en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/pan-de-molde-blanco-820-g/"
+    },
+    {
+     "title": "QuéFalta · Arroz redondo Campo Largo en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/arroz-redondo-1-kg/"
+    },
+    {
+     "title": "QuéFalta · Garbanzos Campo Largo en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/garbanzos-1000-g/"
+    },
+    {
+     "title": "QuéFalta · Yogur natural Milbona 750 g en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/yogur-natural-750-g/"
+    },
+    {
+     "title": "QuéFalta · Patata malla 5 kg en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/patata-malla-5-kg/"
+    },
+    {
+     "title": "QuéFalta · Spaghetti en Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/p/spaghetti-integral-n-3-500-g/"
+    },
+    {
+     "title": "QuéFalta · Despensa de Lidl",
+     "uri": "https://quefalta.es/supermercados/lidl/despensa/"
+    },
+    {
+     "title": "QuéFalta · Precio de aceite de oliva virgen extra",
+     "uri": "https://quefalta.es/precios/aceite-de-oliva-virgen-extra/"
+    },
+    {
+     "title": "QuéFalta · Precio de aceite de girasol",
+     "uri": "https://quefalta.es/precios/aceite-de-girasol/"
+    },
+    {
+     "title": "QuéFalta · Precio de azúcar",
+     "uri": "https://quefalta.es/precios/azucar/"
+    },
+    {
+     "title": "QuéFalta · Precio de tomate frito",
+     "uri": "https://quefalta.es/precios/tomate-frito/"
+    },
+    {
+     "title": "QuéFalta · Precio de plátanos",
+     "uri": "https://quefalta.es/precios/platanos/"
     }
    ]
   },
   "mercadona": {
    "validez": "Mercadona no hace ofertas semanales",
    "ofertas": [],
-   "fuentes": [
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
-    },
-    {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Pimiento rojo",
-     "uri": "https://finditapp.es/precios/pimientos-rojos"
-    },
-    {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "Findit – Spaghetti Hacendado",
-     "uri": "https://finditapp.es/product/35421/spaghetti-hacendado"
-    },
-    {
-     "title": "Findit – Barra de pan (comparativa)",
-     "uri": "https://finditapp.es/product/102360/barra-de-pan"
-    },
-    {
-     "title": "Findit – Mercadona carne picada",
-     "uri": "https://finditapp.es/supermercado/mercadona/carne-picada"
-    },
-    {
-     "title": "Findit – Mercadona pimiento",
-     "uri": "https://finditapp.es/supermercado/mercadona/pimiento"
-    },
-    {
-     "title": "Findit – precios cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit – Mercadona detergente",
-     "uri": "https://finditapp.es/supermercado/mercadona/detergente"
-    }
-   ],
    "precios": [
     {
      "item": "Leche entera",
@@ -836,90 +748,133 @@
      "precio": 5.85,
      "formato": "50 lavados",
      "fecha": "2026-12-24"
+    },
+    {
+     "item": "Agua mineral",
+     "producto": "Agua mineral grande Aguadoy",
+     "precio": 0.27,
+     "formato": "1,5 l",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "Findit · Mercadona agua",
+     "uri": "https://finditapp.es/supermercado/mercadona/agua"
     }
    ]
   },
   "aldi": {
-   "validez": "del 21 al 27 de diciembre (más ofertas de fin de semana del 24 al 27)",
+   "validez": "del 28 de diciembre al 3 de enero (algunas ofertas solo 28–30 dic o 31 dic–3 ene)",
    "ofertas": [
     {
-     "nombre": "Piña a granel",
+     "nombre": "Aguacate",
      "marca": "",
-     "precio": 0.95,
-     "antes": 1.35,
+     "precio": 0.99,
+     "antes": 1.29,
+     "formato": "227 g aprox. (unidad)",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Naranja de mesa a granel",
+     "marca": "",
+     "precio": 1.29,
+     "antes": 1.99,
      "formato": "kg",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Naranja, bolsa 4 kg",
+     "nombre": "Mandarina 1 kg",
      "marca": "",
-     "precio": 3.55,
-     "antes": 4.49,
-     "formato": "4 kg",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Mango, pack 2 × 300 g",
-     "marca": "",
-     "precio": 1.99,
-     "antes": 2.89,
-     "formato": "2 × 300 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate cherry 500 g",
-     "marca": "",
-     "precio": 1.55,
-     "antes": 1.95,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Coliflor a granel",
-     "marca": "",
-     "precio": 1.35,
-     "antes": 1.69,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Corazones de cogollo 450 g",
-     "marca": "",
-     "precio": 1.39,
-     "antes": 1.89,
-     "formato": "450 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Arreglo para caldo (verduras) 1 kg",
-     "marca": "",
-     "precio": 1.99,
-     "antes": null,
+     "precio": 1.47,
+     "antes": 1.75,
      "formato": "1 kg",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Boniato a granel",
+     "nombre": "Uva de mesa blanca sin semillas 500 g",
      "marca": "",
-     "precio": 2.39,
+     "precio": 1.95,
+     "antes": 2.69,
+     "formato": "500 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Uva de mesa blanca con semillas 500 g",
+     "marca": "",
+     "precio": 1.99,
+     "antes": null,
+     "formato": "500 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Arándano 300 g",
+     "marca": "",
+     "precio": 3.77,
+     "antes": 4.29,
+     "formato": "300 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Pomelo a granel",
+     "marca": "",
+     "precio": 1.89,
      "antes": null,
      "formato": "kg",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Limón 750 g",
+     "marca": "",
+     "precio": 1.49,
+     "antes": null,
+     "formato": "750 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Champiñones 300 g",
+     "marca": "",
+     "precio": 1.45,
+     "antes": null,
+     "formato": "300 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Cebolla guarnición 250 g",
+     "marca": "",
+     "precio": 1.49,
+     "antes": null,
+     "formato": "250 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Patata especial para freír 3 kg",
+     "marca": "",
+     "precio": 4.39,
+     "antes": null,
+     "formato": "3 kg",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
@@ -928,68 +883,68 @@
      "precio": 1.65,
      "antes": null,
      "formato": "175 g",
-     "promo": "",
-     "hasta": "2026-12-27",
+     "promo": "del 28 al 30 dic",
+     "hasta": "2026-12-30",
      "categoria": "fruta"
     },
     {
-     "nombre": "Melón piel de sapo a granel",
+     "nombre": "Tomate negro 500 g",
      "marca": "",
-     "precio": 1.49,
-     "antes": 1.99,
-     "formato": "kg",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
+     "precio": 1.19,
+     "antes": 1.49,
+     "formato": "500 g",
+     "promo": "del 31 dic al 3 ene",
+     "hasta": "2027-01-03",
      "categoria": "fruta"
     },
     {
-     "nombre": "Alcachofa a granel",
+     "nombre": "Pechuga de pollo marinada extratierna 550 g aprox.",
      "marca": "",
-     "precio": 2.95,
-     "antes": 3.95,
-     "formato": "kg",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Solomillo de cerdo 550 g aprox.",
-     "marca": "",
-     "precio": 4.17,
-     "antes": null,
+     "precio": 3.73,
+     "antes": 4.17,
      "formato": "550 g aprox.",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
-     "nombre": "Entrecot de vacuno 350 g aprox.",
+     "nombre": "Pincho de pollo provenzal sin varilla 500 g aprox.",
      "marca": "",
-     "precio": 7.79,
+     "precio": 4.3,
      "antes": null,
-     "formato": "350 g aprox.",
+     "formato": "500 g aprox.",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
-     "nombre": "Albóndigas de pollo y pavo 420 g",
-     "marca": "",
-     "precio": 3.35,
+     "nombre": "Pollo entero certificado 1,8 kg aprox.",
+     "marca": "Special",
+     "precio": 8.8,
      "antes": null,
-     "formato": "420 g",
+     "formato": "1,8 kg aprox. (4,89 €/kg)",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
-     "nombre": "Arreglo para caldo (carne) 900 g",
+     "nombre": "Escalopín de vacuno 375 g aprox.",
      "marca": "",
-     "precio": 4.99,
-     "antes": 5.89,
-     "formato": "900 g",
+     "precio": 5.85,
+     "antes": 6.56,
+     "formato": "375 g aprox.",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Solomillo de vacuno 250 g aprox.",
+     "marca": "Special",
+     "precio": 9.95,
+     "antes": null,
+     "formato": "250 g aprox.",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
@@ -999,17 +954,7 @@
      "antes": null,
      "formato": "850 g aprox.",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Redondo de pavo con queso de cabra, manzana y pasas 650 g",
-     "marca": "Special",
-     "precio": 5.75,
-     "antes": 6.79,
-     "formato": "650 g",
-     "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
@@ -1019,188 +964,148 @@
      "antes": 6.49,
      "formato": "600 g",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "carne"
     },
     {
-     "nombre": "Panceta fileteada 500 g",
+     "nombre": "Burger estilo New York 300 g",
      "marca": "",
-     "precio": 2.45,
-     "antes": 2.75,
+     "precio": 3.59,
+     "antes": 4.59,
+     "formato": "300 g",
+     "promo": "del 31 dic al 3 ene",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Cabeza de lomo de cerdo 2,2 kg aprox.",
+     "marca": "",
+     "precio": 9.57,
+     "antes": 10.54,
+     "formato": "2,2 kg aprox.",
+     "promo": "del 31 dic al 3 ene",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Jamón serrano gran reserva 90 g",
+     "marca": "Pleno Sabor",
+     "precio": 1.69,
+     "antes": 1.99,
+     "formato": "90 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Langostino cocido 500 g",
+     "marca": "",
+     "precio": 3.49,
+     "antes": 4.69,
      "formato": "500 g",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "pescado"
     },
     {
-     "nombre": "Lomo de cerdo ibérico adobado 275 g",
+     "nombre": "Lomo de bacalao 390 g",
      "marca": "",
-     "precio": 5.76,
-     "antes": 6.43,
-     "formato": "275 g",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Pollo entero certificado 1,8 kg aprox.",
-     "marca": "",
-     "precio": 8.8,
-     "antes": null,
-     "formato": "1,8 kg aprox. (4,89 €/kg)",
-     "promo": "desde el 28 dic",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Pata de pulpo cocida 250 g",
-     "marca": "",
-     "precio": 7.49,
+     "precio": 7.99,
      "antes": 9.99,
-     "formato": "250 g",
+     "formato": "390 g",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "pescado"
     },
     {
-     "nombre": "Langostino cocido 800 g",
-     "marca": "Golden Seafood",
-     "precio": 5.49,
-     "antes": 7.59,
-     "formato": "800 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Filetes de salmón 2 × 125 g",
-     "marca": "Golden Seafood",
-     "precio": 4.39,
-     "antes": 5.65,
-     "formato": "2 × 125 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Salmón ahumado 200 g",
-     "marca": "Golden Seafood",
-     "precio": 5.99,
-     "antes": 6.79,
+     "nombre": "Queso curado de oveja con pesto 200 g",
+     "marca": "",
+     "precio": 2.99,
+     "antes": 3.79,
      "formato": "200 g",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Queso curado 300 g",
-     "marca": "Pleno Sabor",
-     "precio": 2.95,
-     "antes": 3.35,
-     "formato": "300 g",
-     "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Jamón cocido extra 150 g",
-     "marca": "La Tabla",
-     "precio": 1.99,
-     "antes": 2.19,
-     "formato": "150 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Hogaza de pueblo 530 g",
+     "nombre": "Queso de oveja con ajo negro 200 g",
      "marca": "",
-     "precio": 1.69,
-     "antes": 2.05,
-     "formato": "530 g",
+     "precio": 2.99,
+     "antes": 3.79,
+     "formato": "200 g",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "panaderia"
+     "hasta": "2027-01-03",
+     "categoria": "lacteos"
     },
     {
-     "nombre": "Xuxo de crema 50 g",
+     "nombre": "Barra con cereales 250 g",
      "marca": "",
-     "precio": 0.39,
-     "antes": 0.5,
-     "formato": "50 g",
-     "promo": "3 uds por 1,17 €",
-     "hasta": "2026-12-27",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Aceite de oliva suave 1 L",
-     "marca": "Carbonell",
-     "precio": 3.99,
-     "antes": 5.75,
-     "formato": "1 L",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Caldo de cocido 1 L",
-     "marca": "La Cocina",
-     "precio": 0.84,
+     "precio": 0.79,
      "antes": 0.99,
-     "formato": "1 L",
+     "formato": "250 g aprox.",
      "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
+     "hasta": "2027-01-03",
+     "categoria": "panaderia"
     },
     {
-     "nombre": "Chocolate a la taza 1 L",
-     "marca": "Valor",
-     "precio": 2.65,
-     "antes": 2.92,
-     "formato": "1 L",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
+     "nombre": "Pan de cerveza 80 g",
+     "marca": "",
+     "precio": 0.5,
+     "antes": 0.59,
+     "formato": "80 g aprox.",
+     "promo": "2 por 1 €",
+     "hasta": "2027-01-03",
+     "categoria": "panaderia"
     },
     {
-     "nombre": "Cacao en polvo 900 g",
-     "marca": "Nesquik",
-     "precio": 5.95,
-     "antes": 6.75,
-     "formato": "900 g",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Almendras con piel tostadas 100 g",
-     "marca": "Trader Joe's",
-     "precio": 1.99,
+     "nombre": "Roscón relleno 700 g",
+     "marca": "",
+     "precio": 6.99,
      "antes": null,
-     "formato": "100 g",
+     "formato": "700 g",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Arroz risotto, basmati, caldoso, especial ensalada o especial postres 500 g",
+     "marca": "",
+     "precio": 1.25,
+     "antes": 1.49,
+     "formato": "500 g",
+     "promo": "",
+     "hasta": "2027-01-03",
      "categoria": "despensa"
     },
     {
-     "nombre": "Trufas de cacao 250 g",
-     "marca": "Moser Roth",
-     "precio": 1.99,
-     "antes": 2.49,
-     "formato": "250 g",
+     "nombre": "Aceitunas chupadedos 400 g",
+     "marca": "El Cultivador",
+     "precio": 2.13,
+     "antes": 2.39,
+     "formato": "400 g peso escurrido",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "despensa"
     },
     {
-     "nombre": "Patatas fritas extracrujientes 150 g",
-     "marca": "Sun Snacks",
-     "precio": 0.89,
-     "antes": 1.09,
-     "formato": "150 g",
-     "promo": "Oferta fin de semana (24–27 dic)",
-     "hasta": "2026-12-27",
-     "categoria": "despensa"
+     "nombre": "Pizza 4 quesos o jamón y queso 340 g",
+     "marca": "Dr. Oetker",
+     "precio": 1.89,
+     "antes": 3.79,
+     "formato": "340 g",
+     "promo": "2ª ud -50%",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Patatas gajo especiadas 750 g",
+     "marca": "",
+     "precio": 1.49,
+     "antes": 1.59,
+     "formato": "750 g",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "congelados"
     },
     {
      "nombre": "Cava brut reserva 75 cl",
@@ -1209,7 +1114,7 @@
      "antes": 4.69,
      "formato": "75 cl",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "bebidas"
     },
     {
@@ -1219,86 +1124,48 @@
      "antes": 5.59,
      "formato": "75 cl",
      "promo": "",
-     "hasta": "2026-12-27",
+     "hasta": "2027-01-03",
      "categoria": "bebidas"
     },
     {
-     "nombre": "Vino tinto crianza DOCa Rioja 75 cl",
-     "marca": "El Coto",
+     "nombre": "Jabón de manos 500 ml",
+     "marca": "Lacura",
+     "precio": 0.65,
+     "antes": 0.75,
+     "formato": "500 ml",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "higiene"
+    },
+    {
+     "nombre": "Desodorante roll-on 50 ml (varios)",
+     "marca": "Sanex",
+     "precio": 1.9,
+     "antes": 2.29,
+     "formato": "50 ml",
+     "promo": "",
+     "hasta": "2027-01-03",
+     "categoria": "higiene"
+    },
+    {
+     "nombre": "Gel de ducha 600 ml",
+     "marca": "Magno",
+     "precio": 3.69,
+     "antes": 4.25,
+     "formato": "600 ml",
+     "promo": "del 30 dic al 3 ene",
+     "hasta": "2027-01-03",
+     "categoria": "higiene"
+    },
+    {
+     "nombre": "Enjuague bucal con flúor 2 × 500 ml",
+     "marca": "Listerine",
      "precio": 5.95,
-     "antes": 6.55,
-     "formato": "75 cl",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Lavavajillas a mano 1,3 L",
-     "marca": "Power Force",
-     "precio": 1.59,
-     "antes": 1.74,
-     "formato": "1,3 L",
-     "promo": "",
-     "hasta": "2026-12-27",
-     "categoria": "limpieza"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "ALDI · Ofertas de la semana",
-     "uri": "https://www.aldi.es/ofertas.html"
-    },
-    {
-     "title": "ALDI · Fruta",
-     "uri": "https://www.aldi.es/productos/fruta-y-verdura/fruta.html"
-    },
-    {
-     "title": "ALDI · Pollo y pavo",
-     "uri": "https://www.aldi.es/productos/carne/pollo-y-pavo.html"
-    },
-    {
-     "title": "RadarSuper · Folleto Aldi 21–27 dic",
-     "uri": "https://radarsuper.com/folletos/aldi/semanal-52-2026"
-    },
-    {
-     "title": "Findit · Leche entera",
-     "uri": "https://finditapp.es/precios/leche-entera"
-    },
-    {
-     "title": "Findit · Café molido",
-     "uri": "https://finditapp.es/precios/cafe-molido"
-    },
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "RadarSuper · Aldi, precios online",
-     "uri": "https://radarsuper.com/folletos/aldi/provincia/alicante"
+     "antes": 11.9,
+     "formato": "2 × 500 ml",
+     "promo": "del 30 dic al 3 ene",
+     "hasta": "2027-01-03",
+     "categoria": "higiene"
     }
    ],
    "precios": [
@@ -1434,11 +1301,88 @@
      "precio": 3.0,
      "formato": "250 g",
      "fecha": "2026-12-23"
+    },
+    {
+     "item": "Espaguetis",
+     "producto": "Spaghetti Cucina",
+     "precio": 1.15,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Harina",
+     "producto": "Harina especial repostería La Villa",
+     "precio": 0.99,
+     "formato": "1 kg",
+     "fecha": "2026-12-26"
+    },
+    {
+     "item": "Yogur natural",
+     "producto": "Yogur natural Milsani (envase 1 kg, no pack 4)",
+     "precio": 1.29,
+     "formato": "1 kg",
+     "fecha": "2026-12-27"
+    },
+    {
+     "item": "Mantequilla",
+     "producto": "Mantequilla ligera Milsani",
+     "precio": 2.09,
+     "formato": "250 g",
+     "fecha": "2026-12-23"
+    },
+    {
+     "item": "Patatas",
+     "producto": "Patata especial para freír",
+     "precio": 4.39,
+     "formato": "3 kg (1,46 €/kg)",
+     "fecha": "2026-12-26"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "Folleto.net · Ofertas Aldi 28 dic–3 ene",
+     "uri": "https://folleto.net/aldi/ofertas/"
+    },
+    {
+     "title": "Folleto ALDI (no oficial) · semana CW53, 28 dic–3 ene",
+     "uri": "https://aldi.folleto.eu.com/"
+    },
+    {
+     "title": "RadarSuper · Folleto Aldi 28 dic–3 ene",
+     "uri": "https://radarsuper.com/folletos/aldi/semanal-53-2026"
+    },
+    {
+     "title": "Tiendeo · Aldi Madrid, catálogo 28/12–3/1",
+     "uri": "https://www.tiendeo.com/madrid/aldi"
+    },
+    {
+     "title": "Chollometro · Folleto Aldi 28/12–03/01",
+     "uri": "https://www.chollometro.com/ofertas/aguacate-099eur-naranja-129eurkg-langostinos-349eur-listerine-2x500ml-595eur-y-robot-aspirador-5999eur-folleto-aldi-2812-al-0301-2128024"
+    },
+    {
+     "title": "RadarSuper · Precio espaguetis",
+     "uri": "https://radarsuper.com/precios/espaguetis"
+    },
+    {
+     "title": "RadarSuper · Precio harina de trigo",
+     "uri": "https://radarsuper.com/precios/harina-de-trigo"
+    },
+    {
+     "title": "RadarSuper · Precio yogur natural",
+     "uri": "https://radarsuper.com/precios/yogur-natural"
+    },
+    {
+     "title": "RadarSuper · Precio mantequilla",
+     "uri": "https://radarsuper.com/precios/mantequilla"
+    },
+    {
+     "title": "RadarSuper · Precio patatas",
+     "uri": "https://radarsuper.com/precios/patatas"
     }
    ]
   },
   "carrefour": {
-   "validez": "Rebajas de la tienda online (referencia Madrid) vistas el 18–20 de diciembre; pueden variar por tienda",
+   "validez": "Rebajas de la tienda online vistas el 28 de diciembre (referencia Madrid); 3x2 y 2ª unidad hasta el 28 dic; folleto 3x2 «Especial Navidad» del 29 dic al 13 ene sin detalle de productos",
    "ofertas": [
     {
      "nombre": "Mandarina con hoja a granel",
@@ -1451,37 +1395,17 @@
      "categoria": "fruta"
     },
     {
-     "nombre": "Plátano a granel",
+     "nombre": "Naranja El Mercado",
      "marca": "Carrefour",
-     "precio": 1.99,
-     "antes": 2.25,
-     "formato": "kg",
+     "precio": 0.95,
+     "antes": 1.15,
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Melón piel de sapo, pieza 3 kg aprox.",
-     "marca": "Carrefour",
-     "precio": 5.67,
-     "antes": 6.45,
-     "formato": "3 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Manzana fuji a granel",
-     "marca": "Círculo de Calidad",
-     "precio": 2.15,
-     "antes": 2.4,
-     "formato": "kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Limón 1,5 kg",
+     "nombre": "Limón malla 1,5 kg",
      "marca": "El Mercado",
      "precio": 2.77,
      "antes": 3.15,
@@ -1491,432 +1415,264 @@
      "categoria": "fruta"
     },
     {
-     "nombre": "Naranjas 5 kg",
-     "marca": "El Mercado",
-     "precio": 4.75,
-     "antes": 4.95,
-     "formato": "5 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Mandarina para zumo 2 kg",
-     "marca": "Carrefour",
-     "precio": 3.3,
-     "antes": 3.5,
-     "formato": "2 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Puerro en manojo",
+     "nombre": "Aguacate hass 500 g aprox.",
      "marca": "",
+     "precio": 2.64,
+     "antes": 2.84,
+     "formato": "500 g aprox.",
+     "promo": "Super Precio",
+     "hasta": "",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Tomate pera 1 kg aprox.",
+     "marca": "Carrefour",
+     "precio": 1.95,
+     "antes": null,
+     "formato": "1 kg aprox.",
+     "promo": "Precio Imbatible",
+     "hasta": "",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Boniato El Mercado",
+     "marca": "Carrefour",
      "precio": 1.89,
-     "antes": 2.25,
-     "formato": "750 g aprox.",
+     "antes": 2.39,
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Cebolla dulce 1 kg",
-     "marca": "Círculo de Calidad",
-     "precio": 1.99,
-     "antes": 2.29,
-     "formato": "1 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Coliflor, pieza 2 kg aprox.",
+     "nombre": "Coliflor El Mercado",
      "marca": "Carrefour",
-     "precio": 2.98,
-     "antes": 3.18,
-     "formato": "2 kg aprox.",
+     "precio": 1.49,
+     "antes": 1.79,
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Ensalada gourmet 8 brotes 100 g",
-     "marca": "Florette",
-     "precio": 1.69,
-     "antes": 2.15,
-     "formato": "100 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Canónigos y rúcula 100 g",
-     "marca": "Florette",
-     "precio": 1.69,
-     "antes": 2.05,
-     "formato": "100 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Ensalada gourmet original 175 g",
-     "marca": "Florette",
-     "precio": 1.69,
-     "antes": 2.05,
-     "formato": "175 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Preparado de carne picada de cerdo 500 g",
-     "marca": "El Mercado",
-     "precio": 2.45,
-     "antes": 2.59,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Hamburguesa de añojo 2 × 150 g",
-     "marca": "Círculo de Calidad",
-     "precio": 4.99,
-     "antes": 5.19,
-     "formato": "2 × 150 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Filete 1ª A de vacuno 500 g aprox.",
-     "marca": "El Mercado",
-     "precio": 7.72,
-     "antes": 7.97,
-     "formato": "500 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Pollo certificado limpio 2 kg",
+     "nombre": "Calabacín El Mercado",
      "marca": "Carrefour",
-     "precio": 9.18,
-     "antes": 9.78,
-     "formato": "2 kg",
+     "precio": 1.69,
+     "antes": 1.79,
+     "formato": "",
+     "promo": "",
+     "hasta": "",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Pularda Extra",
+     "marca": "Carrefour",
+     "precio": 7.89,
+     "antes": 8.39,
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Solomillo de vacuno 500 g aprox.",
-     "marca": "",
-     "precio": 18.97,
-     "antes": 19.85,
-     "formato": "500 g aprox.",
+     "nombre": "Pollo asado de corral El Mercado",
+     "marca": "Carrefour",
+     "precio": 9.59,
+     "antes": 10.95,
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Medio cochinillo 3 kg aprox.",
+     "nombre": "Redondo de vacuno El Mercado",
+     "marca": "Carrefour",
+     "precio": 18.89,
+     "antes": 20.5,
+     "formato": "",
+     "promo": "",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Salmón entero 3 kg aprox.",
      "marca": "",
-     "precio": 31.47,
-     "antes": 40.47,
+     "precio": 31.17,
+     "antes": null,
      "formato": "3 kg aprox.",
-     "promo": "",
+     "promo": "Super Precio",
      "hasta": "",
-     "categoria": "carne"
+     "categoria": "pescado"
     },
     {
-     "nombre": "Cochinillo entero 4,5 kg aprox.",
+     "nombre": "Lubina 600 g aprox.",
      "marca": "",
-     "precio": 47.2,
-     "antes": 58.0,
-     "formato": "4,5 kg aprox.",
-     "promo": "",
+     "precio": 5.93,
+     "antes": null,
+     "formato": "600 g aprox.",
+     "promo": "Super Precio",
      "hasta": "",
-     "categoria": "carne"
+     "categoria": "pescado"
     },
     {
-     "nombre": "Chorizo ibérico extra cular 500 g aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 4.3,
-     "antes": 6.18,
+     "nombre": "Rape entero",
+     "marca": "",
+     "precio": 11.95,
+     "antes": 14.9,
+     "formato": "",
+     "promo": "",
+     "hasta": "",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Sepia limpia",
+     "marca": "",
+     "precio": 11.89,
+     "antes": 14.95,
+     "formato": "",
+     "promo": "",
+     "hasta": "",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Gambón",
+     "marca": "",
+     "precio": 8.89,
+     "antes": 11.95,
+     "formato": "",
+     "promo": "",
+     "hasta": "",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Cigala cruda mediana congelada, bandeja",
+     "marca": "",
+     "precio": 11.49,
+     "antes": 13.95,
+     "formato": "bandeja",
+     "promo": "",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Langostino cocido 30/40 piezas 500 g aprox.",
+     "marca": "",
+     "precio": 4.42,
+     "antes": null,
      "formato": "500 g aprox.",
-     "promo": "",
+     "promo": "Super Precio",
      "hasta": "",
-     "categoria": "carne"
+     "categoria": "pescado"
     },
     {
-     "nombre": "Salchichón ibérico extra 500 g aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 4.3,
-     "antes": 6.18,
-     "formato": "500 g aprox.",
-     "promo": "",
+     "nombre": "Langostino cocido 20/30 piezas 1 kg aprox.",
+     "marca": "",
+     "precio": 9.85,
+     "antes": null,
+     "formato": "1 kg aprox.",
+     "promo": "Super Precio",
      "hasta": "",
-     "categoria": "carne"
+     "categoria": "pescado"
     },
     {
-     "nombre": "Mejillón fresco ecológico 1 kg",
+     "nombre": "Mejillón fresco cocido en su jugo 900 g",
+     "marca": "",
+     "precio": 6.95,
+     "antes": null,
+     "formato": "900 g",
+     "promo": "2ª unidad -70%",
+     "hasta": "2026-12-28",
+     "categoria": "pescado"
+    },
+    {
+     "nombre": "Mejillón Carrefour Bio",
      "marca": "Carrefour Bio",
      "precio": 2.19,
      "antes": 2.99,
-     "formato": "1 kg",
+     "formato": "",
      "promo": "",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Sepia limpia 1 kg aprox.",
-     "marca": "Carrefour",
-     "precio": 5.94,
-     "antes": 7.47,
-     "formato": "1 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Dorada 700 g aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 11.16,
-     "antes": 11.86,
-     "formato": "700 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Lubina 800 g aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 12.76,
-     "antes": 13.56,
-     "formato": "800 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Corvina 2 kg aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 19.78,
-     "antes": 20.78,
-     "formato": "2 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Rodaballo 2 kg aprox.",
-     "marca": "Círculo de Calidad",
-     "precio": 35.9,
-     "antes": 39.9,
-     "formato": "2 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Chirla italiana fresca 500 g",
-     "marca": "",
-     "precio": 4.35,
+     "nombre": "Patas de pulpo cocido 270 g",
+     "marca": "Carrefour El Mercado",
+     "precio": 10.95,
      "antes": null,
-     "formato": "500 g",
-     "promo": "2ª unidad -70 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Berberecho fresco 500 g",
-     "marca": "",
-     "precio": 4.99,
-     "antes": null,
-     "formato": "500 g",
-     "promo": "2ª unidad -70 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Almeja japónica fresca 500 g",
-     "marca": "",
-     "precio": 12.89,
-     "antes": null,
-     "formato": "500 g",
-     "promo": "2ª unidad -70 %",
+     "formato": "270 g",
+     "promo": "Super Precio",
      "hasta": "",
      "categoria": "pescado"
     },
     {
      "nombre": "Salmón ahumado noruego 200 g",
-     "marca": "Nuchar",
-     "precio": 12.39,
-     "antes": null,
+     "marca": "Carrefour Extra",
+     "precio": 5.79,
+     "antes": 6.89,
      "formato": "200 g",
-     "promo": "2ª unidad -70 %",
+     "promo": "Super Precio",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Gambón congelado crudo 500 g aprox.",
-     "marca": "",
-     "precio": 4.99,
-     "antes": 6.47,
-     "formato": "500 g aprox.",
-     "promo": "",
+     "nombre": "Salmón ahumado noruego 700 g",
+     "marca": "Carrefour Extra",
+     "precio": 19.9,
+     "antes": null,
+     "formato": "700 g",
+     "promo": "Super Precio",
      "hasta": "",
-     "categoria": "congelados"
+     "categoria": "pescado"
     },
     {
-     "nombre": "Langostino cocido congelado, caja 900 g",
-     "marca": "",
-     "precio": 6.99,
-     "antes": 8.95,
-     "formato": "900 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "congelados"
+     "nombre": "Colas de langostino al ajillo 105 g",
+     "marca": "Aguinamar",
+     "precio": 3.05,
+     "antes": null,
+     "formato": "105 g",
+     "promo": "2ª unidad -50%",
+     "hasta": "2026-12-28",
+     "categoria": "pescado"
     },
     {
-     "nombre": "Carne de vieira cruda congelada 400 g",
-     "marca": "Carrefour",
-     "precio": 10.95,
-     "antes": 13.49,
-     "formato": "400 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Croquetas caseras de bacalao congeladas 400 g",
-     "marca": "El Mercado",
-     "precio": 2.29,
-     "antes": 3.12,
-     "formato": "400 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Queso viejo mezcla 1,1 kg",
-     "marca": "Tierra de Tradición",
-     "precio": 15.45,
-     "antes": 21.5,
-     "formato": "1,1 kg",
-     "promo": "",
-     "hasta": "",
+     "nombre": "Queso edam en lonchas 300 g",
+     "marca": "Carrefour Classic",
+     "precio": 1.94,
+     "antes": null,
+     "formato": "300 g",
+     "promo": "3x2",
+     "hasta": "2026-12-28",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Mini tostas redondas 100 g",
-     "marca": "Ortiz",
-     "precio": 1.99,
-     "antes": 2.09,
-     "formato": "100 g",
+     "nombre": "Pan de pueblo sin aditivos",
+     "marca": "",
+     "precio": 1.45,
+     "antes": null,
+     "formato": "1 ud",
+     "promo": "Super Precio",
+     "hasta": "",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Panettone de chocolate 900 g",
+     "marca": "Carrefour El Mercado",
+     "precio": 5.29,
+     "antes": 6.95,
+     "formato": "900 g",
      "promo": "",
      "hasta": "",
      "categoria": "panaderia"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "QuéFalta · Ofertas de frescos de Carrefour",
-     "uri": "https://quefalta.es/supermercados/carrefour/ofertas/frescos/"
     },
     {
-     "title": "QuéFalta · Ofertas de Carrefour",
-     "uri": "https://quefalta.es/supermercados/carrefour/ofertas/"
-    },
-    {
-     "title": "RadarSuper · Ofertas Carrefour",
-     "uri": "https://radarsuper.com/folletos/carrefour"
-    },
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
-    },
-    {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Pimiento rojo",
-     "uri": "https://finditapp.es/precios/pimientos-rojos"
-    },
-    {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
-    },
-    {
-     "title": "Findit · Ajos",
-     "uri": "https://finditapp.es/precios/ajos"
-    },
-    {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "Findit – atún en aceite",
-     "uri": "https://finditapp.es/precios/atun-en-aceite"
-    },
-    {
-     "title": "Findit – plátanos",
-     "uri": "https://finditapp.es/precios/platanos"
-    },
-    {
-     "title": "Findit – Barra de pan (comparativa)",
-     "uri": "https://finditapp.es/product/102360/barra-de-pan"
-    },
-    {
-     "title": "Findit – Carrefour espaguetis",
-     "uri": "https://finditapp.es/supermercado/carrefour/espaguetis"
-    },
-    {
-     "title": "Findit – Carrefour carne picada",
-     "uri": "https://finditapp.es/supermercado/carrefour/carne-picada"
-    },
-    {
-     "title": "Findit – Pimiento italiano (comparativa)",
-     "uri": "https://finditapp.es/product/248789/pimiento-italiano"
-    },
-    {
-     "title": "Findit – agua mineral",
-     "uri": "https://finditapp.es/precios/agua-mineral"
-    },
-    {
-     "title": "Findit – Carrefour detergente",
-     "uri": "https://finditapp.es/supermercado/carrefour/detergente"
+     "nombre": "Roscón de Reyes trufa y churros 675 g",
+     "marca": "",
+     "precio": 8.99,
+     "antes": 12.95,
+     "formato": "675 g",
+     "promo": "Super Precio",
+     "hasta": "",
+     "categoria": "panaderia"
     }
    ],
    "precios": [
@@ -2192,11 +1948,48 @@
      "precio": 5.69,
      "formato": "44 lavados",
      "fecha": "2026-12-24"
+    },
+    {
+     "item": "Aceite de girasol",
+     "producto": "Aceite refinado de girasol Carrefour Classic",
+     "precio": 1.85,
+     "formato": "1 l",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "Carrefour · Frescos con descuento en precio (tienda online)",
+     "uri": "https://www.carrefour.es/supermercado/el-mercado-descuentos-en-precio/F-10flZ19p3t/c"
+    },
+    {
+     "title": "Carrefour · Pescadería en promoción (tienda online)",
+     "uri": "https://www.carrefour.es/supermercado/productos-frescos/pescaderia-promocion/F-p64eZ13rjo/c"
+    },
+    {
+     "title": "Carrefour · Langostinos (tienda online)",
+     "uri": "https://www.carrefour.es/supermercado/productos-frescos/pescaderia-langostino/F-p64eZ1552/c"
+    },
+    {
+     "title": "Tiendeo · Folletos y ofertas Carrefour",
+     "uri": "https://www.tiendeo.com/batea/carrefour"
+    },
+    {
+     "title": "Tiendeo · Ofertas Carrefour",
+     "uri": "https://www.tiendeo.com/corella/ofertas/carrefour"
+    },
+    {
+     "title": "Chollometro · Folleto Carrefour 3x2 del 29 dic al 13 ene",
+     "uri": "https://www.chollometro.com/ofertas/folleto-carrefour-especial-navidad-3x2-del-29-de-diciembre-al-13-de-enero-2128078"
+    },
+    {
+     "title": "Carrefour · Aceite refinado de girasol Carrefour Classic 1 l",
+     "uri": "https://www.carrefour.es/supermercado/aceite-refinado-de-girasol-carrefour-classic-1-l/R-521009768/p"
     }
    ]
   },
   "dia": {
-   "validez": "Rebajas de la tienda online vistas el 21 de diciembre; folleto del 16 al 22 de diciembre",
+   "validez": "Folleto del 23 al 29 de diciembre y rebajas de la tienda online vistas el 28 dic; el siguiente folleto va del 30 dic al 5 ene",
    "ofertas": [
     {
      "nombre": "Cebolla malla 1,5 kg",
@@ -2212,64 +2005,74 @@
      "nombre": "Tomate pera bandeja 500 g",
      "marca": "",
      "precio": 1.11,
-     "antes": 1.5,
+     "antes": 1.49,
      "formato": "500 g",
      "promo": "-26 %",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Corazón de lechuga romana",
+     "nombre": "Patata para freír",
      "marca": "",
-     "precio": 0.85,
-     "antes": null,
-     "formato": "1 ud",
-     "promo": "-22 %",
-     "hasta": "",
+     "precio": 1.99,
+     "antes": 3.99,
+     "formato": "",
+     "promo": "-50 %",
+     "hasta": "2026-12-29",
      "categoria": "fruta"
     },
     {
-     "nombre": "Cuartos traseros de pollo 920 g aprox.",
+     "nombre": "Patatas categoría I 4 kg",
+     "marca": "",
+     "precio": 2.99,
+     "antes": 4.49,
+     "formato": "4 kg",
+     "promo": "-33 %, desde el 30 dic",
+     "hasta": "2027-01-05",
+     "categoria": "fruta"
+    },
+    {
+     "nombre": "Pechuga de pollo corte fino",
      "marca": "Selección de Dia",
-     "precio": 2.62,
-     "antes": 3.21,
-     "formato": "920 g aprox.",
-     "promo": "-18 %",
-     "hasta": "",
+     "precio": 3.15,
+     "antes": 3.96,
+     "formato": "bandeja",
+     "promo": "-20 %",
+     "hasta": "2026-12-29",
      "categoria": "carne"
     },
     {
-     "nombre": "Redondo de pollo con bacon y queso 600 g aprox.",
+     "nombre": "Solomillos de pollo bandeja 400 g aprox.",
      "marca": "Selección de Dia",
-     "precio": 4.31,
-     "antes": 5.39,
-     "formato": "600 g aprox.",
+     "precio": 2.78,
+     "antes": 3.48,
+     "formato": "400 g aprox.",
+     "promo": "-20 %, desde el 30 dic",
+     "hasta": "2027-01-05",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Filete de cinta de lomo 500 g aprox.",
+     "marca": "Selección de Dia",
+     "precio": 2.88,
+     "antes": 3.6,
+     "formato": "500 g aprox.",
      "promo": "-20 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Redondo de pavo con guanciale, higos y orejones 600 g",
+     "nombre": "Albóndigas de pollo 420 g",
      "marca": "Selección de Dia",
-     "precio": 6.39,
-     "antes": 7.99,
-     "formato": "600 g",
-     "promo": "-20 %",
+     "precio": 2.99,
+     "antes": 3.79,
+     "formato": "420 g",
+     "promo": "-21 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Costillar de cochinillo preasado 400 g",
-     "marca": "Selección de Dia",
-     "precio": 9.99,
-     "antes": 12.95,
-     "formato": "400 g",
-     "promo": "-23 %",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Sepia 320 g",
+     "nombre": "Sepia",
      "marca": "Selección de Dia",
      "precio": 5.68,
      "antes": 7.12,
@@ -2279,137 +2082,167 @@
      "categoria": "pescado"
     },
     {
-     "nombre": "Salmón ahumado corte sashimi 100 g",
-     "marca": "La Balinesa",
-     "precio": 4.65,
-     "antes": 6.95,
-     "formato": "100 g",
-     "promo": "-33 %",
+     "nombre": "Paté de mejillones en escabeche 110 g",
+     "marca": "Dia Nuestra Alacena",
+     "precio": 1.19,
+     "antes": 1.49,
+     "formato": "110 g",
+     "promo": "-20 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "La Gula del Norte 180 g",
+     "marca": "La Gula del Norte",
+     "precio": 5.99,
+     "antes": null,
+     "formato": "180 g",
+     "promo": "2ª unidad -70%",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Aceite de oliva virgen extra 1 L",
-     "marca": "Carbonell",
-     "precio": 5.08,
-     "antes": 7.69,
-     "formato": "1 L",
-     "promo": "-34 %",
+     "nombre": "Yogur griego natural 4 x 110 g",
+     "marca": "Oikos",
+     "precio": 2.29,
+     "antes": 2.93,
+     "formato": "4 x 110 g",
+     "promo": "-22 %",
      "hasta": "",
-     "categoria": "despensa"
+     "categoria": "lacteos"
     },
     {
-     "nombre": "Aceite de girasol para freír 1 L",
+     "nombre": "Queso de cabra en medallones 200 g",
+     "marca": "President",
+     "precio": 2.23,
+     "antes": 3.35,
+     "formato": "200 g",
+     "promo": "-33 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Pouch infantil lácteo fresa y manzana 100 g",
+     "marca": "Nestlé Yogolino",
+     "precio": 1.0,
+     "antes": 1.31,
+     "formato": "100 g",
+     "promo": "-24 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Aceite de girasol especial para freír 1 l",
      "marca": "Koipe",
      "precio": 2.17,
      "antes": 3.29,
-     "formato": "1 L",
+     "formato": "1 l",
      "promo": "-34 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Puré de patatas 500 g",
-     "marca": "Patatas Unidas",
-     "precio": 1.59,
-     "antes": 2.0,
-     "formato": "500 g",
-     "promo": "-21 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Ensalada de alubias y verduras 370 g",
-     "marca": "Vegecampo",
-     "precio": 1.59,
-     "antes": 1.99,
-     "formato": "370 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Ratatouille 375 g",
-     "marca": "Bonduelle",
-     "precio": 3.11,
-     "antes": 4.15,
-     "formato": "375 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Berenjenas a la mediterránea 375 g",
-     "marca": "Bonduelle",
-     "precio": 3.11,
-     "antes": 4.15,
-     "formato": "375 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Pan de molde alto en proteínas 400 g",
-     "marca": "El Molino de Dia",
-     "precio": 1.59,
-     "antes": 1.99,
-     "formato": "400 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Picatostes tostados 90 g",
-     "marca": "El Molino de Dia",
-     "precio": 0.49,
-     "antes": 0.63,
-     "formato": "90 g",
-     "promo": "-22 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Cóctel de picos 250 g",
-     "marca": "El Molino de Dia",
-     "precio": 0.95,
-     "antes": 1.19,
-     "formato": "250 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Galleta con chips de chocolate con leche 76 g",
-     "marca": "El Molino de Dia",
-     "precio": 0.67,
-     "antes": 0.89,
-     "formato": "76 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Kéfir 345 g",
-     "marca": "Activia",
-     "precio": 1.39,
-     "antes": 1.88,
-     "formato": "345 g",
-     "promo": "-26 %",
-     "hasta": "",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Kéfir de fresa y frambuesa 4 × 125 g",
-     "marca": "Activia",
-     "precio": 2.09,
-     "antes": 2.99,
-     "formato": "4 × 125 g",
+     "nombre": "Aceite de oliva suave 1 l",
+     "marca": "La Española",
+     "precio": 3.77,
+     "antes": 5.39,
+     "formato": "1 l",
      "promo": "-30 %",
      "hasta": "",
-     "categoria": "lacteos"
+     "categoria": "despensa"
     },
     {
-     "nombre": "Turrón de Jijona 150 g",
+     "nombre": "Aceite de oliva virgen 1 l",
+     "marca": "Coosur",
+     "precio": 4.45,
+     "antes": 6.19,
+     "formato": "1 l",
+     "promo": "-28 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceite de oliva virgen extra Squizz 500 ml",
+     "marca": "Coosur",
+     "precio": 3.22,
+     "antes": 4.29,
+     "formato": "500 ml",
+     "promo": "-25 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceite de oliva virgen extra de trufa 250 ml",
+     "marca": "La Española",
+     "precio": 2.95,
+     "antes": 3.69,
+     "formato": "250 ml",
+     "promo": "-20 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceitunas rellenas de anchoa",
+     "marca": "Jolca",
+     "precio": 2.04,
+     "antes": 2.55,
+     "formato": "150 g",
+     "promo": "-20 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Gnocchis con pollo y verduras 450 g",
+     "marca": "Dia Al Punto",
+     "precio": 1.8,
+     "antes": 2.25,
+     "formato": "450 g",
+     "promo": "-20 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Mousse de pato 100 g",
+     "marca": "Aoste",
+     "precio": 2.05,
+     "antes": null,
+     "formato": "100 g",
+     "promo": "2ª unidad -50%",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Chocolate a la taza 1 l",
+     "marca": "Ram",
+     "precio": 2.49,
+     "antes": 3.09,
+     "formato": "1 l",
+     "promo": "-19 %",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza clásica lata 33 cl",
+     "marca": "Dia Ramblers",
+     "precio": 0.27,
+     "antes": null,
+     "formato": "33 cl",
+     "promo": "-15 %",
+     "hasta": "2026-12-29",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Hojaldrinas 400 g",
+     "marca": "Mata",
+     "precio": 2.85,
+     "antes": 4.79,
+     "formato": "400 g",
+     "promo": "-41 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Turrón de Alicante 150 g",
      "marca": "Dia Dulce Noel",
      "precio": 1.49,
      "antes": 2.49,
@@ -2419,268 +2252,84 @@
      "categoria": "despensa"
     },
     {
-     "nombre": "Turrón de yema tostada 150 g",
-     "marca": "Dia Dulce Noel",
-     "precio": 1.49,
-     "antes": 1.99,
-     "formato": "150 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
      "nombre": "Turrón de fruta 150 g",
      "marca": "Dia Dulce Noel",
-     "precio": 1.49,
+     "precio": 1.19,
      "antes": 1.99,
      "formato": "150 g",
-     "promo": "-25 %",
+     "promo": "-40 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
      "nombre": "Turrón imperial de cacahuete 150 g",
      "marca": "Dia Dulce Noel",
-     "precio": 0.95,
+     "precio": 0.69,
      "antes": 1.19,
      "formato": "150 g",
-     "promo": "-20 %",
+     "promo": "-42 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Turrón de praliné tres chocolates 150 g",
+     "nombre": "Galletas de jengibre 300 g",
      "marca": "Dia Dulce Noel",
-     "precio": 1.94,
-     "antes": 2.59,
-     "formato": "150 g",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Turrón La Roja 207 g",
-     "marca": "Nestlé",
-     "precio": 2.69,
-     "antes": 4.49,
-     "formato": "207 g",
+     "precio": 1.79,
+     "antes": 2.99,
+     "formato": "300 g",
      "promo": "-40 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Surtido de pralinés 320 g",
-     "marca": "Dia Temptation",
-     "precio": 2.99,
-     "antes": 4.39,
-     "formato": "320 g",
-     "promo": "-32 %",
+     "nombre": "Mini galletas speculoos 90 g",
+     "marca": "Dia Dulce Noel",
+     "precio": 0.49,
+     "antes": 0.89,
+     "formato": "90 g",
+     "promo": "-45 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Barritas de chocolate con leche 100 g",
-     "marca": "Kinder",
-     "precio": 1.5,
-     "antes": 1.88,
-     "formato": "100 g",
+     "nombre": "Cortadillo relleno de cabello de ángel 144 g",
+     "marca": "La Flor de Antequera",
+     "precio": 1.05,
+     "antes": 1.79,
+     "formato": "144 g",
+     "promo": "-41 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Tiramisú 2 x 90 g",
+     "marca": "Dia Caprichoso",
+     "precio": 1.08,
+     "antes": 1.35,
+     "formato": "2 x 90 g",
+     "promo": "-20 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Surtido de pralinés 320 g",
+     "marca": "Dia Temptation",
+     "precio": 3.51,
+     "antes": 4.39,
+     "formato": "320 g",
      "promo": "-20 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Mosto tinto 1 L",
-     "marca": "Don Simón",
-     "precio": 1.3,
-     "antes": 1.65,
-     "formato": "1 L",
-     "promo": "-21 %",
+     "nombre": "Jabón de manos líquido aloe vera 250 ml",
+     "marca": "Sanytol",
+     "precio": 2.01,
+     "antes": 2.51,
+     "formato": "250 ml",
+     "promo": "-20 %",
      "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Cerveza pack 12 × 33 cl",
-     "marca": "Heineken",
-     "precio": 7.79,
-     "antes": 10.56,
-     "formato": "12 × 33 cl",
-     "promo": "-26 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Cerveza tostada 0,0 pack 24 × 33 cl",
-     "marca": "Amstel",
-     "precio": 16.56,
-     "antes": 21.36,
-     "formato": "24 × 33 cl",
-     "promo": "-23 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Pepsi Zero sabor lima 33 cl",
-     "marca": "Pepsi",
-     "precio": 0.59,
-     "antes": 0.79,
-     "formato": "33 cl",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Vino tinto crianza D.O. Rioja 75 cl",
-     "marca": "Castillo de Haro",
-     "precio": 2.99,
-     "antes": 3.99,
-     "formato": "75 cl",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Vino blanco D.O. Rueda 75 cl",
-     "marca": "Blume",
-     "precio": 3.29,
-     "antes": 5.13,
-     "formato": "75 cl",
-     "promo": "-36 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Detergente líquido 40 lavados",
-     "marca": "Wipp Express",
-     "precio": 6.99,
-     "antes": null,
-     "formato": "40 lavados",
-     "promo": "-33 %",
-     "hasta": "",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Detergente prendas delicadas 66 lavados",
-     "marca": "Dia Super Paco",
-     "precio": 2.5,
-     "antes": null,
-     "formato": "66 lavados",
-     "promo": "-21 %",
-     "hasta": "",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Suavizante cielo azul 55 lavados",
-     "marca": "Vernel",
-     "precio": 2.99,
-     "antes": null,
-     "formato": "55 lavados",
-     "promo": "-25 %",
-     "hasta": "",
-     "categoria": "limpieza"
-    },
-    {
-     "nombre": "Lejía con detergente limón 1,43 L",
-     "marca": "Estrella",
-     "precio": 1.99,
-     "antes": 2.56,
-     "formato": "1,43 L",
-     "promo": "-22 %",
-     "hasta": "",
-     "categoria": "limpieza"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "RadarSuper · Ofertas Dia",
-     "uri": "https://radarsuper.com/folletos/dia/provincia/madrid"
-    },
-    {
-     "title": "QuéFalta · Ofertas de carnes de Dia",
-     "uri": "https://quefalta.es/supermercados/dia/ofertas/carnes/"
-    },
-    {
-     "title": "QuéFalta · Ofertas de Dia",
-     "uri": "https://quefalta.es/supermercados/dia/ofertas/"
-    },
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Pimiento rojo",
-     "uri": "https://finditapp.es/precios/pimientos-rojos"
-    },
-    {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
-    },
-    {
-     "title": "Findit · Ajos",
-     "uri": "https://finditapp.es/precios/ajos"
-    },
-    {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "Findit – queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
-    },
-    {
-     "title": "Findit – plátanos",
-     "uri": "https://finditapp.es/precios/platanos"
-    },
-    {
-     "title": "Findit – Barra de pan (comparativa)",
-     "uri": "https://finditapp.es/product/102360/barra-de-pan"
-    },
-    {
-     "title": "Findit – Dia espaguetis",
-     "uri": "https://finditapp.es/supermercado/dia/espaguetis"
-    },
-    {
-     "title": "Findit – carne picada",
-     "uri": "https://finditapp.es/precios/carne-picada"
-    },
-    {
-     "title": "Findit – Dia pimiento",
-     "uri": "https://finditapp.es/supermercado/dia/pimiento"
-    },
-    {
-     "title": "Findit – agua mineral",
-     "uri": "https://finditapp.es/precios/agua-mineral"
-    },
-    {
-     "title": "Findit – Dia detergente líquido",
-     "uri": "https://finditapp.es/supermercado/dia/detergente-liquido"
+     "categoria": "higiene"
     }
    ],
    "precios": [
@@ -2956,419 +2605,238 @@
      "precio": 4.45,
      "formato": "46 lavados",
      "fecha": "2026-12-24"
-    }
-   ]
-  },
-  "alcampo": {
-   "validez": "Rebajas de la tienda online (Madrid) vistas el 21 de diciembre; «antes» es su precio habitual del último mes",
-   "ofertas": [
-    {
-     "nombre": "Langostino vannamei 30/40 cocido congelado 2 kg",
-     "marca": "Pescafácil",
-     "precio": 13.99,
-     "antes": 18.09,
-     "formato": "2 kg",
-     "promo": "-23 %",
-     "hasta": "",
-     "categoria": "congelados"
     },
     {
-     "nombre": "Cóctel de marisco 360 g",
-     "marca": "Apolo",
-     "precio": 3.75,
-     "antes": 5.24,
-     "formato": "360 g",
-     "promo": "-28 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Frutos rojos congelados para batido 300 g",
-     "marca": "La Cuerva",
-     "precio": 1.49,
-     "antes": 3.29,
-     "formato": "300 g",
-     "promo": "-55 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Mango, piña y maracuyá congelados para batido 300 g",
-     "marca": "La Cuerva",
-     "precio": 1.49,
-     "antes": 3.29,
-     "formato": "300 g",
-     "promo": "-55 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Patatas corte curvado Fry'n'dip 500 g",
-     "marca": "McCain",
-     "precio": 2.29,
-     "antes": 4.54,
-     "formato": "500 g",
-     "promo": "-50 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Patatas onduladas con piel 500 g",
-     "marca": "McCain",
-     "precio": 2.29,
-     "antes": 4.36,
-     "formato": "500 g",
-     "promo": "-48 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Patatas con piel supercrujientes 500 g",
-     "marca": "McCain",
-     "precio": 2.29,
-     "antes": 3.1,
-     "formato": "500 g",
-     "promo": "-26 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Bocaditos de queso con jalapeño 230 g",
-     "marca": "McCain",
-     "precio": 3.29,
-     "antes": 4.51,
-     "formato": "230 g",
-     "promo": "-27 %",
-     "hasta": "",
-     "categoria": "congelados"
-    },
-    {
-     "nombre": "Café molido natural 500 g",
-     "marca": "Fortaleza",
-     "precio": 6.95,
-     "antes": 8.87,
-     "formato": "500 g",
-     "promo": "-22 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Confitura de frambuesa 330 g",
-     "marca": "Helios",
-     "precio": 1.65,
-     "antes": 3.44,
-     "formato": "330 g",
-     "promo": "-52 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Confitura de arándanos 330 g",
-     "marca": "Helios",
-     "precio": 1.65,
-     "antes": 3.35,
-     "formato": "330 g",
-     "promo": "-51 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Confitura de melocotón 330 g",
-     "marca": "Helios",
-     "precio": 1.65,
-     "antes": 2.66,
-     "formato": "330 g",
-     "promo": "-38 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Confitura de cereza 330 g",
-     "marca": "Helios",
-     "precio": 1.65,
-     "antes": 2.66,
-     "formato": "330 g",
-     "promo": "-38 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Melocotón entero en almíbar 1200 g",
-     "marca": "Mensajero",
-     "precio": 6.35,
-     "antes": 8.91,
-     "formato": "1200 g",
-     "promo": "-29 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Pimientos del piquillo rellenos de bonito 300 g",
-     "marca": "Ortiz",
-     "precio": 6.88,
-     "antes": 9.42,
-     "formato": "300 g",
-     "promo": "-27 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Masa de hojaldre rectangular 230 g",
-     "marca": "Buitoni",
-     "precio": 1.49,
-     "antes": 2.28,
-     "formato": "230 g",
-     "promo": "-35 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Masa de hojaldre redonda 230 g",
-     "marca": "Buitoni",
-     "precio": 1.49,
-     "antes": 2.28,
-     "formato": "230 g",
-     "promo": "-35 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Masa brisa redonda 230 g",
-     "marca": "Buitoni",
-     "precio": 1.49,
-     "antes": 2.28,
-     "formato": "230 g",
-     "promo": "-35 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Tortilla de patata con cebolla 600 g",
-     "marca": "La Cocina de Senén",
-     "precio": 4.99,
-     "antes": 7.22,
-     "formato": "600 g",
-     "promo": "-31 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Oreja guisada en salsa picantona 300 g",
-     "marca": "Emcesa",
-     "precio": 2.49,
-     "antes": 3.83,
-     "formato": "300 g",
-     "promo": "-35 %",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Pizza de pollo, mozzarella y pimiento 400 g",
-     "marca": "Campofrío",
-     "precio": 2.59,
-     "antes": 3.41,
-     "formato": "400 g",
-     "promo": "-24 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Raviolis de alcachofas y jamón ibérico 250 g",
-     "marca": "Rana",
-     "precio": 3.25,
-     "antes": 4.26,
-     "formato": "250 g",
-     "promo": "-24 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Raviolis de prosciutto y burrata 250 g",
-     "marca": "Rana",
-     "precio": 3.25,
-     "antes": 4.26,
-     "formato": "250 g",
-     "promo": "-24 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Raviolis de queso de cabra y cebolla caramelizada 250 g",
-     "marca": "Rana",
-     "precio": 3.25,
-     "antes": 4.16,
-     "formato": "250 g",
-     "promo": "-22 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Brioche con masa madre y mantequilla 550 g",
-     "marca": "Pasquier",
-     "precio": 3.95,
-     "antes": 6.2,
-     "formato": "550 g",
-     "promo": "-36 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Nevaditos 500 g",
-     "marca": "Reglero",
-     "precio": 3.5,
-     "antes": 5.23,
-     "formato": "500 g",
-     "promo": "-33 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Tartaletas de crema 4 uds",
-     "marca": "Audens Food",
-     "precio": 2.29,
-     "antes": 3.66,
-     "formato": "4 uds",
-     "promo": "-37 %",
-     "hasta": "",
-     "categoria": "panaderia"
-    },
-    {
-     "nombre": "Chocolate a la taza 1 L",
-     "marca": "Valor",
-     "precio": 2.99,
-     "antes": 3.87,
-     "formato": "1 L",
-     "promo": "-23 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Coca-Cola Zero Zero 1,25 L",
-     "marca": "Coca-Cola",
-     "precio": 1.0,
-     "antes": 1.64,
-     "formato": "1,25 L",
-     "promo": "-39 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Refresco de naranja pack 2 × 2 L",
-     "marca": "Kas",
-     "precio": 3.0,
-     "antes": 3.9,
-     "formato": "2 × 2 L",
-     "promo": "-23 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Té de mango 1 L",
-     "marca": "Lipton",
-     "precio": 1.0,
-     "antes": 1.51,
-     "formato": "1 L",
-     "promo": "-34 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Cerveza triple zero tostada pack 9 × 33 cl",
-     "marca": "Ambar",
-     "precio": 5.4,
-     "antes": 7.46,
-     "formato": "9 × 33 cl",
-     "promo": "-28 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Vino blanco D.O. Rueda 75 cl",
-     "marca": "Pata Negra",
-     "precio": 3.87,
-     "antes": 5.81,
-     "formato": "75 cl",
-     "promo": "-33 %",
-     "hasta": "",
-     "categoria": "bebidas"
+     "item": "Pechuga de pollo",
+     "producto": "Pechugas fileteadas Selección de Dia bandeja 700 g aprox. (7,99 €/kg)",
+     "precio": 5.59,
+     "formato": "700 g aprox.",
+     "fecha": "2026-12-28"
     }
    ],
    "fuentes": [
     {
-     "title": "RadarSuper · Ofertas Alcampo en Madrid",
-     "uri": "https://radarsuper.com/folletos/alcampo/provincia/madrid"
+     "title": "RadarSuper · Folletos y ofertas Dia (23–29 dic)",
+     "uri": "https://radarsuper.com/folletos/dia/provincia/madrid"
     },
     {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
+     "title": "RadarSuper · Ofertas Dia",
+     "uri": "https://radarsuper.com/folletos/dia"
     },
     {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
+     "title": "Milloo · Folleto Dia Madrid hasta el 29 dic",
+     "uri": "https://milloo.me/es/tienda/dia/0oDZOXx7yo-dia-madrid-av-ntra-senora-de-fatima"
     },
     {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
+     "title": "Catalogofolleto · Folleto Dia adelantado 30 dic–5 ene",
+     "uri": "https://catalogofolleto.es/dia"
     },
     {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
+     "title": "Dia · Ofertas (tienda online)",
+     "uri": "https://www.dia.es/ofertas"
     },
     {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
+     "title": "Folletosofertas · Folleto Dia semana 52",
+     "uri": "https://www.folletosofertas.es/tiendas/dia/ofertas-catalogos"
     },
     {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
+     "title": "Dia · Pollo Selección de Dia (tienda online)",
+     "uri": "https://www.dia.es/carnes/pollo/seleccion-de-dia/c/13ubF19jv"
+    }
+   ]
+  },
+  "alcampo": {
+   "validez": "Rebajas de la tienda online (Madrid) vistas el 27 de diciembre; «antes» es su precio habitual del último mes",
+   "ofertas": [
+    {
+     "nombre": "Confitura natural de cereza 330 g",
+     "marca": "Helios",
+     "precio": 1.65,
+     "antes": 2.66,
+     "formato": "330 g",
+     "promo": "-38 %",
+     "hasta": "",
+     "categoria": "despensa"
     },
     {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
+     "nombre": "Cereales de trigo inflado con miel 750 g",
+     "marca": "Producto Económico Alcampo",
+     "precio": 3.45,
+     "antes": 3.76,
+     "formato": "750 g",
+     "promo": "-8 %",
+     "hasta": "",
+     "categoria": "despensa"
     },
     {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
+     "nombre": "Ensaladilla rusa 250 g",
+     "marca": "Auchan",
+     "precio": 1.6,
+     "antes": 1.7,
+     "formato": "250 g",
+     "promo": "-6 %",
+     "hasta": "",
+     "categoria": "otros"
     },
     {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
+     "nombre": "Pechuga de pollo empanada mexicana 230 g",
+     "marca": "Fripozo",
+     "precio": 3.05,
+     "antes": 3.25,
+     "formato": "230 g",
+     "promo": "-6 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
+     "nombre": "Bocaditos de patata ultracongelados 500 g",
+     "marca": "Auchan",
+     "precio": 3.45,
+     "antes": 3.65,
+     "formato": "500 g",
+     "promo": "-6 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – Alcampo pechuga de pollo",
-     "uri": "https://finditapp.es/supermercado/alcampo/pechuga-de-pollo"
+     "nombre": "Patatas prefritas corte clásico 1 kg",
+     "marca": "Auchan",
+     "precio": 1.79,
+     "antes": 1.88,
+     "formato": "1 kg",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
+     "nombre": "Patatas fritas extra grandes al horno 1 kg",
+     "marca": "Auchan",
+     "precio": 2.53,
+     "antes": 2.66,
+     "formato": "1 kg",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – plátanos",
-     "uri": "https://finditapp.es/precios/platanos"
+     "nombre": "Pizza snacks jamón y queso 250 g",
+     "marca": "Fripozo",
+     "precio": 2.9,
+     "antes": 2.95,
+     "formato": "250 g",
+     "promo": "-2 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – ajos",
-     "uri": "https://finditapp.es/precios/ajos"
+     "nombre": "Pizza snacks 5 quesos 250 g",
+     "marca": "Fripozo",
+     "precio": 2.9,
+     "antes": 2.95,
+     "formato": "250 g",
+     "promo": "-2 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – Barra de pan (comparativa)",
-     "uri": "https://finditapp.es/product/102360/barra-de-pan"
+     "nombre": "Coulant de chocolate 2 x 100 g",
+     "marca": "Casa Eceiza",
+     "precio": 4.12,
+     "antes": 4.8,
+     "formato": "2 x 100 g",
+     "promo": "-14 %",
+     "hasta": "",
+     "categoria": "otros"
     },
     {
-     "title": "Findit – carne picada",
-     "uri": "https://finditapp.es/precios/carne-picada"
+     "nombre": "Vino tinto crianza Douro Superior 75 cl",
+     "marca": "Vale de Maria",
+     "precio": 7.77,
+     "antes": 9.29,
+     "formato": "75 cl",
+     "promo": "-16 %",
+     "hasta": "",
+     "categoria": "bebidas"
     },
     {
-     "title": "Findit – Pimiento italiano (comparativa)",
-     "uri": "https://finditapp.es/product/248789/pimiento-italiano"
+     "nombre": "Helado crema de chocolate belga 500 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 5.33,
+     "antes": 6.49,
+     "formato": "500 ml",
+     "promo": "-18 %",
+     "hasta": "",
+     "categoria": "congelados"
     },
     {
-     "title": "Findit – agua mineral",
-     "uri": "https://finditapp.es/precios/agua-mineral"
+     "nombre": "Helado vainilla, macadamia y caramelo 460 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 5.33,
+     "antes": 6.49,
+     "formato": "460 ml",
+     "promo": "-18 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Helado vainilla, caramelo y nueces 460 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 6.16,
+     "antes": 7.27,
+     "formato": "460 ml",
+     "promo": "-15 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Helado dulce de leche 460 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 6.16,
+     "antes": 6.49,
+     "formato": "460 ml",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Helado caramelo con sal 460 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 6.16,
+     "antes": 6.49,
+     "formato": "460 ml",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Helado tarta de queso y fresa 460 ml",
+     "marca": "Häagen-Dazs",
+     "precio": 6.16,
+     "antes": 6.49,
+     "formato": "460 ml",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Conos de helado de avellana 4 x 90 ml",
+     "marca": "Kinder",
+     "precio": 4.65,
+     "antes": 4.9,
+     "formato": "4 x 90 ml",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Helado de chocolate 4 x 55 ml",
+     "marca": "Kinder",
+     "precio": 4.65,
+     "antes": 4.9,
+     "formato": "4 x 55 ml",
+     "promo": "-5 %",
+     "hasta": "",
+     "categoria": "congelados"
     }
    ],
    "precios": [
@@ -3623,30 +3091,48 @@
      "precio": 1.64,
      "formato": "8 L",
      "fecha": "2026-12-23"
+    },
+    {
+     "item": "Pimiento rojo",
+     "producto": "Producto Alcampo pimientos rojos categoría extra (pack 3 uds)",
+     "precio": 1.67,
+     "formato": "180 g",
+     "fecha": "2026-12-26"
+    },
+    {
+     "item": "Detergente",
+     "producto": "Producto Alcampo detergente en polvo jabón de Marsella 60 lavados",
+     "precio": 7.08,
+     "formato": "3 kg",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "RadarSuper · Ofertas Alcampo en Madrid (act. 27 dic)",
+     "uri": "https://radarsuper.com/folletos/alcampo/provincia/madrid"
+    },
+    {
+     "title": "Findit · Pimientos rojos",
+     "uri": "https://finditapp.es/precios/pimientos-rojos"
+    },
+    {
+     "title": "Findit · Producto Alcampo detergente en polvo 60 lav",
+     "uri": "https://finditapp.es/product/7550212/producto-alcampo-detergente-en-polvo-con-jabon-de-marsella-60-lav-3-kg"
     }
    ]
   },
   "ahorramas": {
-   "validez": "Rebajas de la tienda online vistas entre el 18 y el 21 de diciembre; folleto del 17 al 23 de diciembre",
+   "validez": "Folleto del 24 al 31 de diciembre; rebajas de la tienda online vistas el 27 y 28 de diciembre",
    "ofertas": [
     {
-     "nombre": "Plátano canario, bolsa",
-     "marca": "",
-     "precio": 2.25,
-     "antes": 2.95,
-     "formato": "bolsa",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Mandarina",
-     "marca": "Fontestad",
+     "nombre": "Plátano canario",
+     "marca": "Gabaceras",
      "precio": 2.99,
-     "antes": 3.49,
+     "antes": 3.48,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "fruta"
     },
     {
@@ -3655,8 +3141,8 @@
      "precio": 2.39,
      "antes": 2.69,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "fruta"
     },
     {
@@ -3665,8 +3151,8 @@
      "precio": 1.79,
      "antes": 1.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "fruta"
     },
     {
@@ -3675,8 +3161,8 @@
      "precio": 6.99,
      "antes": 7.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "fruta"
     },
     {
@@ -3685,38 +3171,28 @@
      "precio": 5.39,
      "antes": 5.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "fruta"
     },
     {
-     "nombre": "Tomate azul",
+     "nombre": "Chuletas de cordero lechal por carrés",
      "marca": "",
-     "precio": 4.39,
-     "antes": 4.89,
+     "precio": 22.99,
+     "antes": 29.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-05",
+     "categoria": "carne"
     },
     {
-     "nombre": "Ensalada gourmet 175 g",
-     "marca": "Florette",
-     "precio": 1.59,
-     "antes": 2.29,
-     "formato": "175 g",
-     "promo": "-31 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Pechugas + traseros de pollo 2 kg",
+     "nombre": "Lote de pierna y paletilla de cordero lechal",
      "marca": "",
-     "precio": 4.99,
-     "antes": 5.99,
-     "formato": "2 kg",
-     "promo": "",
-     "hasta": "",
+     "precio": 19.99,
+     "antes": 25.99,
+     "formato": "kg",
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-05",
      "categoria": "carne"
     },
     {
@@ -3725,389 +3201,299 @@
      "precio": 19.99,
      "antes": 25.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "carne"
     },
     {
-     "nombre": "Pierna y paletilla de cordero lechal",
+     "nombre": "T-Bone de lomo de vaca madurada",
      "marca": "",
-     "precio": 19.99,
-     "antes": 25.99,
+     "precio": 26.39,
+     "antes": 32.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "carne"
     },
     {
-     "nombre": "Chuletas de cordero lechal",
+     "nombre": "Chuleta de ternera blanca",
      "marca": "",
-     "precio": 24.99,
-     "antes": 29.99,
+     "precio": 16.79,
+     "antes": 19.99,
      "formato": "kg",
-     "promo": "",
-     "hasta": "",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
      "categoria": "carne"
     },
     {
-     "nombre": "Magro de cerdo ibérico 220 g",
-     "marca": "Coren",
-     "precio": 2.59,
-     "antes": 3.09,
-     "formato": "220 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Hamburguesa de añojo 400 g",
-     "marca": "Miguel Vergara",
-     "precio": 4.99,
-     "antes": 5.99,
-     "formato": "400 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Solomillo de cerdo relleno con boletus y jamón 780 g",
-     "marca": "Emcesa",
-     "precio": 9.99,
-     "antes": 11.99,
-     "formato": "780 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Muslo de pollo relleno de bacon y queso, bandeja",
-     "marca": "Naturavia",
-     "precio": 5.03,
-     "antes": 5.59,
-     "formato": "bandeja",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Roti de pularda rellena 750 g",
-     "marca": "Coren",
-     "precio": 10.99,
-     "antes": 11.99,
-     "formato": "750 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Salmón Suprema, bandeja 350 g aprox.",
-     "marca": "Mowi",
-     "precio": 3.84,
-     "antes": 8.32,
-     "formato": "350 g aprox.",
-     "promo": "-54 %",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Gallo de ración",
-     "marca": "",
-     "precio": 6.99,
+     "nombre": "Pollo relleno de camembert y jamón",
+     "marca": "Carloteña",
+     "precio": 7.99,
      "antes": 9.99,
+     "formato": "aprox. 600 g",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Roti de pollo relleno de queso, arándanos y cebolla 750 g",
+     "marca": "Coren",
+     "precio": 8.99,
+     "antes": 9.99,
+     "formato": "750 g",
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-05",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Steak tartar marinado 174 g",
+     "marca": "Casa de Vacas",
+     "precio": 6.99,
+     "antes": 9.49,
+     "formato": "174 g",
+     "promo": "Bajada de precio",
+     "hasta": "2026-12-31",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Lomo de bellota ibérico 50 % raza ibérica",
+     "marca": "Medina",
+     "precio": 58.0,
+     "antes": 65.0,
      "formato": "kg",
-     "promo": "-30 %",
-     "hasta": "",
-     "categoria": "pescado"
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-06",
+     "categoria": "carne"
     },
     {
-     "nombre": "Gambón",
-     "marca": "",
-     "precio": 9.99,
-     "antes": 12.99,
+     "nombre": "Lomo de cebo ibérico 50 % raza ibérica",
+     "marca": "Torres de Briz",
+     "precio": 45.0,
+     "antes": 47.0,
      "formato": "kg",
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-06",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Jamón de cebo 50 % raza ibérica (aprox. 8 kg)",
+     "marca": "Legado",
+     "precio": 195.0,
+     "antes": 219.0,
+     "formato": "pieza",
+     "promo": "Bajada de precio",
+     "hasta": "2027-01-06",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Paleta de cebo de campo 50 % ibérica (aprox. 5 kg)",
+     "marca": "Lasencia",
+     "precio": 89.0,
+     "antes": 99.0,
+     "formato": "pieza",
+     "promo": "",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Mousse de foie de pato en medallones 2 x 100 g",
+     "marca": "Aoste",
+     "precio": 3.45,
+     "antes": 3.85,
+     "formato": "2 x 100 g",
+     "promo": "",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Navajuela al natural 63 g",
+     "marca": "Orbe",
+     "precio": 2.0,
+     "antes": 2.4,
+     "formato": "63 g",
      "promo": "",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Lubina de ración 400 g aprox.",
-     "marca": "",
-     "precio": 5.5,
-     "antes": 5.99,
-     "formato": "400 g aprox.",
+     "nombre": "Almeja al natural 63 g",
+     "marca": "Orbe",
+     "precio": 2.0,
+     "antes": 2.15,
+     "formato": "63 g",
      "promo": "",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Medio pulpo cocido 300 g",
-     "marca": "Antonio & Ricardo",
-     "precio": 10.8,
-     "antes": 16.95,
-     "formato": "300 g",
+     "nombre": "Boquerón aliñado 250 g",
+     "marca": "Iñaki",
+     "precio": 5.25,
+     "antes": 5.6,
+     "formato": "250 g",
      "promo": "",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Mejillón cocido en su jugo 900 g",
-     "marca": "Aguinamar",
-     "precio": 5.99,
-     "antes": 6.75,
-     "formato": "900 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Langostino al ajillo 200 g",
-     "marca": "Pescanova",
-     "precio": 5.4,
-     "antes": 6.07,
-     "formato": "200 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Palitos de mar reducidos en sal 305 g",
-     "marca": "Pescanova",
-     "precio": 2.99,
-     "antes": 3.49,
-     "formato": "305 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Aceite de oliva virgen extra 5 L",
-     "marca": "Coosur",
-     "precio": 19.95,
-     "antes": 32.95,
-     "formato": "5 L",
-     "promo": "-39 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Aceite de oliva virgen extra 3 L",
-     "marca": "Coosur",
-     "precio": 13.74,
-     "antes": 21.9,
-     "formato": "3 L",
-     "promo": "-37 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Caldo puchero 1 L",
-     "marca": "Aneto",
-     "precio": 3.5,
-     "antes": 4.6,
-     "formato": "1 L",
-     "promo": "-24 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Chocolate con leche 125 g",
-     "marca": "Milka",
-     "precio": 1.1,
-     "antes": 1.65,
-     "formato": "125 g",
-     "promo": "-33 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Patatas Original 165 g",
-     "marca": "Pringles",
-     "precio": 1.9,
-     "antes": 2.65,
-     "formato": "165 g",
-     "promo": "-28 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Crema de queso fresco 150 g",
-     "marca": "La Vaca que Ríe",
-     "precio": 1.0,
-     "antes": 1.79,
-     "formato": "150 g",
-     "promo": "-44 %",
-     "hasta": "",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Queso con piña 125 g",
+     "nombre": "Queso Castello con piña 125 g",
      "marca": "Castello",
      "precio": 1.99,
      "antes": 2.69,
      "formato": "125 g",
-     "promo": "-26 %",
+     "promo": "",
      "hasta": "",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Plantequilla sin sal 200 g",
-     "marca": "Tulipán",
-     "precio": 1.39,
-     "antes": 2.29,
+     "nombre": "Tabla de quesos nacional clásica 200 g",
+     "marca": "Juan Luna",
+     "precio": 3.99,
+     "antes": 4.46,
      "formato": "200 g",
-     "promo": "-39 %",
+     "promo": "",
      "hasta": "",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Pepsi Zero lima 1,75 L",
-     "marca": "Pepsi",
-     "precio": 1.0,
-     "antes": 1.5,
-     "formato": "1,75 L",
-     "promo": "-33 %",
+     "nombre": "Tabla gourmet de 5 quesos internacionales 150 g",
+     "marca": "Juan Luna",
+     "precio": 2.69,
+     "antes": 2.99,
+     "formato": "150 g",
+     "promo": "",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Cerveza Mahou Clásica, pack 12 x 25 cl",
+     "marca": "Mahou",
+     "precio": 5.38,
+     "antes": 7.68,
+     "formato": "12 x 25 cl",
+     "promo": "",
      "hasta": "",
      "categoria": "bebidas"
     },
     {
-     "nombre": "Té de limón 1,5 L",
+     "nombre": "Cerveza Heineken lata 33 cl",
+     "marca": "Heineken",
+     "precio": 0.71,
+     "antes": 0.92,
+     "formato": "33 cl",
+     "promo": "",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza 0,0 Estrella Galicia 33 cl",
+     "marca": "Estrella Galicia",
+     "precio": 0.75,
+     "antes": 0.82,
+     "formato": "33 cl",
+     "promo": "",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Sidra rosé 75 cl",
+     "marca": "El Gaitero",
+     "precio": 3.0,
+     "antes": 3.85,
+     "formato": "75 cl",
+     "promo": "",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Gaseosa 1,5 l, pack 2",
+     "marca": "La Casera",
+     "precio": 1.92,
+     "antes": 2.5,
+     "formato": "2 x 1,5 l",
+     "promo": "",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Refresco de té 1,5 l",
      "marca": "Nestea",
      "precio": 1.54,
      "antes": 2.1,
-     "formato": "1,5 L",
-     "promo": "-27 %",
+     "formato": "1,5 l",
+     "promo": "",
      "hasta": "",
      "categoria": "bebidas"
     },
     {
-     "nombre": "Refresco de naranja 33 cl",
+     "nombre": "Fuze Tea 1,5 l",
+     "marca": "Fuze Tea",
+     "precio": 1.59,
+     "antes": 2.09,
+     "formato": "1,5 l",
+     "promo": "",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Refresco de naranja lata 33 cl",
      "marca": "Trina",
      "precio": 0.5,
      "antes": 0.68,
      "formato": "33 cl",
-     "promo": "-27 %",
+     "promo": "",
      "hasta": "",
      "categoria": "bebidas"
     },
     {
-     "nombre": "Detergente líquido 60 lavados",
-     "marca": "Ariel",
-     "precio": 10.99,
-     "antes": 15.49,
-     "formato": "60 lavados",
-     "promo": "-29 %",
+     "nombre": "Fanta 2 l (naranja o limón zero)",
+     "marca": "Fanta",
+     "precio": 1.75,
+     "antes": 1.99,
+     "formato": "2 l",
+     "promo": "",
      "hasta": "",
-     "categoria": "limpieza"
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Limpihogar gel clorado 1,5 L",
-     "marca": "Lanta",
-     "precio": 1.0,
-     "antes": 1.9,
-     "formato": "1,5 L",
-     "promo": "-47 %",
+     "nombre": "Coca-Cola zero mini lata 20 cl, pack 6",
+     "marca": "Coca-Cola",
+     "precio": 3.75,
+     "antes": 4.5,
+     "formato": "6 x 20 cl",
+     "promo": "",
      "hasta": "",
-     "categoria": "limpieza"
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Limpiador en crema 750 ml",
-     "marca": "Cif",
-     "precio": 1.99,
-     "antes": 2.99,
-     "formato": "750 ml",
-     "promo": "-33 %",
+     "nombre": "Bombones Lindor 200 g",
+     "marca": "Lindt",
+     "precio": 6.79,
+     "antes": 9.99,
+     "formato": "200 g",
+     "promo": "",
      "hasta": "",
-     "categoria": "limpieza"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "RadarSuper · Ofertas Ahorramás en Madrid",
-     "uri": "https://radarsuper.com/folletos/ahorramas/provincia/madrid"
+     "categoria": "otros"
     },
     {
-     "title": "QuéFalta · Ofertas de frescos de Ahorramás",
-     "uri": "https://quefalta.es/supermercados/ahorramas/ofertas/frescos/"
+     "nombre": "Bombones Ferrero Rocher 16 uds",
+     "marca": "Ferrero",
+     "precio": 5.95,
+     "antes": 6.35,
+     "formato": "16 uds",
+     "promo": "",
+     "hasta": "",
+     "categoria": "otros"
     },
     {
-     "title": "QuéFalta · Ofertas de Ahorramás",
-     "uri": "https://quefalta.es/supermercados/ahorramas/ofertas/"
-    },
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
-    },
-    {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Pimiento rojo",
-     "uri": "https://finditapp.es/precios/pimientos-rojos"
-    },
-    {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
-    },
-    {
-     "title": "Findit · Ajos",
-     "uri": "https://finditapp.es/precios/ajos"
-    },
-    {
-     "title": "Findit · Agua mineral",
-     "uri": "https://finditapp.es/precios/agua-mineral"
-    },
-    {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "Findit – Ahorramas macarrones",
-     "uri": "https://finditapp.es/supermercado/ahorramas/macarrones"
-    },
-    {
-     "title": "Findit – tomate frito",
-     "uri": "https://finditapp.es/precios/tomate-frito"
-    },
-    {
-     "title": "Findit – Ahorramas espaguetis",
-     "uri": "https://finditapp.es/supermercado/ahorramas/espaguetis"
-    },
-    {
-     "title": "Findit – Ahorramas pimiento",
-     "uri": "https://finditapp.es/supermercado/ahorramas/pimiento"
-    },
-    {
-     "title": "Findit – Ahorramas detergente líquido",
-     "uri": "https://finditapp.es/supermercado/ahorramas/detergente-liquido"
+     "nombre": "Desodorante en crema lavanda 75 ml",
+     "marca": "Dove",
+     "precio": 2.5,
+     "antes": 5.59,
+     "formato": "75 ml",
+     "promo": "",
+     "hasta": "",
+     "categoria": "higiene"
     }
    ],
    "precios": [
@@ -4377,500 +3763,410 @@
      "formato": "54 lavados",
      "fecha": "2026-12-24"
     }
+   ],
+   "fuentes": [
+    {
+     "title": "Ahorramás · Productos en oferta (tienda online)",
+     "uri": "https://www.ahorramas.com/ofertas/"
+    },
+    {
+     "title": "RadarSuper · Ofertas Ahorramás en Madrid (act. 27 dic)",
+     "uri": "https://radarsuper.com/folletos/ahorramas/provincia/madrid"
+    }
    ]
   },
   "eroski": {
-   "validez": "Rebajas de la tienda online vistas el 18 de diciembre; folletos del 17 al 31 de diciembre",
+   "validez": "Rebajas de la tienda online vistas entre el 23 y el 27 de diciembre; folletos del 17 al 31 de diciembre",
    "ofertas": [
     {
-     "nombre": "Puerros, manojo",
+     "nombre": "Piña de Centroamérica (pieza aprox. 1,9 kg)",
      "marca": "",
-     "precio": 2.29,
-     "antes": 3.45,
-     "formato": "manojo",
-     "promo": "",
+     "precio": 1.81,
+     "antes": 2.83,
+     "formato": "pieza",
+     "promo": "-36 %",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Naranja de zumo 2 kg",
-     "marca": "Premier",
-     "precio": 3.75,
-     "antes": 4.5,
-     "formato": "2 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Mandarina con hoja",
-     "marca": "Torres",
-     "precio": 4.25,
-     "antes": 4.75,
-     "formato": "1 kg (mín.)",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Aguacate 750 g aprox.",
-     "marca": "Eroski",
-     "precio": 3.38,
-     "antes": 3.98,
-     "formato": "750 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Kiwi amarillo SunGold 500 g aprox.",
-     "marca": "Zespri",
-     "precio": 3.4,
-     "antes": 4.0,
-     "formato": "500 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Mango, pieza 900 g aprox.",
-     "marca": "",
-     "precio": 2.48,
-     "antes": 2.69,
-     "formato": "900 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Papaya, pieza 1,5 kg aprox.",
-     "marca": "",
-     "precio": 6.59,
-     "antes": 8.18,
-     "formato": "1,5 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Arándanos 125 g",
-     "marca": "",
-     "precio": 2.25,
-     "antes": 2.79,
-     "formato": "125 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Frambuesas 125 g",
-     "marca": "",
-     "precio": 2.15,
-     "antes": 2.65,
-     "formato": "125 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate",
-     "marca": "Moresco",
-     "precio": 1.75,
-     "antes": 2.08,
-     "formato": "500 g (mín.)",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate rosa 500 g",
-     "marca": "Eroski",
-     "precio": 2.39,
-     "antes": 2.79,
-     "formato": "500 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate cherry pera 250 g",
-     "marca": "",
-     "precio": 1.49,
-     "antes": 1.6,
-     "formato": "250 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Cebolla blanca 2 kg",
-     "marca": "Eroski",
-     "precio": 2.79,
-     "antes": 3.0,
-     "formato": "2 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Patata Eusko Label 3 kg",
-     "marca": "Eroski Natur",
-     "precio": 4.49,
-     "antes": 4.99,
-     "formato": "3 kg",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Calabaza en trozos 750 g",
-     "marca": "Eroski",
-     "precio": 2.85,
-     "antes": 3.15,
-     "formato": "750 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Cogollos 3 uds",
-     "marca": "Eroski",
-     "precio": 0.99,
-     "antes": 1.05,
-     "formato": "3 uds",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Brócoli para microondas 230 g",
-     "marca": "Eroski",
-     "precio": 1.59,
-     "antes": 1.7,
-     "formato": "230 g",
-     "promo": "",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Ensalada mezclum 150 g",
+     "nombre": "Ensalada Gourmet 175 g",
      "marca": "Florette",
-     "precio": 1.36,
-     "antes": 1.65,
-     "formato": "150 g",
-     "promo": "",
+     "precio": 1.49,
+     "antes": 2.2,
+     "formato": "175 g",
+     "promo": "-32 %",
      "hasta": "",
      "categoria": "fruta"
     },
     {
-     "nombre": "Filete de lomo de cerdo al corte",
+     "nombre": "Filete de lomo de cerdo, al corte",
      "marca": "",
      "precio": 2.98,
      "antes": 4.48,
-     "formato": "500 g (mín.)",
-     "promo": "",
+     "formato": "mín. 500 g",
+     "promo": "-33 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Pechuga de pollo",
-     "marca": "Eroski Natur",
-     "precio": 4.25,
-     "antes": 4.8,
-     "formato": "500 g (mín.)",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Contramuslo deshuesado sin piel 500 g aprox.",
-     "marca": "Eroski Natur",
-     "precio": 4.25,
-     "antes": 5.0,
-     "formato": "500 g aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Traseros de pollo XXL 1,2 kg aprox.",
-     "marca": "Eroski Natur",
-     "precio": 5.04,
-     "antes": 5.99,
-     "formato": "1,2 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Pollo pequeño para asar 1,4 kg aprox.",
-     "marca": "Eroski",
-     "precio": 5.17,
-     "antes": 5.53,
-     "formato": "1,4 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Entrecot de vacuno, trozo 1,14 kg aprox.",
+     "nombre": "Entrecot de vacuno trozo precortado",
      "marca": "",
      "precio": 18.18,
      "antes": 28.79,
-     "formato": "1,14 kg aprox.",
-     "promo": "",
+     "formato": "aprox. 1,14 kg",
+     "promo": "-37 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Solomillo de vacuno en trozo 800 g aprox.",
-     "marca": "",
-     "precio": 23.96,
-     "antes": 29.56,
-     "formato": "800 g aprox.",
-     "promo": "",
+     "nombre": "Carcasa de pollo Eroski Natur",
+     "marca": "Eroski",
+     "precio": 2.19,
+     "antes": 2.95,
+     "formato": "aprox. 950 g",
+     "promo": "-26 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Chuletillas de cordero de pasto 800 g aprox.",
+     "nombre": "Pollo limpio Eroski Natur",
+     "marca": "Eroski",
+     "precio": 6.56,
+     "antes": 8.0,
+     "formato": "aprox. 1,6 kg",
+     "promo": "-18 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Pechugas enteras de pollo formato ahorro XXL",
+     "marca": "Eroski",
+     "precio": 6.15,
+     "antes": 6.82,
+     "formato": "aprox. 1,1 kg",
+     "promo": "-10 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Muslos de pollo Eroski Natur, 2 uds",
+     "marca": "Eroski",
+     "precio": 3.06,
+     "antes": 3.57,
+     "formato": "aprox. 600 g",
+     "promo": "-14 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Carrilleras de cerdo",
+     "marca": "Eroski",
+     "precio": 6.57,
+     "antes": 7.69,
+     "formato": "aprox. 550 g",
+     "promo": "-15 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Lomo de cerdo trozo XXL",
+     "marca": "Eroski",
+     "precio": 5.1,
+     "antes": 5.4,
+     "formato": "aprox. 1,2 kg",
+     "promo": "-6 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Pavita fresca limpia",
+     "marca": "Coren",
+     "precio": 19.47,
+     "antes": 22.47,
+     "formato": "aprox. 3 kg",
+     "promo": "-13 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Chuletillas de cordero de pasto",
      "marca": "Eroski",
      "precio": 17.56,
      "antes": 21.99,
-     "formato": "800 g aprox.",
-     "promo": "",
+     "formato": "aprox. 800 g",
+     "promo": "-20 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Carne picada de ternera 500 g",
-     "marca": "Eusko Label Seleqtia",
-     "precio": 9.99,
+     "nombre": "Picada de cerdo burger meat 500 g",
+     "marca": "Eroski",
+     "precio": 2.75,
      "antes": null,
      "formato": "500 g",
-     "promo": "2ª unidad -30 %",
+     "promo": "2ª ud. -50 %",
      "hasta": "",
      "categoria": "carne"
     },
     {
-     "nombre": "Filete de bacalao al punto de sal",
+     "nombre": "Picada de cerdo y vacuno burger meat 500 g",
+     "marca": "Eroski",
+     "precio": 4.09,
+     "antes": null,
+     "formato": "500 g",
+     "promo": "2ª ud. -50 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Picada de pollo 500 g",
+     "marca": "Eroski",
+     "precio": 3.95,
+     "antes": null,
+     "formato": "500 g",
+     "promo": "2ª ud. -50 %",
+     "hasta": "",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Gallo pequeño (110-200 g), al peso",
      "marca": "",
-     "precio": 10.5,
-     "antes": 12.0,
-     "formato": "500 g (mín.)",
-     "promo": "",
+     "precio": 3.59,
+     "antes": 7.79,
+     "formato": "mín. 600 g",
+     "promo": "-54 %",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Filete de gallineta al punto de sal",
+     "nombre": "Centollo fresco cocido",
      "marca": "",
-     "precio": 6.0,
-     "antes": 7.1,
-     "formato": "500 g (mín.)",
-     "promo": "",
+     "precio": 6.99,
+     "antes": 12.45,
+     "formato": "aprox. 600 g",
+     "promo": "-44 %",
      "hasta": "",
      "categoria": "pescado"
     },
     {
-     "nombre": "Sepia limpia",
-     "marca": "",
-     "precio": 7.0,
-     "antes": 8.0,
-     "formato": "500 g (mín.)",
-     "promo": "",
+     "nombre": "Varitas de pescado 250 g",
+     "marca": "Findus",
+     "precio": 1.99,
+     "antes": 2.99,
+     "formato": "250 g",
+     "promo": "-33 %",
      "hasta": "",
-     "categoria": "pescado"
+     "categoria": "congelados"
     },
     {
-     "nombre": "Anillas de potón",
-     "marca": "",
-     "precio": 3.98,
-     "antes": 5.0,
-     "formato": "500 g (mín.)",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Rape entero y limpio 1,5 kg aprox.",
-     "marca": "",
-     "precio": 16.49,
-     "antes": 22.49,
-     "formato": "1,5 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Corvina 2 kg aprox.",
-     "marca": "Eroski Natur",
-     "precio": 21.98,
-     "antes": 25.9,
-     "formato": "2 kg aprox.",
-     "promo": "",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Aceite de oliva virgen extra 1 L",
-     "marca": "Hojiblanca",
-     "precio": 4.95,
-     "antes": 7.39,
-     "formato": "1 L",
-     "promo": "",
+     "nombre": "Atún claro en aceite de oliva, latón 650 g",
+     "marca": "Campos",
+     "precio": 7.2,
+     "antes": 12.7,
+     "formato": "650 g",
+     "promo": "-43 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Aceite de oliva 0,4º 1 L",
+     "nombre": "Atún en aceite de oliva 750 g",
+     "marca": "Calvo",
+     "precio": 8.0,
+     "antes": 11.5,
+     "formato": "750 g",
+     "promo": "-30 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Atún en aceite de girasol 750 g",
+     "marca": "Calvo",
+     "precio": 7.5,
+     "antes": 10.2,
+     "formato": "750 g",
+     "promo": "-26 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceite de oliva virgen 1 l",
      "marca": "Carbonell",
-     "precio": 3.99,
-     "antes": 5.75,
-     "formato": "1 L",
-     "promo": "",
+     "precio": 4.39,
+     "antes": 6.49,
+     "formato": "1 l",
+     "promo": "-32 %",
      "hasta": "",
      "categoria": "despensa"
     },
     {
-     "nombre": "Queso de oveja añejo de leche cruda 350 g",
-     "marca": "Cerrato",
-     "precio": 4.9,
-     "antes": 8.09,
-     "formato": "350 g",
-     "promo": "",
+     "nombre": "Aceite de oliva virgen extra 5 l",
+     "marca": "Coosur",
+     "precio": 18.95,
+     "antes": 26.95,
+     "formato": "5 l",
+     "promo": "-30 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceite de oliva 0,4º 1 l",
+     "marca": "Ybarra",
+     "precio": 3.79,
+     "antes": 4.69,
+     "formato": "1 l",
+     "promo": "-19 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceite de girasol 5 l",
+     "marca": "Koipesol",
+     "precio": 9.95,
+     "antes": 13.59,
+     "formato": "5 l",
+     "promo": "-27 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Arroz D.O. Valencia 1 kg",
+     "marca": "La Fallera",
+     "precio": 2.65,
+     "antes": null,
+     "formato": "1 kg",
+     "promo": "2ª ud. -50 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Arroz bomba 1 kg",
+     "marca": "Eroski",
+     "precio": 4.5,
+     "antes": null,
+     "formato": "1 kg",
+     "promo": "2ª ud. -50 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Pasta Fusilli 500 g",
+     "marca": "Garofalo",
+     "precio": 1.77,
+     "antes": null,
+     "formato": "500 g",
+     "promo": "2ª ud. -50 %",
+     "hasta": "",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Leche entera 1 l",
+     "marca": "Pascual",
+     "precio": 1.29,
+     "antes": 1.39,
+     "formato": "1 l",
+     "promo": "-7 %",
      "hasta": "",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Guisante fino congelado 400 g",
-     "marca": "Findus",
-     "precio": 1.99,
-     "antes": 2.89,
-     "formato": "400 g",
-     "promo": "",
+     "nombre": "Leche desnatada 1 l",
+     "marca": "Pascual",
+     "precio": 1.15,
+     "antes": 1.35,
+     "formato": "1 l",
+     "promo": "-15 %",
      "hasta": "",
-     "categoria": "congelados"
+     "categoria": "lacteos"
     },
     {
-     "nombre": "Menestra de verdura congelada 400 g",
-     "marca": "Findus",
-     "precio": 1.99,
-     "antes": 2.89,
-     "formato": "400 g",
-     "promo": "",
+     "nombre": "Leche entera Gurea 1 l",
+     "marca": "Kaiku",
+     "precio": 1.39,
+     "antes": 1.59,
+     "formato": "1 l",
+     "promo": "-13 %",
      "hasta": "",
-     "categoria": "congelados"
+     "categoria": "lacteos"
     },
     {
-     "nombre": "Papel higiénico 3 capas 24 rollos",
+     "nombre": "Queso Cheddar en lonchas 150 g",
+     "marca": "Arla",
+     "precio": 1.95,
+     "antes": 3.69,
+     "formato": "150 g",
+     "promo": "-47 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Queso de oveja añejo de leche cruda, cuña 350 g",
+     "marca": "Cerrato",
+     "precio": 4.9,
+     "antes": 8.09,
+     "formato": "350 g",
+     "promo": "-39 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Lactozumo proteína 330 ml",
+     "marca": "Don Simón",
+     "precio": 1.0,
+     "antes": 1.65,
+     "formato": "330 ml",
+     "promo": "-39 %",
+     "hasta": "",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Cerveza San Miguel, pack 24 latas 33 cl",
+     "marca": "San Miguel",
+     "precio": 11.2,
+     "antes": 17.93,
+     "formato": "24 x 33 cl",
+     "promo": "-38 %",
+     "hasta": "",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Papel higiénico nature 3 capas, 24 rollos",
      "marca": "Nicky",
      "precio": 9.99,
      "antes": 19.9,
      "formato": "24 rollos",
-     "promo": "",
+     "promo": "-50 %",
      "hasta": "",
      "categoria": "higiene"
     },
     {
-     "nombre": "Detergente en gel 55 dosis",
-     "marca": "Dixan",
-     "precio": 8.99,
-     "antes": 14.99,
-     "formato": "55 dosis",
-     "promo": "",
+     "nombre": "Papel higiénico Seda, 30 rollos",
+     "marca": "Foxy",
+     "precio": 15.75,
+     "antes": 24.2,
+     "formato": "30 rollos",
+     "promo": "-35 %",
+     "hasta": "",
+     "categoria": "higiene"
+    },
+    {
+     "nombre": "Papel de cocina Mega3, 6 rollos",
+     "marca": "Foxy",
+     "precio": 7.5,
+     "antes": 10.75,
+     "formato": "6 rollos",
+     "promo": "-30 %",
      "hasta": "",
      "categoria": "limpieza"
-    }
-   ],
-   "fuentes": [
-    {
-     "title": "QuéFalta · Ofertas de frescos de Eroski",
-     "uri": "https://quefalta.es/supermercados/eroski/ofertas/frescos/"
     },
     {
-     "title": "QuéFalta · Ofertas de Eroski",
-     "uri": "https://quefalta.es/supermercados/eroski/ofertas/"
-    },
-    {
-     "title": "QuéFalta · Folletos de Eroski",
-     "uri": "https://quefalta.es/supermercados/eroski/folleto/"
-    },
-    {
-     "title": "Findit · precios de los básicos (tiendas online, 16–17 dic 2026)",
-     "uri": "https://finditapp.es/precios"
-    },
-    {
-     "title": "FACUA vía Vozpópuli · aceite, leche y huevos (15 dic 2026)",
-     "uri": "https://www.vozpopuli.com/economia/distribucion/cesta-de-la-compra-basica-de-huevos-aceite-y-leche-hoy-15-de-diciembre-cuanto-cuesta-en-alcampo-mercadona-y-dia.html"
-    },
-    {
-     "title": "Findit · Harina",
-     "uri": "https://finditapp.es/precios/harina-de-trigo"
-    },
-    {
-     "title": "Findit · Sal",
-     "uri": "https://finditapp.es/precios/sal"
-    },
-    {
-     "title": "Findit · Lentejas",
-     "uri": "https://finditapp.es/precios/lentejas"
-    },
-    {
-     "title": "Findit · Queso en lonchas",
-     "uri": "https://finditapp.es/precios/queso-en-lonchas"
-    },
-    {
-     "title": "Findit · Carne picada",
-     "uri": "https://finditapp.es/precios/carne-picada"
-    },
-    {
-     "title": "Findit · Manzanas",
-     "uri": "https://finditapp.es/precios/manzanas"
-    },
-    {
-     "title": "Findit · Naranjas",
-     "uri": "https://finditapp.es/precios/naranjas"
-    },
-    {
-     "title": "Findit · Pimiento rojo",
-     "uri": "https://finditapp.es/precios/pimientos-rojos"
-    },
-    {
-     "title": "Findit · Lechuga",
-     "uri": "https://finditapp.es/precios/lechuga"
-    },
-    {
-     "title": "Findit · Ajos",
-     "uri": "https://finditapp.es/precios/ajos"
-    },
-    {
-     "title": "Findit · Cerveza",
-     "uri": "https://finditapp.es/precios/cerveza"
-    },
-    {
-     "title": "Findit · Lavavajillas a mano",
-     "uri": "https://finditapp.es/precios/lavavajillas-a-mano"
-    },
-    {
-     "title": "Findit – atún en aceite",
-     "uri": "https://finditapp.es/precios/atun-en-aceite"
-    },
-    {
-     "title": "Findit – Barra grande EROSKI 330 g",
-     "uri": "https://finditapp.es/product/7528299/barra-grande-eroski-330-g"
-    },
-    {
-     "title": "Findit – Pimiento italiano (comparativa)",
-     "uri": "https://finditapp.es/product/248789/pimiento-italiano"
-    },
-    {
-     "title": "Findit – agua mineral",
-     "uri": "https://finditapp.es/precios/agua-mineral"
-    },
-    {
-     "title": "Findit – Eroski detergente líquido",
-     "uri": "https://finditapp.es/supermercado/eroski/detergente-liquido"
+     "nombre": "Lavavajillas en spray 3en1, pack 2 x 500 ml",
+     "marca": "Fairy",
+     "precio": 6.9,
+     "antes": 9.85,
+     "formato": "2 x 500 ml",
+     "promo": "-30 %",
+     "hasta": "",
+     "categoria": "limpieza"
     }
    ],
    "precios": [
@@ -5146,6 +4442,35 @@
      "precio": 3.5,
      "formato": "50 dosis",
      "fecha": "2026-12-24"
+    },
+    {
+     "item": "Espaguetis",
+     "producto": "Spaghetti de cocción rápida Eroski",
+     "precio": 0.83,
+     "formato": "500 g",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "fuentes": [
+    {
+     "title": "QuéFalta · Ofertas de Eroski (23 dic)",
+     "uri": "https://quefalta.es/supermercados/eroski/ofertas/"
+    },
+    {
+     "title": "QuéFalta · Eroski Carnes y aves (act. 27 dic)",
+     "uri": "https://quefalta.es/supermercados/eroski/ofertas/carnes-y-aves/"
+    },
+    {
+     "title": "QuéFalta · Eroski Alimentación (act. 27 dic)",
+     "uri": "https://quefalta.es/supermercados/eroski/ofertas/alimentacion/"
+    },
+    {
+     "title": "QuéFalta · Folletos de Eroski (17–31 dic)",
+     "uri": "https://quefalta.es/supermercados/eroski/folleto/"
+    },
+    {
+     "title": "Findit · Spaghetti de cocción rápida Eroski 500 g",
+     "uri": "https://finditapp.es/product/70264/spaghetti-de-coccion-rapida-eroski-paquete-500-g"
     }
    ]
   }
