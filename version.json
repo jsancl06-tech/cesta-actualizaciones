@@ -1,13 +1,12 @@
 {
-  "version": "2.8",
-  "code": 29,
+  "version": "2.9",
+  "code": 30,
   "notes": [
-    "Aprende dónde compras cada cosa y cuánto sueles llevar: lo nuevo va solo a su tienda. Lo ves en Más → Lo que he aprendido",
-    "Equilibrio de la semana: te dice si falta legumbre, pescado o verdura y qué plato cambiar",
-    "Menú de fiesta con la compra y el plan (Nochevieja y Reyes ya están), y repetir una semana que os gustó",
-    "Pega una lista de WhatsApp y cada cosa va a su tienda. Tu recetario en PDF para imprimir",
-    "Guarda tus datos en tu cuenta de Google con un toque, y hay una copia diaria en el móvil. Si algo falla, avisa en vez de quedarse en blanco"
+    "Congelar: toca un producto de la nevera, pásalo al congelador (todo o una parte) y la app cambia la fecha según lo que sea",
+    "Descongelar: la víspera te dice qué sacar para el menú, y la receta avisa si algo está congelado o va directo a la sartén",
+    "Lo que tienes congelado ya no se te manda a comprar, y sale en «Caduca pronto» un botón para congelarlo a tiempo",
+    "Hogar: lo que compras y no es de comer (limpieza, higiene, mascotas, pilas…) tiene su sitio en Productos y su armario en «En casa»"
   ],
-  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.8.apk",
-  "date": "2026-12-24"
+  "url": "https://raw.githubusercontent.com/jsancl06-tech/cesta-actualizaciones/main/Cesta-2.9.apk",
+  "date": "2026-12-29"
 }
