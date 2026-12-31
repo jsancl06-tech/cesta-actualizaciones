@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T09:55:10Z",
+ "updated": "2026-12-31T09:50:09Z",
  "zone": "San Benedetto del Tronto",
  "chains": {
   "conad": {
-   "validez": "volantino «Buon 2027» Conad Adriatico dal 23 al 31 dicembre; prodotti non leggibili (solo immagini), nessuna offerta riportata",
+   "validez": "volantino «BUON 2027» Conad Veneto, Friuli, Marche, Romagna dal 28 dicembre al 6 gennaio; prodotti solo in immagini (Calameo), nessuna offerta riportata",
    "ofertas": [],
    "precios": [
     {
@@ -120,11 +120,15 @@
     {
      "title": "CentroVolantini · Conad Adriatico",
      "uri": "https://www.centrovolantini.it/node/398"
+    },
+    {
+     "title": "CentroVolantini · Conad Veneto, Friuli, Marche, Romagna «BUON 2027» 28/12–06/01",
+     "uri": "https://www.centrovolantini.it/node/714"
     }
    ]
   },
   "coop": {
-   "validez": "volantino Coop Alleanza 3.0 «Buone feste», dal 17 al 31 dicembre (Superstore; da verificare in negozio)",
+   "validez": "«Buone feste» fino al 31 dicembre (ultimo giorno); sul sito Coop Alleanza 3.0 nessun nuovo volantino alimentare da gennaio, solo «Extra sconto 15% su 3 prodotti» dal 2 al 31 gennaio",
    "ofertas": [
     {
      "nombre": "Kiwi verde 1 kg",
@@ -416,6 +420,10 @@
     {
      "title": "CentroVolantini · Coop Adriatica/Ipercoop «Buone feste» 17–31/12 (Marche)",
      "uri": "https://www.centrovolantini.it/node/89"
+    },
+    {
+     "title": "Coop Alleanza 3.0 · Offerte volantino",
+     "uri": "https://www.coopalleanza3-0.it/offerte-volantino-digitale.html"
     }
    ]
   },
@@ -1791,7 +1799,7 @@
    ]
   },
   "tigre": {
-   "validez": "volantino «Buone feste» dal 16 al 31 dicembre, più «Prezzi ribassati» fino al 31 dicembre",
+   "validez": "«Buone feste» e «Prezzi ribassati» fino al 31 dicembre (ultimo giorno); nessun nuovo volantino pubblicato al 31/12",
    "ofertas": [
     {
      "nombre": "Cavolfiori",
@@ -2207,7 +2215,7 @@
    ]
   },
   "md": {
-   "validez": "dal 15 al 31 dicembre (volantino Centro-Sud; il prossimo dal 2 gennaio)",
+   "validez": "dal 15 al 31 dicembre (ultimo giorno); nuovo volantino «Tutto a…» dal 2 al 12 gennaio, prodotti non ancora pubblicati",
    "ofertas": [
     {
      "nombre": "Clementine",
@@ -2619,6 +2627,10 @@
     {
      "title": "VolantiniSettimana · Volantino MD 15/12–31/12",
      "uri": "https://volantinisettimana.it/md/"
+    },
+    {
+     "title": "PromoQui · Volantini MD (Tutto a… 2–12/01)",
+     "uri": "https://www.promoqui.it/volantino/md"
     }
    ]
   },

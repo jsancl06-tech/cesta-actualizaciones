@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:55:10Z",
+ "updated": "2026-12-31T09:50:09Z",
  "zone": "León",
  "chains": {
   "lidl": {
@@ -2456,346 +2456,394 @@
    ]
   },
   "dia": {
-   "validez": "Folleto del 23 al 29 de diciembre y rebajas de la tienda online vistas el 28 dic; el siguiente folleto va del 30 dic al 5 ene",
+   "validez": "del 30 de diciembre al 5 de enero (folleto «Nueva Calidad Dia»; ofertas de la tienda online pueden no coincidir con caja)",
    "ofertas": [
     {
-     "nombre": "Cebolla malla 1,5 kg",
-     "marca": "",
-     "precio": 1.59,
-     "antes": 2.29,
-     "formato": "1,5 kg",
-     "promo": "-31 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Tomate pera bandeja 500 g",
-     "marca": "",
-     "precio": 1.11,
-     "antes": 1.49,
-     "formato": "500 g",
-     "promo": "-26 %",
-     "hasta": "",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Patata para freír",
-     "marca": "",
-     "precio": 1.99,
-     "antes": 3.99,
-     "formato": "",
-     "promo": "-50 %",
-     "hasta": "2026-12-29",
-     "categoria": "fruta"
-    },
-    {
-     "nombre": "Patatas categoría I 4 kg",
+     "nombre": "Patatas Cat. I 4 kg",
      "marca": "",
      "precio": 2.99,
      "antes": 4.49,
      "formato": "4 kg",
-     "promo": "-33 %, desde el 30 dic",
+     "promo": "-33 %",
      "hasta": "2027-01-05",
      "categoria": "fruta"
     },
     {
-     "nombre": "Pechuga de pollo corte fino",
-     "marca": "Selección de Dia",
-     "precio": 3.15,
-     "antes": 3.96,
-     "formato": "bandeja",
-     "promo": "-20 %",
-     "hasta": "2026-12-29",
-     "categoria": "carne"
-    },
-    {
-     "nombre": "Solomillos de pollo bandeja 400 g aprox.",
+     "nombre": "Solomillos de pollo bandeja",
      "marca": "Selección de Dia",
      "precio": 2.78,
      "antes": 3.48,
      "formato": "400 g aprox.",
-     "promo": "-20 %, desde el 30 dic",
+     "promo": "-20 %",
      "hasta": "2027-01-05",
      "categoria": "carne"
     },
     {
-     "nombre": "Filete de cinta de lomo 500 g aprox.",
+     "nombre": "Pechuga de pollo corte fino",
      "marca": "Selección de Dia",
-     "precio": 2.88,
-     "antes": 3.6,
-     "formato": "500 g aprox.",
-     "promo": "-20 %",
-     "hasta": "",
+     "precio": 4.54,
+     "antes": 5.71,
+     "formato": "650 g aprox.",
+     "promo": "-21 %",
+     "hasta": "2027-01-05",
      "categoria": "carne"
     },
     {
-     "nombre": "Albóndigas de pollo 420 g",
+     "nombre": "Costillas de cerdo",
+     "marca": "Selección de Dia",
+     "precio": 3.35,
+     "antes": 4.19,
+     "formato": "bandeja",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Albóndigas de pollo",
      "marca": "Selección de Dia",
      "precio": 2.99,
      "antes": 3.79,
      "formato": "420 g",
      "promo": "-21 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "carne"
     },
     {
-     "nombre": "Sepia",
+     "nombre": "Chistorra de Navarra",
      "marca": "Selección de Dia",
-     "precio": 5.68,
-     "antes": 7.12,
-     "formato": "320 g",
-     "promo": "-20 %",
-     "hasta": "",
+     "precio": 1.55,
+     "formato": "",
+     "promo": "",
+     "hasta": "2027-01-05",
+     "categoria": "carne"
+    },
+    {
+     "nombre": "Zamburiñas en salsa de vieira",
+     "marca": "Dia Mari Marinera",
+     "precio": 1.59,
+     "antes": 2.05,
+     "formato": "111 g",
+     "promo": "-22 %",
+     "hasta": "2027-01-05",
      "categoria": "pescado"
     },
     {
-     "nombre": "Paté de mejillones en escabeche 110 g",
-     "marca": "Dia Nuestra Alacena",
-     "precio": 1.19,
-     "antes": 1.49,
-     "formato": "110 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Empanadillas de atún MSC",
+     "marca": "La Cocinera",
+     "precio": 3.99,
+     "antes": 5.24,
+     "formato": "312 g",
+     "promo": "-24 %",
+     "hasta": "2027-01-05",
+     "categoria": "congelados"
     },
     {
-     "nombre": "La Gula del Norte 180 g",
-     "marca": "La Gula del Norte",
-     "precio": 5.99,
-     "antes": null,
-     "formato": "180 g",
-     "promo": "2ª unidad -70%",
-     "hasta": "",
-     "categoria": "pescado"
-    },
-    {
-     "nombre": "Yogur griego natural 4 x 110 g",
+     "nombre": "Yogur griego natural",
      "marca": "Oikos",
      "precio": 2.29,
      "antes": 2.93,
      "formato": "4 x 110 g",
      "promo": "-22 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Queso de cabra en medallones 200 g",
-     "marca": "President",
-     "precio": 2.23,
-     "antes": 3.35,
+     "nombre": "Queso feta D.O.P.",
+     "marca": "Dia Selección Mundial",
+     "precio": 1.99,
+     "antes": 2.49,
+     "formato": "150 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "lacteos"
+    },
+    {
+     "nombre": "Queso mezcla viejo",
+     "marca": "Dia El Cencerro",
+     "precio": 2.39,
+     "antes": 2.99,
      "formato": "200 g",
-     "promo": "-33 %",
-     "hasta": "",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Pouch infantil lácteo fresa y manzana 100 g",
-     "marca": "Nestlé Yogolino",
-     "precio": 1.0,
-     "antes": 1.31,
-     "formato": "100 g",
-     "promo": "-24 %",
-     "hasta": "",
+     "nombre": "Crema de queso con trufa",
+     "marca": "Dia Láctea",
+     "precio": 1.27,
+     "antes": 1.59,
+     "formato": "125 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
      "categoria": "lacteos"
     },
     {
-     "nombre": "Aceite de girasol especial para freír 1 l",
-     "marca": "Koipe",
-     "precio": 2.17,
-     "antes": 3.29,
-     "formato": "1 l",
-     "promo": "-34 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Bebida de avena barista",
+     "marca": "Alpro",
+     "precio": 1.79,
+     "antes": 2.29,
+     "formato": "1 L",
+     "promo": "-22 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Aceite de oliva suave 1 l",
+     "nombre": "Aceite de oliva suave",
      "marca": "La Española",
      "precio": 3.77,
      "antes": 5.39,
-     "formato": "1 l",
+     "formato": "1 L",
      "promo": "-30 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "despensa"
     },
     {
-     "nombre": "Aceite de oliva virgen 1 l",
+     "nombre": "Aceite de oliva virgen",
      "marca": "Coosur",
      "precio": 4.45,
      "antes": 6.19,
-     "formato": "1 l",
+     "formato": "1 L",
      "promo": "-28 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "despensa"
     },
     {
-     "nombre": "Aceite de oliva virgen extra Squizz 500 ml",
+     "nombre": "Aceite de oliva virgen extra squizz",
      "marca": "Coosur",
      "precio": 3.22,
      "antes": 4.29,
      "formato": "500 ml",
      "promo": "-25 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "despensa"
     },
     {
-     "nombre": "Aceite de oliva virgen extra de trufa 250 ml",
-     "marca": "La Española",
-     "precio": 2.95,
-     "antes": 3.69,
-     "formato": "250 ml",
-     "promo": "-20 %",
-     "hasta": "",
+     "nombre": "Tomate frito",
+     "marca": "Orlando",
+     "precio": 0.79,
+     "antes": 1.05,
+     "formato": "350 g",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
      "categoria": "despensa"
     },
     {
-     "nombre": "Aceitunas rellenas de anchoa",
-     "marca": "Jolca",
-     "precio": 2.04,
-     "antes": 2.55,
-     "formato": "150 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Gnocchis con pollo y verduras 450 g",
-     "marca": "Dia Al Punto",
-     "precio": 1.8,
-     "antes": 2.25,
-     "formato": "450 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Mousse de pato 100 g",
-     "marca": "Aoste",
-     "precio": 2.05,
-     "antes": null,
-     "formato": "100 g",
-     "promo": "2ª unidad -50%",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Chocolate a la taza 1 l",
-     "marca": "Ram",
-     "precio": 2.49,
-     "antes": 3.09,
-     "formato": "1 l",
-     "promo": "-19 %",
-     "hasta": "",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Cerveza clásica lata 33 cl",
-     "marca": "Dia Ramblers",
-     "precio": 0.27,
-     "antes": null,
-     "formato": "33 cl",
-     "promo": "-15 %",
-     "hasta": "2026-12-29",
-     "categoria": "bebidas"
-    },
-    {
-     "nombre": "Hojaldrinas 400 g",
-     "marca": "Mata",
-     "precio": 2.85,
-     "antes": 4.79,
+     "nombre": "Cóctel de encurtidos",
+     "marca": "Dia Vegecampo",
+     "precio": 2.19,
+     "antes": 2.79,
      "formato": "400 g",
-     "promo": "-41 %",
-     "hasta": "",
+     "promo": "-22 %",
+     "hasta": "2027-01-05",
      "categoria": "despensa"
     },
     {
-     "nombre": "Turrón de Alicante 150 g",
+     "nombre": "Paté de mejillones en escabeche",
+     "marca": "Dia Nuestra Alacena",
+     "precio": 1.19,
+     "antes": 1.49,
+     "formato": "110 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Aceitunas con hueso",
+     "marca": "Jolca",
+     "precio": 0.84,
+     "antes": 1.05,
+     "formato": "240 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Churros",
+     "marca": "Dia Al Punto",
+     "precio": 1.19,
+     "antes": 1.49,
+     "formato": "500 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "congelados"
+    },
+    {
+     "nombre": "Migas con chorizo",
+     "marca": "Dia Al Punto",
+     "precio": 1.51,
+     "antes": 1.89,
+     "formato": "250 g",
+     "promo": "-20 %",
+     "hasta": "2027-01-05",
+     "categoria": "otros"
+    },
+    {
+     "nombre": "Bebida de zumo de naranja sin azúcares añadidos",
+     "marca": "Dia Saborfera",
+     "precio": 0.75,
+     "antes": 0.99,
+     "formato": "1 L",
+     "promo": "-24 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Roscón de Reyes relleno",
+     "marca": "El Horno Real",
+     "precio": 6.99,
+     "formato": "550 g",
+     "promo": "",
+     "hasta": "2027-01-05",
+     "categoria": "panaderia"
+    },
+    {
+     "nombre": "Crema de cacao con avellanas",
+     "marca": "Nocilla",
+     "precio": 2.95,
+     "antes": 3.99,
+     "formato": "360 g",
+     "promo": "-26 %",
+     "hasta": "2027-01-05",
+     "categoria": "despensa"
+    },
+    {
+     "nombre": "Turrón de Jijona",
      "marca": "Dia Dulce Noel",
      "precio": 1.49,
      "antes": 2.49,
      "formato": "150 g",
      "promo": "-40 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "hasta": "2027-01-05",
+     "categoria": "otros"
     },
     {
-     "nombre": "Turrón de fruta 150 g",
+     "nombre": "Turrón de Alicante",
      "marca": "Dia Dulce Noel",
-     "precio": 1.19,
-     "antes": 1.99,
+     "precio": 1.49,
+     "antes": 2.49,
      "formato": "150 g",
      "promo": "-40 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "hasta": "2027-01-05",
+     "categoria": "otros"
     },
     {
-     "nombre": "Turrón imperial de cacahuete 150 g",
-     "marca": "Dia Dulce Noel",
-     "precio": 0.69,
-     "antes": 1.19,
-     "formato": "150 g",
-     "promo": "-42 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Galletas de jengibre 300 g",
+     "nombre": "Galletas de jengibre",
      "marca": "Dia Dulce Noel",
      "precio": 1.79,
      "antes": 2.99,
      "formato": "300 g",
      "promo": "-40 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "hasta": "2027-01-05",
+     "categoria": "otros"
     },
     {
-     "nombre": "Mini galletas speculoos 90 g",
-     "marca": "Dia Dulce Noel",
-     "precio": 0.49,
+     "nombre": "Cerveza clásica pack 6 x 25 cl",
+     "marca": "Mahou",
+     "precio": 2.77,
+     "antes": 3.96,
+     "formato": "6 x 25 cl",
+     "promo": "-30 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza pack 12 x 33 cl",
+     "marca": "Amstel",
+     "precio": 6.79,
+     "antes": 9.35,
+     "formato": "12 x 33 cl",
+     "promo": "-27 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza doble malta pack 6 x 33 cl",
+     "marca": "Dia Ramblers",
+     "precio": 2.34,
+     "antes": 3.18,
+     "formato": "6 x 33 cl",
+     "promo": "-26 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza radler pack 12 x 33 cl",
+     "marca": "Dia Ramblers",
+     "precio": 3.6,
+     "antes": 5.16,
+     "formato": "12 x 33 cl",
+     "promo": "-30 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Cerveza lager",
+     "marca": "Alhambra",
+     "precio": 0.69,
      "antes": 0.89,
-     "formato": "90 g",
-     "promo": "-45 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "formato": "33 cl",
+     "promo": "-23 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Cortadillo relleno de cabello de ángel 144 g",
-     "marca": "La Flor de Antequera",
-     "precio": 1.05,
-     "antes": 1.79,
-     "formato": "144 g",
-     "promo": "-41 %",
-     "hasta": "",
-     "categoria": "despensa"
+     "nombre": "Vino tinto crianza D.O. Rioja",
+     "marca": "Castillo de Haro",
+     "precio": 2.99,
+     "antes": 3.99,
+     "formato": "75 cl",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
     },
     {
-     "nombre": "Tiramisú 2 x 90 g",
-     "marca": "Dia Caprichoso",
-     "precio": 1.08,
-     "antes": 1.35,
-     "formato": "2 x 90 g",
+     "nombre": "Vino blanco verdejo D.O. Rueda",
+     "marca": "Mayor de Castilla",
+     "precio": 3.04,
+     "antes": 4.05,
+     "formato": "75 cl",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Vino tinto roble D.O. Ribera del Duero",
+     "marca": "Heredad Baran",
+     "precio": 3.75,
+     "antes": 4.99,
+     "formato": "75 cl",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Vino blanco albariño D.O. Rías Baixas",
+     "marca": "Viña Balcis",
+     "precio": 4.49,
+     "antes": 5.99,
+     "formato": "75 cl",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
+     "categoria": "bebidas"
+    },
+    {
+     "nombre": "Detergente líquido todo en uno 30 lavados",
+     "marca": "Dixan",
+     "precio": 5.24,
+     "antes": 6.99,
+     "formato": "30 lavados",
+     "promo": "-25 %",
+     "hasta": "2027-01-05",
+     "categoria": "limpieza"
+    },
+    {
+     "nombre": "Champú con keratina",
+     "marca": "Flex",
+     "precio": 2.95,
+     "antes": 3.69,
+     "formato": "650 ml",
      "promo": "-20 %",
-     "hasta": "",
-     "categoria": "lacteos"
-    },
-    {
-     "nombre": "Surtido de pralinés 320 g",
-     "marca": "Dia Temptation",
-     "precio": 3.51,
-     "antes": 4.39,
-     "formato": "320 g",
-     "promo": "-20 %",
-     "hasta": "",
-     "categoria": "despensa"
-    },
-    {
-     "nombre": "Jabón de manos líquido aloe vera 250 ml",
-     "marca": "Sanytol",
-     "precio": 2.01,
-     "antes": 2.51,
-     "formato": "250 ml",
-     "promo": "-20 %",
-     "hasta": "",
+     "hasta": "2027-01-05",
      "categoria": "higiene"
     }
    ],
@@ -3083,28 +3131,16 @@
    ],
    "fuentes": [
     {
-     "title": "RadarSuper · Folletos y ofertas Dia (23–29 dic)",
-     "uri": "https://radarsuper.com/folletos/dia/provincia/madrid"
-    },
-    {
-     "title": "RadarSuper · Ofertas Dia",
+     "title": "RadarSuper · Folleto Dia 30 dic–5 ene",
      "uri": "https://radarsuper.com/folletos/dia"
     },
     {
-     "title": "Milloo · Folleto Dia Madrid hasta el 29 dic",
-     "uri": "https://milloo.me/es/tienda/dia/0oDZOXx7yo-dia-madrid-av-ntra-senora-de-fatima"
-    },
-    {
-     "title": "Catalogofolleto · Folleto Dia adelantado 30 dic–5 ene",
+     "title": "Catalogofolleto · Folleto Dia 30 dic–5 ene",
      "uri": "https://catalogofolleto.es/dia"
     },
     {
-     "title": "Dia · Ofertas (tienda online)",
-     "uri": "https://www.dia.es/ofertas"
-    },
-    {
-     "title": "Folletosofertas · Folleto Dia semana 52",
-     "uri": "https://www.folletosofertas.es/tiendas/dia/ofertas-catalogos"
+     "title": "Tiendeo · Folleto Dia Madrid 30/12–5/1",
+     "uri": "https://www.tiendeo.com/madrid/dia"
     },
     {
      "title": "Dia · Pollo Selección de Dia (tienda online)",
